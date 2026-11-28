@@ -5860,3 +5860,68 @@ answers in the full-breadth directories rather than the regional-variant sweep, 
 of three and leaves two more markets open, which is the evidence that seam is the larger one. Either Queue A gets an extension
 schedule of its own, or three of the four daily runs are re-pointed at Queue B and this file says so. **That decision cannot be
 taken inside a run and has now been deferred by nineteen consecutive runs.**
+
+
+**Checked on 28 November 2026 at 16:00, writing the `arret-de-travail-chirurgien-dentiste` row, and the row's two open
+items are both settled from Légifrance.** The row asked for the exceptions the décret carves out of the two plafonds, and
+**there are none in the décret**: `jorf/id/JORFTEXT000054245585` has no `sauf`, no `à l'exception de`, no hospitalisation
+and no ALD clause, and its art. 1er creates **R. 162-1-7-1** as a single sentence. The only soupape is the dérogation in
+the two statutory articles, worded identically in both: « lorsqu'ils justifient, sur la prescription, de la nécessité
+d'une durée plus longue », « en tenant compte, le cas échéant, des recommandations de la Haute Autorité de santé ». Note
+the **plural**: a run that paraphrases it as « lorsqu'il justifie » has misquoted the article, which this run caught on
+re-read. The row also asked whether « dans la limite de leur compétence professionnelle » stands in the version in force,
+and it does: **L. 321-1 is « En vigueur depuis le 31 décembre 2025 »**, last modified by LOI n° 2025-1403 art. 81 (V).
+
+**The ChronoLégi route is what turned this row into a better post than the row expected, and it is cheap.** Fetching
+`codes/article_lc/LEGIARTI000053283616/2025-12-01` returns the previous version with its own validity line, « En vigueur
+du 28 décembre 2023 au 31 décembre 2025 », and **that version names only « le médecin » and « la sage-femme dans la
+limite de sa compétence professionnelle »: the word `chirurgien-dentiste` is absent from it**. So the LFSS 2026 did not
+merely reword L. 321-1, it put the chirurgien-dentiste into it for the first time. **Appending a date to an
+`article_lc` URL is the general mechanism** and it settles "is this new?" in one call, which is worth doing on any row
+whose selling point is a change of law.
+
+**Do not read that insertion as the creation of the right, and the profession's own body is what stops the mistake.**
+**ONCD *La Lettre* n° 176 of avril-mai 2019, page 25** («En question : capacités professionnelles», «Un
+chirurgien-dentiste peut-il prescrire un arrêt de travail ?») answers «oui, bien sûr !» six years before the LFSS, basing
+it on **CSP art. L. 4141-2** and on **art. 4.1.4 of the convention nationale**, which it quotes verbatim: «Le
+chirurgien-dentiste indique la durée de l'interruption de travail qu'il juge médicalement nécessaire. Il transmet, le cas
+échéant, les informations médicales correspondantes au médecin traitant de l'assuré. Pour les arrêts de travail, le
+chirurgien-dentiste expose, lorsque la demande lui en est faite, les motifs de sa prescription au praticien-conseil.» The
+same page carries «tous les praticiens sans exception possèdent la capacité de prescrire un arrêt maladie» (libéral and
+salarié alike), «la prescription d'un arrêt de travail doit évidemment et impérativement être liée à un acte de soins
+bucco-dentaires», and the one sentence the décret retired: «le chirurgien-dentiste n'est pas limité dans la durée de
+l'arrêt de travail». **The honest framing, and the one the post uses, is that the right pre-existed in the CSP and the
+convention, the CSS named it expressly from 31 December 2025, and the duration was capped from 1 September 2026.**
+**ONCD *La Lettre* n° 227 of janvier-février 2026, page 10** carries the Ordre's own account of the change and should be
+cited alongside: «Le Code de la sécurité sociale viserait expressément la prescription d'un arrêt de travail par un
+chirurgien-dentiste "dans la limite de sa compétence professionnelle".» Its figures are the statutory **planchers**
+(«un mois», «deux mois») because it was written before the décret, so a run that copies them states the floor and not
+the plafond: the décret's 31 and 62 days are the numbers a reader wants.
+
+**Two statutory details worth carrying for any other sick-leave row.** **L. 162-4-4 names four prescribers for the
+prolongation**, the prescriber of the initial arrêt, the médecin traitant, the sage-femme and the chirurgien-dentiste,
+and it gives the prescriber a **faculty** («peut demander») to ask the avis of the service du contrôle médical of
+L. 315-1 for a renewal beyond a duration fixed by décret. That threshold figure was **not** read at source this run
+(a search gloss offered three months via D. 323-1) and was left out rather than taken from an index. And **art. 81's own
+part VI is the entry-into-force provision**: the L. 162-4-1 and L. 162-4-4 changes on 1 September 2026, part I and
+II.6° for accidents from 1 January 2027. **R. 321-2's two-day deadline now applies only to paper**: since the décret
+n° 2025-587 du 28 juin 2025 the article opens « Lorsque l'arrêt de travail n'est pas prescrit ou prolongé de manière
+dématérialisée », which is a real practical finding and not a drafting tidy-up.
+
+**Route facts. Légifrance answered WebFetch on every shape tried**, a third consecutive run confirming the 29 October
+finding: `codes/article_lc/<LEGIARTI>`, the same with a date appended, and `jorf/id/<JORFTEXT>` and
+`jorf/article_jo/<JORFARTI>`. The ~125-character quote cap is real, so ask for one short phrase at a time. **ameli.fr
+returns HTTP 403 to everything, to WebFetch and to plain curl alike**, on `www.ameli.fr/chirurgien-dentiste/actualites/...`
+and on `www.assurance-maladie.ameli.fr/...`, each time a ~37 KB block page. The Assurance Maladie has a
+chirurgien-dentiste-specific page on exactly this reform and **it is unreachable from here**; do not spend a run on it
+and do not spoof a user agent, per the Légifrance precedent. Nothing in the published post comes from ameli, and the post
+says so in its sources block. **ONCD PDFs answer plain curl with HTTP 200** (2.9 MB and 3.8 MB) and read with
+`pdftotext -layout`, which emits a wall of `Invalid Font Weight` warnings on stderr and correct text on stdout; the
+magazine is multi-column, so a grep hit lands mid-sentence and the surrounding ±30 lines have to be read to recover the
+paragraph.
+
+**The family is now missing only `pt` and `en`.** With `fr` written, the sick-leave certificate family holds `es`
+(cannot issue), `fr` (can, capped), `de`, `pl`, `pt-br`, `es-mx` and, once the next 16:00 run takes it, `it` (can, under
+ten days and first event only). **The `pt` member is still the one worth examining next**, on the 28 November note's own
+terms. The 12 November decision is unchanged and is now seventeen days further overdue: twenty consecutive runs have
+deferred it.
