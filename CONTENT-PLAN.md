@@ -6010,3 +6010,67 @@ to a public employer, not the prognosi), `de`, `pl`, `pt-br` and `es-mx`. **The 
 examining next**, on the 28 November note's terms, and the remaining hole in Queue B besides it is the `pt` seguro row.
 The 12 November decision is unchanged and is now eighteen days further overdue: twenty-one consecutive runs have
 deferred it.
+
+
+**Checked on 29 November 2026 at 08:00, writing the `pt` seguro row, and the row's precondition is settled in the
+direction the row hoped for.** Queue A was spot-checked rather than re-audited, per *Two queues*: no vendor has been
+added to any A-section since the 15 November drain, so the morning run took Queue B. With the `it` certificato written
+at 04:00 today, the only live hole left in Queue B was this one, the parked `harmonizacao-orofacial-dentista` row aside.
+PR #38 was not re-checked this run because the parked row was not a candidate: the queue had exactly one live target.
+
+**Both instruments were read verbatim again and the row's quotations of them are all correct**, which is worth
+recording because the row was written from a read rather than a search. **Estatuto art. 21.º** came from
+`omd.pt/content/uploads/2025/01/estatuto-omd.pdf`, all five numbers as the row states them, and the cover page is the
+authority for the amendment chain, **Lei n.º 110/91 alterada pelas Leis 82/98, 44/2003, 124/2015 e 73/2023, de 12 de
+dezembro**. **Portaria 99/2024/1 art. 5.º** has both numbers intact, and **Portaria 331/2025/1 art. 3.º** revokes only
+«o n.º 2 do artigo 21.º», whose own heading is **«Prazo de adaptação»**: the row's trap is real and the post carries it
+as a callout. The 331 preâmbulo is also the cheapest source for the whole amendment chain and for the enabling articles
+(arts. 18.º, 23.º e 24.º do Decreto-Lei n.º 87-A/2025), so it is the one PDF to fetch when a future run needs that chain.
+
+**The precondition was established as a negative with its method, and two further findings came out of establishing
+it.** No portaria of Finanças and Saúde fixing the condições mínimas was found published as of this run, and the
+strongest corroboration is not a search result: **Regulamento n.º 771/2026 de 25 de junho (DR 2.ª série n.º 121), the
+OMD's own current Regulamento de Inscrição, repeats the duty in its art. 10.º «de acordo com o EOMD» and names no
+portaria and no montante**, which is where one would appear if it existed. That regulamento also revoked Regulamentos
+85/2018 and 966/2021, and its art. 10.º n.º 5 adds the certified-translation requirement that is not in the Estatuto.
+**Note a defect in it: its preâmbulo dates Lei n.º 73/2023 as «de 12 de setembro», twice, while the Estatuto's own cover
+and DR 1.ª série n.º 238 both give 12 de dezembro de 2023.** The post uses December and does not discuss the slip.
+
+**The number a reader actually wants exists, is not a legal minimum, and the Ordem publishes two different versions of
+it.** The 8 April 2009 OMD news item at `omd.pt/profissao/seguro-responsabilidade-civil/` gives **30.000 €** covering
+RC profissional, RC de exploração and protecção jurídica, with adesão automática on two cumulative conditions
+(inscrição em vigor, quotização em dia) and the opt-out and double-insurance procedure. The **Guia para os primeiros
+passos na profissão, 2022**, gives **40.000 € por anuidade com 20.000 € por sinistro, mais 20.000 € de RC de
+exploração**, and warns in its own words that «a atual situação pode vir a sofrer alterações no futuro». Publishing both
+with their dates is better than picking one, and it is what makes the «no legal minimum» point land.
+
+**One structural finding the row did not ask for, and it is the practical point of the post.** The apólice appears
+**neither** in art. 4.º, the list of what is displayed to the public, **nor** in art. 8.º n.º 1, the list of what the
+clinic must hold «em arquivo físico ou digital, acessível a todo o momento», although art. 8.º n.º 1 c) does require
+copies of every professional's cédula. So the clinic carries a permanent duty in art. 5.º n.º 2 with no corresponding
+document on any list, and art. 9.º n.º 1 confirms the insurance is **not** a condition of granting the licence. That
+distinction is also what keeps the post off the licensing post's territory, which it cross-links instead.
+
+**A product claim was written and then cut on a repository check, which is the check to keep making.** The draft ended
+on a staff-document store with expiry alerts; `apps/web/src/data/modules.ts` has an expiry banner only for a
+certificate, and no staff-document feature, so the ending was rewritten onto `staff_tasks`, which exists, and onto the
+plainer true sentence that no software puts a clinic in conformity with art. 5.º.
+
+**Environment notes, all from this run.** **`files.diariodarepublica.pt` answered plain curl** for Portaria 331/2025/1
+(609 KB at `/1s/2025/10/19200/0007200076.pdf`), a second consecutive run for that host, while
+**`diariodarepublica.pt/dr/detalhe/` and `/dr/legislacao-consolidada/` both returned a 2346-byte JS shell to plain curl
+and empty to WebFetch**, extending the 27 and 28 November notes: the detail page is never the route, and the `files`
+PDF link is what a domain-restricted WebSearch surfaces. **`omd.pt` served every PDF tried to plain curl** (estatuto
+1.5 MB, the DR offprint of Portaria 99/2024/1 at 732 KB byte-identical to the DR file, Lei 2/2013, the 2022 Guia at
+2.8 MB, the 2026 regulamento), so for a Portuguese act that the OMD republishes, `omd.pt` is a working mirror of the
+DR offprint. **`asf.com.pt` is unreachable from here**: plain curl returned HTTP 000 on three URL shapes and WebFetch
+returned 503. The ASF list of seguros obrigatórios is the one source that would have closed the negative directly, and
+the post says in its sources block that it could not be consulted. Do not spend another run on that host. One route
+trap: **`omd.pt/profissao/seguro/apresentacao/` serves the 2003 Congress page**, not the insurance page, and WebFetch
+reports it faithfully; the insurance page is `omd.pt/profissao/seguro-responsabilidade-civil/`, found by probing
+candidate paths and grepping for «responsabilidade civil», not by the search gloss that produced the wrong URL.
+
+**Queue B now holds only the parked row.** With this published, the insurance family holds `es`, `de`, `pl` and `pt`,
+and the sick-leave family is still missing `pt` and `en`. The `fr` RCP row parked on 28 November, with its bar written,
+is the obvious next addition and the 11:00 run should take it. The 12 November decision is unchanged and is now
+eighteen days further overdue: twenty-two consecutive runs have deferred it.
