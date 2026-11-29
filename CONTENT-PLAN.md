@@ -5925,3 +5925,88 @@ paragraph.
 ten days and first event only). **The `pt` member is still the one worth examining next**, on the 28 November note's own
 terms. The 12 November decision is unchanged and is now seventeen days further overdue: twenty consecutive runs have
 deferred it.
+
+
+**Checked on 29 November 2026 at 04:00, writing the `certificato-malattia-odontoiatra` row, and the row's one open
+item is settled from the acts.** Queue A was spot-checked rather than re-audited, per *Two queues*: no vendor has been
+added to any A-section since the 15 November drain, comparison counts per directory are unchanged, so the morning run
+took Queue B. **Queue B parsed to 245 data rows with three holes**: the parked `harmonizacao-orofacial-dentista` row,
+this one, and the `pt` seguro row added on 28 November. **PR #38 was checked before any research**, per the 10 November
+rule: still open, now **twenty days old**, last updated 11 November, blocker unchanged, so the parked row was skipped on
+its own 12 November instruction and no second PR was opened. Three false holes the parse reported were closed by reading
+the row rather than the filename: the `sedacion-consciente` row publishes in `pl` as
+`sedacja-wziewna-gabinet-stomatologiczny`, and the garanzia and título-extranjero rows carry a `, plus <slug> in
+<dir>` tail that a six-or-seven-position parser does not match.
+
+**The tension the row told this run to settle is settled, and it is settled by a document the row did not name.**
+**INPS messaggio Hermes n. 3044 del 16 settembre 2024**, *Certificati di malattia redatti da medici non convenzionati
+con il SSN. Riconoscimento della tutela previdenziale*, signed Maria Sciarrino and Raffaele Migliorini, is the whole
+answer: art. 55-septies applies «per le assenze dal servizio per malattia dei **lavoratori pubblici** superiori a dieci
+giorni», art. 25 della legge 183/2010 extends it to the private sector only «per il rilascio e la trasmissione della
+**attestazione** di malattia», and its istruzioni operative confirm that «per il riconoscimento della prestazione
+economica di malattia erogata dall'INPS, resta valida la certificazione prodotta da medici non appartenenti al SSN o con
+esso convenzionati, anche nei casi di assenza per malattia superiori a dieci giorni e nei casi di eventi successivi al
+secondo nel corso dell'anno solare». So the ten days are not a cap on the odontoiatra's prognosi: they are a limit on
+what that certificate can justify to a **public** employer. The CAO Venezia page the row flagged as contradicting the
+under-ten-days condition **does not say what the row said it says**; that sentence is in the CAO nazionale nota below,
+which cites the INPS messaggio for it.
+
+**Three things in the row were wrong about its own source, and all three are the provenance trap this file keeps
+recording.** The row called the 8 May 2024 informativa a «CAO nazionale informativa ... published by the Ordine di
+Forlì-Cesena». It is neither: `caoce.it` is **CAO c'è**, which describes itself as a «centro studi parallelo alle
+consuete sedi istituzionali» and «non è una corrente, un partito o un sindacato», so it is **not an Ordine and not an
+official body**, and the Forlì-Cesena page on this subject is a different document, a republication of an Odontoiatria33
+piece. And the row's three strongest operative claims, the paper form admitted only on a Sistema TS malfunction, the
+non-delegability and the «titolo oneroso» bar, **are not in that informativa at all**. Two of them are in a document
+that is official: **FNOMCeO, Commissione per gli iscritti all'Albo degli Odontoiatri, nota prot. 520/2025 del 15 gennaio
+2025**, signed Raffaele Iandolo, served by `omceovenezia.it`, which carries the non-delegation («ci è stato ribadito che
+la certificazione di malattia non può essere delegata ad altri colleghi che non avendo operato su quel paziente non hanno
+gli estremi per una corretta valutazione del caso», after consulting the Ufficio Legislativo and the Ministero della
+Salute), the paper fallback with its malfunction wording and the worker's two days, and the sanction point («sanzionata
+per legge solo per i medici convenzionati, ma non per i liberi professionisti»). **The «a titolo oneroso» claim has no
+official source and was dropped, not softened.** A future run must not reinstate it from this file's own earlier row.
+
+**The statutory anchor for the potestà certificativa is better than the row expected and is not in the Codice.**
+**Art. 7 of the DPCM 26 marzo 2008** defines «per "medico curante" ogni medico curante dal quale può pervenire la
+certificazione di malattia», and the INPS messaggio reads that as recognising the power «ad ogni medico iscritto
+all'Albo, nell'ambito delle proprie competenze professionali». The same DPCM's premesse cite **INPS circolare 13 maggio
+1996, n. 99** on «medici diversi, ai quali l'assicurato si sia rivolto per motivi di urgenza ovvero comunque per esigenze
+correlate alle specificità della patologia sofferta», which is the dental urgency described without naming it. **Art. 8
+of the same DPCM is the obligatory-data list** (anagrafica, codice fiscale, residenza **e domicilio di reperibilità**,
+diagnosi e codice nosologico, the three dates, visita ambulatoriale o domiciliare), and its comma 2 obliges the curante
+to hand the patient a paper copy of both certificato and attestato «al momento della visita». The reperibilità field is
+the one no dental anagrafica collects, which is the practical finding of the post.
+
+**«Primo evento» is not in the FNOMCeO document and the post says so.** **Comunicazione n. 88, prot. 5467/2020 del
+28 aprile 2020**, signed Iandolo and Anelli, works **only** the duration condition and never mentions events, while
+art. 55-septies' own trigger is «dopo il **secondo** evento di malattia nell'anno solare». The «primo evento» phrasing
+comes from the CAO c'è informativa. The post states each document's wording, says the difference does not change the
+outcome for a private-sector worker because of the INPS messaggio, and sends the public-employee case to the reader's
+Ordine rather than resolving it. Note also that the caoce informativa **dates comunicazione n. 88 twice and
+inconsistently**, 2023 in its intro and 28 aprile 2020 in its body; 2020 is the protocol date on the PDF.
+
+**Route facts.** **`gazzettaufficiale.it` behaved exactly as this file records and the retry advice is what saved the
+run**: the `caricaArticolo` shape for art. 25 of legge 183/2010 (codiceRedazionale 010G0209, surfaced by a
+domain-restricted WebSearch and not reconstructed) was reset three times and answered on the fourth, and the issue PDF
+`/eli/gu/2008/05/28/124/sg/pdf` was reset **seven** times before serving 2.9 MB on the eighth. Do not conclude the host
+is blocked before ten attempts. That issue carries the DPCM 26 marzo 2008 in two columns, so read it by character
+position, as the 27 November Portuguese note says. **`omceovenezia.it` serves its docman PDFs to plain curl** at
+`/docman-categorie/documenti-segreteria/<id>-<slug>` with no extension and `content_type: application/pdf`, which is the
+route to both FNOMCeO documents here; **`omceoss.org` serves the INPS messaggio the same way** from `wp-content/uploads`.
+**`portale.fnomceo.it` served the Codice PDF to plain curl again**, a second consecutive run. **`inps.it` detail pages
+are JavaScript shells for the circolare body but not for the normativa index**: the *Normativa di riferimento per la
+certificazione telematica di malattia* page renders its whole chain to plain curl (grep the stripped text around
+«La normativa»), while `dettaglio.circolari-e-messaggi...circolare-numero-92-del-04-09-2026_15361.html` renders the
+chrome only, and the legacy `servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx` shape answered a Bussola
+NullReferenceException for that circolare. So **circolare 92/2026 is cited only through INPS's own one-line description
+of it**, and the post says that in the sentence that uses it. **`medicilivorno.it` serves a bot interstitial** («One
+moment, please...») to its docman `/file` endpoint and was not retried with a spoofed agent, per the Légifrance
+precedent. **`sistemats1.sanita.finanze.it` answered plain curl** on the certificati-di-malattia pages and FAQ, a third
+consecutive run for that host.
+
+**The family is now missing only `pt` and `en`.** With `it` written, the sick-leave certificate family holds `es`
+(cannot issue), `fr` (can, capped at 31 and 62 days), `it` (can, and the ten days limit what the certificate justifies
+to a public employer, not the prognosi), `de`, `pl`, `pt-br` and `es-mx`. **The `pt` member is still the one worth
+examining next**, on the 28 November note's terms, and the remaining hole in Queue B besides it is the `pt` seguro row.
+The 12 November decision is unchanged and is now eighteen days further overdue: twenty-one consecutive runs have
+deferred it.
