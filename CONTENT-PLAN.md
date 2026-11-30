@@ -6188,3 +6188,89 @@ one numbered ground per quote.
 **Queue B now holds two rows and the parked one**, `de/behandlung-ablehnen-zahnarztpraxis` having closed the German
 refusal hole. The 12 November decision is now twenty days further overdue, twenty-four consecutive runs have deferred
 it, and this is the thirty-fifth day on which the comparison cadence produced nothing.
+
+
+**The 08:00 run of 30 November 2026 wrote `pt/baixa-medica-clinica-dentaria` and emptied Queue B down to the parked
+row.** The hour picked the queue. Queue A was taken as drained on the 15 November paragraph rather than re-audited,
+with the spot check it asks for: comparison slugs per directory by a `-vs-|dentalpin-vs` grep came to `es` 16, `en` 22,
+`fr` 12, `pt` 19, `de` 12, `it` 13, `pl` 17, `pt-br` 22 and `es-mx` 20, and **no vendor has been added to any A-section
+since the drain**, which is the only condition that restarts the comparison cadence. The grep is narrower than the
+29 November one, so as that run said, the figures are not comparable between runs and only the condition matters.
+**The open pull requests were checked before any research**, per the 10 November rule: twelve are open (#5, #7, #26,
+#31, #32, #33, #35, #37, #38, #39, #40, #41), none a target of this run, and **PR #38 is now twenty-one days old** with
+its blocker unchanged. It was not touched and no second PR was opened for that slug.
+
+**Queue B parsed to 248 rows with exactly two holes**, the parked `harmonizacao-orofacial-dentista` (skipped on its own
+12 November instruction, without re-deriving anything) and this row. **With this published, only the parked row is
+left, so the 11:00 run has nothing to take and must add rows.** That is the designed behaviour and not a fault, but it
+means the next run spends its slot on queue maintenance rather than a post.
+
+**Three rows defeat a naive slug-column parser and all three are complete**, which is worth recording before a future
+run reports them as holes. Lines 2044 (sedação), 2054 (garantia de prótese) and 2057 (título estrangeiro) carry a
+`plus <slug> in blog/xx/` tail after the six or seven positions, so splitting the cell on `/` yields neither six nor
+seven tokens. Checked by hand this run: sedação is complete in all seven plus `pt-br`, with the Polish member published
+as `sedacja-wziewna-gabinet-stomatologiczny` and reachable only by `translationKey`; garantia and título extranjero are
+complete in every locale their own notes name. **The 13 November rule holds and this is a second shape of it**: sweep by
+`translationKey`, and when the cell does not parse, read the row rather than trusting the split.
+
+**The substantive finding, and it is the one a future run must not re-derive: the 2024 widening moved the entity test
+and not the signature.** `DL 2/2024` art. 2.º rewrote art. 14.º of `DL 28/2004` so that n.º 2 admits «as entidades
+prestadoras de cuidados de saúde públicas, privadas e sociais [...] incluindo serviços de urgência», which a dental
+clinic plainly satisfies, while n.º 1 still reads «através de documento emitido pelos respetivos médicos». So the post
+does not argue that a clinic is the wrong kind of establishment; it argues that the signature is reserved to another
+profession. The preamble supplies the before state in one quotable line, «os serviços competentes de cuidados para a
+emissão da certificação são limitados ao SNS, excluindo os serviços de urgência», and art. 4.º puts entry into force at
+1 March 2024. **The trap this file warned about was confirmed first-hand rather than taken on trust**: the index page of
+DR 1.ª série n.º 4/2024 carries both sumários, so `DL 2/2024` is the certification widening and `DL 8/2024`, same day
+and same issue, is the sistema de verificação de incapacidades. One fetch settles it.
+
+**`Portaria n.º 11/2024` is the wording to quote and it was read whole.** «A certificação da incapacidade temporária é
+efetuada através de atestado médico, designado por certificado de incapacidade temporária para o trabalho (CIT),
+autenticado pela aposição das vinhetas do médico e do estabelecimento de saúde ou assinado digitalmente pelo médico.»
+The vinheta is the concrete anchor, better than any argument from profession names. It also carries the retroactivity,
+30 days for a CIT and 5 for an autodeclaração, and the temporal limits of n.º 3.º: 12 days initial and 30 on
+prorrogação, excepted at 90 for patologia oncológica, AVC and doença isquémica cardíaca, 60 for pós-operatório and 180
+for tuberculose.
+
+**The ISS Guia Prático do Subsídio de Doença is the best source for the practical half and this file did not have it.**
+It is literal where the statutes are not: «A autodeclaração de doença (ADD) não dá direito a Subsídio de Doença», the
+CIT must be «passado por um médico de entidade prestadora de cuidados de saúde pública, privada e social», and it
+enumerates who may pass one, adding serviços de atendimento permanente to the statutory list. The período de espera is
+3 days for trabalhadores por conta de outrem, 10 for independentes and 30 under the seguro social voluntário, with none
+at all for internamento hospitalar, cirurgia de ambulatório, tuberculose or doença beginning during the subsídio
+parental. **Carry this**: several `pt` rows that touch absence, payroll or employment will want it.
+
+**Art. 254.º of the Código do Trabalho has to be assembled, and there is a citation trap inside art. 249.º.**
+`Lei 13/2023` rewrote art. 254.º n.º 2, added a new n.º 5 and renumbered the old n.º 5 to n.º 6, marking n.os 1, 3 and 4
+as `[...]`; the CITE consolidation of 20 March 2018 confirms those three are still the `Lei 7/2009` text, which is how
+the current wording was established without the consolidated page. `Lei 32/2025` adds art. 252.º-B (endometriose) and
+only cross-refers to art. 254.º, so it does not change it. **Do not cite an alínea letter of art. 249.º n.º 2 past
+g()**: `Lei 13/2023` inserted h) luto gestacional and re-lettered upwards, and the 2018 consolidation runs only to j)
+while the 2023 text names l(), so one alínea added between 2018 and 2023 is unaccounted for by the two documents in
+hand. Alínea d), the impossibilidade por facto não imputável ao trabalhador, is stable across both and is the one the
+post uses.
+
+**One claim was deliberately left open rather than closed too hard.** Whether a document signed by a médico dentista
+could ever count as «atestado médico» for art. 254.º n.º 2 is not resolved by any of these diplomas, so the post says
+that in as many words instead of asserting a prohibition. What the texts do settle, and what the post asserts, is that
+the CIT is reserved to médicos and that without a CIT there is no subsídio. The EOMD side is sourced from arts. 1.º,
+8.º, 8.º-A and 10.º of the consolidated statute, art. 8.º n.º 2 being the clean line: «é médico dentista o profissional
+inscrito na OMD.»
+
+**Environment notes, all from this run.** **`files.diariodarepublica.pt` answered plain curl on the first attempt for a
+fourth consecutive run, and the free-issue route reaches back further than the 29 November note claimed**:
+`/gratuitos/1s/<year>/<month>/<issue>00.pdf` served the 12 February 2009 issue, which carries the Código do Trabalho
+whole, as well as 2023 and 2024 issues. **The per-act path also works and is far cheaper when the page range is known**:
+`/1s/2024/01/00400/0004100042.pdf` is `DL 2/2024` alone at 343 KB against 13 MB for the issue. `diariodarepublica.pt/dr/detalhe/`
+and `/dr/legislacao-consolidada/` were not attempted, per the 27, 28, 29 and 30 November notes; the consolidated text was
+not needed because the amending acts plus one official consolidation settled it. **`cite.gov.pt` serves the consolidated
+Código do Trabalho as a PDF to plain curl** and is the route to a consolidated CT from here. **`www.act.gov.pt` resets
+the connection**, HTTP 000 on plain curl, and is not a route. **`omd.pt` served the 1.9 MB consolidated EOMD to plain
+curl**, a second consecutive run for that host. **`sns24.gov.pt` answered WebFetch on the first attempt** and is quotable
+for the patient-facing half. **`seg-social.pt` Guia Prático PDFs are FlateDecode**, so WebFetch returns binary and
+`pdftotext -layout` is the route, as with the CFO PDFs; the document URL carries a `dswid` session parameter and the bare
+path 302s to a fresh one, so cite the bare path.
+
+**Queue B now holds only the parked row.** The sick-leave family is complete except `en`, whose answer is four countries
+rather than one, and which is the obvious next addition. The 12 November decision is unchanged, twenty-five consecutive
+runs have now deferred it, and this is still the thirty-fifth day on which the comparison cadence produced nothing.
