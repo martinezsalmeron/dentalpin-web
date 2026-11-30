@@ -6130,3 +6130,61 @@ issue carried Decreto-Lei n.º 2/2024 whole, so one fetch settles every act publ
 further overdue: twenty-three consecutive runs have deferred it, and this run is the thirty-fourth day on which the
 comparison cadence produced nothing, so three of every four slots are now spent on a queue the file still describes as
 the afternoon one.
+
+**The 04:00 run of 30 November 2026 wrote `de/behandlung-ablehnen-zahnarztpraxis` and settled the German statute
+question the 29 November run left open.** Queue A was taken as drained on the 15 November paragraph rather than
+re-audited, with the spot check it asks for: comparison counts came to `es` 16, `en` 21, `fr` 12, `pt` 19, `de` 12,
+`it` 13, `pl` 17, `pt-br` 22 and `es-mx` 20, close enough to the recorded drain counts to confirm it, so the run took
+Queue B. Queue B parsed to 248 rows with three holes, the first of which is the parked `harmonizacao-orofacial-dentista`;
+it was skipped on its own instruction without re-deriving anything, and PR #38 was not touched. The German refusal row
+was therefore the target. **`de` and `pl` were the family's two holes and only `pl` is left**, which is the row to add.
+
+**`gesetze-im-internet.de` is to be treated as gone, not flaky.** Nine attempts this run, WebFetch 503 three times and
+curl `ws_closed_mid_exchange` six times across four provisions, which is the fourth consecutive run to fail both ways.
+**The replacement portal exists and does not help.** `testphase.rechtsinformationen.bund.de` is the BMJV / DigitalService
+Rechtsinformationen des Bundes, it answers, and it has a real JSON REST API documented at `docs.rechtsinformationen.bund.de`:
+`GET /v1/legislation?abbreviation=<abbr>` finds a law, `?searchTerm=` searches, and a single paragraph comes back as
+`/v1/legislation/{expression ELI}/{date}/regelungstext-1/{eId}.html`. **But the test dataset does not contain the big
+codes.** `abbreviation=StGB`, `=BGB` and `=SGB 5` all return `totalItems: 0`, and searching the full names returns only
+subsidiary ordinances, so **SGB V, StGB and BGB cannot be read from here by any route presently known**. Two further
+notes on it: the `abbreviation` query needs an explicit `Accept: application/json` header or it returns an empty
+collection, and the documented use-case paths need a trailing slash (`/use-cases/legislation-article/`, not `.html`).
+
+**So the German anchors in the 29 November row were dropped rather than softened, and the post is better for it.**
+§ 95 Abs. 3 SGB V, § 323c StGB and §§ 630a and 630b BGB are cited nowhere in it. **The Kassenseite has a better anchor
+than SGB V anyway**: `kzbv.de/wp-content/uploads/bmv-z-2026-04-01_gesamtausgabe.pdf` is the BMV-Z Gesamtausgabe, Stand
+01.04.2026, 10 MB, plain curl on the first attempt and `pdftotext -layout` reads it, and **§ 8 Abs. 6 is the provision
+the whole question turns on**: «Der Vertragszahnarzt darf die Behandlung eines Versicherten nur in begründeten Fällen
+ablehnen. Er ist berechtigt, die Krankenkasse unter Mitteilung der Gründe zu informieren.» That is the contract itself,
+not a gloss on § 95. § 8 Abs. 1, § 8 Abs. 3 (ten-year retention) and § 5 Abs. 1 (Notdienst inside the
+Sicherstellungsauftrag) are in the same file. The GKV-Spitzenverband copy is a redirect, `bmv_z.jsp` to
+`/krankenversicherung/bmv-z-37120.html`, and that page carries no document links for a regex to find.
+
+**The substantive finding is one a future run must not re-derive, and it kills a citation this file used:
+«§ 2 Abs. 5 der Berufsordnung» is not a safe reference.** The clause sits in a different place in every Kammer read:
+§ 2 Abs. 5 in the Musterberufsordnung and in Baden-Württemberg, but **§ 1 Abs. 6 in Nordrhein**, whose § 2 is
+Fortbildung and has no Abs. 5 at all. Baden-Württemberg letters the grounds (a) to (c) where the MBO numbers them 1 to 3,
+and **BW's ground (a) prints as «eine Behandlung nicht gewissenhaft und sachgerecht durchgeführt oder»**, the modal verb
+carried over from (b); Nordrhein writes it out. The honest post names the Kammer's own current text as the binding one
+and uses the MBO only as the common wording, which is what the row asked the run to settle.
+
+**Routes that worked, for the Polish member and any future Kammer question.**
+`bravors.brandenburg.de/gesetze/heilberg` is the official Brandenburg Landesrecht portal, plain curl, and it carries the
+Heilberufsgesetz whole in one HTML page: § 30 Abs. 1, § 31 Abs. 1 Nr. 2, § 32 Abs. 1, § 34 Abs. 1 and 2 (Rüge, plus an
+Auflage up to 5 000 Euro) and § 34b Abs. 1 (Zwangsgeld up to 2 000 Euro) are the enforcement chain a Satzung breach runs
+through. `phb.lzk-bw.de/PHB-CD/Gesetze_Vorschriften/Ordnungen_Richtlinien/Berufsordnung.pdf` is the LZK BW Berufsordnung,
+Stand 10/2024, 14 pages, and carries § 2 Abs. 5, § 12 (Dokumentation) and § 14 (Notfalldienst, incl. «Der Zahnarzt darf
+eine Notfallbehandlung nicht von einer Vorleistung abhängig machen»).
+`zahnaerztekammernordrhein.de/wp-content/uploads/Berufsordnung_der_ZAEK_NR.pdf` is Nordrhein's, to 18 May 2019.
+**`recht.nrw.de` is official and is a trap**: it serves the Westfalen-Lippe Berufsordnung as the **Stammnorm of
+19.11.2005** and lists ten amendments beside it, the last two of 24 May 2025, with no consolidated text, so its PDF is
+the 2005 wording and must not be quoted as current. This run quoted it only as the 2005 Stammnorm and said so in the
+post. **`zahnaerzte-wl.de` fails TLS** with `unable to get local issuer certificate`, with the proxy CA bundle passed
+explicitly as well, so the ZÄK WL current text was not obtained and nothing from it was claimed.
+**`landesrecht-bw.de` did not answer at all.** `bzaek.de` again served the Musterberufsordnung Wortlaut page to WebFetch
+on the first attempt, as the 29 November note records, and the 125-character quote cap applied, so § 2 Abs. 5 came back
+one numbered ground per quote.
+
+**Queue B now holds two rows and the parked one**, `de/behandlung-ablehnen-zahnarztpraxis` having closed the German
+refusal hole. The 12 November decision is now twenty days further overdue, twenty-four consecutive runs have deferred
+it, and this is the thirty-fifth day on which the comparison cadence produced nothing.
