@@ -6495,3 +6495,75 @@ family (DE/IT emergencies, now ES) is a second seam that nobody had been working
 publishes in two or three locales are a finite but unspent list. That buys weeks, not months, and it does not
 substitute for the decision: either Queue A gets an extension schedule of its own, or three of the four daily runs
 are re-pointed at Queue B and this file says so.
+
+
+**The 16:00 run of 1 December 2026 took Queue B and wrote the `es-mx` practice-sale row added eight hours earlier.**
+Queue B parsed to 254 data rows with exactly three holes: the parked `harmonizacao-orofacial-dentista`, skipped again on
+its own 12 November instruction, and the two rows the 08:00 run added. **PR #38 was checked before any research**, per the
+10 November rule: still open, now **twenty-two days old**, last updated 11 November, blocker unchanged, not touched and no
+second PR opened. The `pt-br` half of the cross-directory find was published at 11:00 as
+`venda-clinica-odontologica-prontuarios`, so this run took the `es-mx` half. The third hole,
+`urgencia-medica-clinica-dental` in `blog/es/`, is the next target.
+
+**The crux the row left open is answered, and the answer is the opposite of the provider post's, exactly as the row
+predicted.** `diputados.gob.mx` served `LFPDPPP.pdf`, `regley/Reg_LFPDPPP.pdf`, `LGS.pdf`, `regley/Reg_LGS_MPSAM_170718.pdf`
+and `LFT.pdf` to plain curl with `pdftotext -layout`, a fifth consecutive run for that host. **Art. 2, fracción XX settles
+it by elimination**: a transferencia is any communication to a person distinct from the titular, the responsable **and** the
+persona encargada, and a buyer is none of the three, so handing over the expediente base **is** a transferencia where handing
+it to a software provider is not. The law's own consequences are art. 35 (communicate the aviso and the finalidades; the aviso
+must carry a clause saying whether the titular accepts transfers; the receiver assumes the transferor's obligations) and the
+seven consent exceptions of art. 36, of which **fracción II (asistencia sanitaria, gestión de servicios sanitarios) and
+fracción VII (mantenimiento de una relación jurídica) are the two a clinic reads first, and the law does not say whether a
+sale falls in either**. The post says that in those words rather than guessing, which is the honest version of the row's
+question. Sensitive-data chain, all verified: art. 2 VI names «estado de salud presente o futuro», art. 2 XIX puts
+transferencia inside «tratamiento», and art. 8 requires express written consent for the tratamiento of sensitive data, while
+art. 7 makes tácito the general rule for everything else.
+
+**The Reglamento of 21 December 2011 is where the operative detail lives, again, and it carries the same vigencia problem
+the provider post recorded.** Arts. 67 to 73 were read verbatim: **art. 69 puts the burden of proof on the transferor and the
+receiver, «en todos los casos»**, so a seller stays exposed after being paid; **art. 72** makes the receiver a responsable bound
+by the aviso the transferor communicates, so a buyer inherits the seller's aviso rather than starting a new one; and **art. 73
+is the find of the run**, requiring the transfer be formalised «mediante algún mecanismo que permita demostrar» that the
+conditions of the titular's consent were communicated. **Art. 68 remits to «el artículo 37 de la Ley» for the exceptions, and
+that is the abrogated 2010 numbering**: in the vigente text the exceptions are art. 36 and art. 37 is autorregulación. Recorded
+because a post that cites the Reglamento's cross-reference verbatim misstates the current law.
+
+**The gap was measured, not asserted, in all three instruments.** `fusión`, `escisión`, `adquisición`, `adquirente`,
+`comprador`, `compraventa`, `enajenación`, `traspaso` and `sucesión` return **zero occurrences each** in the LFPDPPP and zero
+in its Reglamento; the apparent hits are substrings of `difusión`, `radiodifusión`, `noventa` and `inventario`, which is the
+bare-acronym lesson of 1 December in another costume. Corporate restructuring exists only as art. 36 fracción III and
+Reglamento art. 70, both about transfers **within the same group**, which is not a consultorio sold to a colleague.
+**NOM-004-SSA3-2012 contains none of `cierre`, `clausura`, `venta`, `traspaso`, `cambio de propietario`, `transferencia`,
+`sucesión` or `baja`**, confirmed from `sidof.segob.gob.mx`, so the norm says whose the expediente is and how long it is kept
+and stops there. Its numeral 5.4 is the whole Mexican difference from the Brazilian post: «Los expedientes clínicos son
+propiedad de la institución o del prestador de servicios médicos que los genera», the patient keeping «derechos de titularidad
+sobre la información», plus the five years «contados a partir de la fecha del último acto médico». **That is why the post
+splits the answer by the form of the sale**: a share sale leaves the generating institución identical and communicates nothing,
+an asset sale by a persona física does not.
+
+**The COFEPRIS half was answered from the current format and the row's trap was avoided by not using the trámite guide as the
+norm.** LGS art. 47 obliges the aviso and **art. 200 Bis, fracción I makes the propietario a declared datum of it**, which is
+the norm-level hook; `Reg_LGS_MPSAM` art. 60 adds that the responsable «al presentar los avisos correspondientes» names the
+activities, in the plural. The procedure then comes from **FF-COFEPRIS-02 in its 4 August 2026 version**, downloaded as `.docx`
+from `gob.mx/cofepris/acciones-y-programas/formatos-vigentes` and read by unzipping `word/document.xml`: its **apartado 1** says
+«Para las homoclaves COFEPRIS-05-018 y COFEPRIS-05-036, seleccione el tipo de trámite a realizar: Alta / Modificación o baja»,
+and its **apartado 7** lists «Datos del Propietario» as the first tipo de modificación with `Dice` / `Debe decir` columns.
+So **a change of titular is a modification of the existing aviso under the same clave, not a new aviso**, and the 2016
+instructivo's «establecimiento nuevo o de una nueva sucursal» is what a new aviso is for. **COFEPRIS-05-056, the modification
+clave that instructivo assigns to servicios de salud, is gone**: it appears nowhere in the current format, which knows only
+05-018 and 05-036, and its `detalleTramite.xhtml?homoclave=COFEPRIS-05-056` sheet returned **404** this run while 05-036 returned
+200. The live 05-036 sheet is now titled «Solicitud del Aviso de funcionamiento, modificación o baja...», free, immediate and
+routed through DIGIPRiS.
+
+**One section was added beyond the row and it is the one a traspaso actually trips.** LFT **art. 41** was read verbatim: employer
+substitution does not affect the labour relations, the substituted employer is jointly liable for six months for obligations
+born before the substitution, **that term runs from the date notice was given to the union or the workers**, and a paragraph
+added DOF 23 April 2021 requires the bienes of the establishment to be transferred for the substitution to take effect. Nothing
+in `blog/es-mx/` carried `sustitución patronal` before this post, checked across all 58 files.
+
+**Environment notes, all from this run.** `gob.mx` answers with a browser UA; the trámite pages render their attachment links by
+script, so the format URL comes from the `formatos-vigentes` page rather than the trámite sheet. **The official instructivo PDF
+of FF-COFEPRIS-02 is an image scan** and `pdftotext` returns nothing from it, so the `.docx` of the format itself is the readable
+route and is better anyway, being the form the applicant fills. `sidof.segob.gob.mx` answered WebFetch and the ~125-character
+quote cap applied, so numeral 5.4 was taken phrase by phrase. **A 404 overwrites the file curl was told to write**, so a
+two-URL probe loop destroyed a good 413 KB download before it was read; fetch to distinct names or check the status first.
