@@ -6647,3 +6647,78 @@ seam yielded three rows where the variant sweep has lately been killing three ca
 adjacent families it checked were both already absorbed, so the seam is real but it is being consumed faster than it
 is found. Either Queue A gets an extension schedule of its own, or three of the four daily runs are re-pointed at
 Queue B and this file says so.
+
+**The 16:00 run of 2 December 2026 wrote `sorveglianza-sanitaria-studio-odontoiatrico` in `blog/it/`.** The hour
+picked the queue, Queue B parsed to 257 rows with exactly three holes, and two of them are the rows the 11:00 run
+added the same day: this Italian one and the Polish `badania-medycyny-pracy-gabinet-stomatologiczny` below it. The
+third is the parked `harmonizacao-orofacial-dentista`, skipped again on its own 12 November instruction and not
+touched; PR #38 was not re-checked, because this run's target is a different row. **Queue B therefore has one
+unwritten row left**, the Polish half, which is the next 16:00 target, and after it both queues are dry again.
+
+**The row's own research held up on every article it named, so nothing had to be re-derived except two things, and
+both are corrections to the row.** First, **the art. 41 fine the row quotes is on the medico competente, not on the
+titolare.** The sanzioni panel reads «Art. 41, co. 3, 5 e 6-bis: sanzione amministrativa pecuniaria da 1.423,83 a
+5.695,36 euro [Art. 58, co. 1, lett. e)]» under the heading «Sanzioni per medico competente», and the datore di
+lavoro's own art. 41 exposure is narrower and larger, «Art. 41, co. 3: da 2.847,69 a 9.397,33 euro [Art. 55, co. 5,
+lett. f)]». A post that attributes the first figure to the studio misstates who pays. The titolare's real exposure
+on this subject is in art. 18: **lett. a)** mancata nomina, arresto da due a quattro mesi o ammenda da 1.500 a 6.000
+euro [art. 55 c.5 lett. d)]; **lett. g)** mancato invio alle visite nelle scadenze, ammenda da 2.847,69 a 5.695,36
+euro [art. 55 c.5 lett. e)]; **lett. bb)** lavoratore adibito alla mansione senza giudizio, da 1.423,83 a 6.407,28
+euro [art. 55 c.5 lett. g)]. Carry those three for any Italian row about the team.
+
+**Second, and this is the find of the run: the row's Titolo X framing was right but incomplete, because
+art. 271, comma 4 is the valve that makes art. 279 itself optional.** In the activities «quali quelle riportate a
+titolo esemplificativo nell'ALLEGATO XLIV», which do not comport «la deliberata intenzione di operare con agenti
+biologici», the datore di lavoro «può prescindere dall'applicazione delle disposizioni di cui agli articoli 273,
+274, commi 1 e 2, 275, comma 3, e **279**, qualora i risultati della valutazione dimostrano che l'attuazione di tali
+misure non è necessaria». Art. 279 is named expressly, and **Allegato XLIV punto 4 is «Attività nei servizi
+sanitari, comprese le unità di isolamento e post mortem»**, so a studio odontoiatrico is squarely in the list. That
+turns the whole post from «quando serve» into «il DVR lo dimostra o non lo dimostra», which is both the honest
+answer and a better one than a periodicity. **Any Italian or Spanish row that cites art. 279 flat should cite
+art. 271 c.4 next to it.**
+
+**Allegato XLVI pays for itself on a dental row and should be read rather than summarised.** Its own legenda gives
+«V: Vaccino efficace disponibile e registrato nella UE» and «D: L'elenco dei lavoratori esposti a questo agente
+biologico deve essere conservato per più di dieci anni dalla fine dell'ultima esposizione nota», and the three
+agents that matter here split on exactly that line: **epatite B is 3(**) with notes V and D, epatite C and HIV 1
+and 2 are 3(**) with note D only.** That is why art. 279 c.2 lett. a) bites for HBV and for nothing else in a
+studio. Two more readings worth carrying. The **doppio asterisco** is punto 6, «rischio d'infezione limitato dato
+che normalmente l'infezione non è trasmessa per via aerea», which is a containment note and not a reassurance
+about needles. And **punto 2 is the cleanest statutory link between the allegato and art. 41** that this family of
+rows has found: the classification «è basata sull'effetto esercitato da tali agenti su lavoratori sani» and does
+not account for precedenti malattie, farmaci, immunodeficienza, gravidanza or allattamento, «fattori dei quali è
+tenuto conto nella sorveglianza sanitaria di cui all'articolo 41».
+
+**The Italian radiology half resolves the same way the Spanish one did, and the source is better aimed.** The row
+left it open; the INAIL answer closes it. **`portaleagentifisici.it`'s `ODONTOIATRICO_Guida_pratica_21_08_30.pdf`
+answers plain curl with HTTP 200** and `pdftotext -layout` reads it cleanly. It is an INAIL and ASL Roma 6
+document, already cited by `radioprotezione-studio-odontoiatrico`, and it says three things verbatim: the ERP's
+art. 131 relazione classifies the studio's workers, who «per l'attività in uno studio odontoiatrico sono quasi
+sempre classificati come "non esposti"»; in that case «non è necessario effettuare la sorveglianza medica e
+dosimetrica dei dipendenti»; and «nel caso specifico del settore dentistico, è estremamente raro che vengano
+individuati lavoratori esposti». **And the figure changes when they are not**: «l'odontoiatra deve procedere alla
+nomina del Medico responsabile della sorveglianza sanitaria che dovrà necessariamente essere un Medico
+Autorizzato», which is a different appointment from the art. 41 medico competente. So Italy's answer to «c'è l'rx,
+quindi visita annuale» is the same shape as Spain's categoria B answer and it is sourceable without Normattiva.
+
+**A possible correction to a published post, flagged rather than made.** The FNOMCeO parere prot. 14856/2022 of
+2 September 2022 relays a Ministero della salute reading under which a studio where the attività sanitaria is
+prestata «dal singolo professionista abilitato, con prevalenza del suo apporto professionale ed intellettuale
+rispetto alla disponibilità di beni strumentali, in assenza di complessità organizzative proprie di una struttura
+o di un servizio sanitario» is «escluso dal campo di applicazione del titolo X-bis». Our published
+`puntura-accidentale-studio-dentistico` reads art. 286-ter's «strutture o servizi sanitari del settore pubblico e
+privato» as covering «uno studio con due riuniti e un'ASO». **Those two sentences are in tension and this run did
+not resolve it**: the parere's criterion is organisational complexity, not headcount, and nothing read this run
+settles where a two-chair studio with one employed ASO falls. This post cites the parere only for what it is about,
+Titolo X-bis and art. 286-sexies, and says in the same breath that it does not mean a studio owes no sorveglianza
+sanitaria. **A future Italian run should either source the Ministero's own comunicazioni (FNOMCeO n. 27 of
+20 March 2014 and n. 44 of 15 June 2016, neither read this run) or amend the puntura post to say that the Titolo
+X-bis boundary is contested.** Do not amend it on the parere alone: the parere is a relay, not the instrument.
+
+**Route facts.** `ispettorato.gov.it` served the 26 MB October 2026 edition to plain curl on the first attempt, and
+its per-article sanzioni panels and footnote apparatus are the reason to prefer it over any article-level source:
+each footnote names the amending act with its G.U. and entry into force, so the version-in-force question answers
+itself inline. `portale.fnomceo.it` and `portaleagentifisici.it` both answered plain curl with HTTP 200.
+**Normattiva was not attempted**, on this file's standing note, and nothing in the post depends on it: the one act
+that would have needed it, d.lgs. 101/2020, is cited only as the INAIL guide reports it, and the sources list says
+so rather than implying a direct read.
