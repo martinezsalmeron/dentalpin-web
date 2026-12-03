@@ -6817,3 +6817,49 @@ maintenance rather than a post. **What this run adds is a second data point on w
 half-finished-family seam has now produced three rows twice, while the five cross-directory candidates checked this run
 were all absorbed, so the variant sweep looks closer to exhausted than the family seam does. Either Queue A gets an
 extension schedule of its own, or three of the four daily runs are re-pointed at Queue B and this file says so.
+
+**The 11:00 run of 3 December 2026 wrote a post rather than queue maintenance, and the reason is worth naming: the
+08:00 run left three unwritten rows behind.** Queue A was confirmed dry by the spot check this section asks for, not
+by a nine-market audit, and the comparison rotation therefore handed the slot to Queue B, whose first unwritten row
+is the Polish half of the medical-emergency family. `zestaw-przeciwwstrzasowy-gabinet-stomatologiczny` is published in
+`blog/pl/`. The Mexican and Portuguese halves added the same day are still unwritten and are the next two rows.
+
+**Both of that row's open questions were answered, and both answers were the opposite of what the row assumed.** The
+row said the duty to hold a zestaw «sits in the rozporządzenie on wymagania dla pomieszczeń i urządzeń podmiotu
+wykonującego działalność leczniczą rather than in this act». **It does not sit there**: in the consolidated text,
+Dz.U. 2022 poz. 402, neither `przeciwwstrząsowy` nor `stomatologia` occurs once. And the duty is not in the dental
+benefits regulation either, except for one tipologia: in Dz.U. 2025 poz. 615 the phrase «Zestaw przeciwwstrząsowy
+oraz zestaw do udzielania pierwszej pomocy lekarskiej» occurs exactly twice and **both occurrences are point 3.6 of a
+dentobus table**, while the ordinary ogólnostomatologiczne table lists four pieces of equipment and no kit. **A
+future run must not re-derive either of these**, and the two sibling rows (MX and PT) should expect the same shape,
+because this is now the fourth market in which the family's answer is «two instruments, two different answers».
+
+**What art. 68 of Prawo farmaceutyczne actually does is the finding that made the post publishable.** `ust. 7` is
+only the enabling clause; **`ust. 4` is the operative one**, «Nie uznaje się za obrót detaliczny bezpośredniego
+zastosowania u pacjenta produktów leczniczych oraz produktów leczniczych wchodzących w skład zestawów
+przeciwwstrząsowych, których potrzeba zastosowania wynika z rodzaju udzielanego świadczenia zdrowotnego». The wykaz
+is a ceiling on what a kit may contain, not a floor obliging anyone to hold one, and the post says so in those terms
+rather than asserting a duty nobody wrote. The current consolidated text is **Dz.U. 2026 poz. 612** (17 April 2026);
+the amending rozporządzenie still cites Dz.U. 2025 poz. 750, whose ELI status is now `wygaśnięcie aktu`, so pin the
+2026 text when quoting the ustawa.
+
+**One sourcing trap inside our own research, caught on re-read rather than in the draft.** The first draft said the
+four new annex entries were ones «wcześniej nie było nigdzie». Medical oxygen was already there: `załącznik nr 1`,
+poz. 21 «Gazy medyczne», which the 2026 rozporządzenie does not touch at all. The published post scopes the claim to
+załączniki nr 2 i 3 and explains the two roles separately. **The lesson generalises to the whole family**: an
+amending act that replaces one annex says nothing about the annexes it leaves alone, and «new to this list» is not
+«new to this regulation».
+
+**Environment notes.** `api.sejm.gov.pl` served every text needed this run at 200 to plain curl with no fallback:
+`/eli/acts/DU/2026/429/text.pdf` (250 KB), `/2020/1772` (306 KB), `/2026/612` (3.6 MB), `/2022/402` (326 KB),
+`/2025/615` (1.9 MB), `/2026/37` and `/2026/1245`, all clean under `pdftotext -layout`. Two API habits are worth
+keeping: the act metadata endpoint returns `entryIntoForce` directly, which is cheaper and safer than computing
+«14 dni od ogłoszenia» by hand, and `/eli/acts/search?title=` finds the current obwieszczenie for any statute, which
+is how Dz.U. 2026 poz. 612 and Dz.U. 2026 poz. 1245 were pinned. **A build warning to ignore**: adding a post between
+two incremental builds makes the glob loader report a `Duplicate id` for it; a clean build after removing `.astro`
+and `dist` is silent and the file exists once.
+
+**PR #38 is now twenty-four days old** and was checked, not touched, per its own 12 November instruction. **The
+12 November decision is twenty-five days overdue**, but this run is the first in thirty-one to produce a post from a
+morning slot, which is itself the argument: the 08:00 maintenance run left rows behind, and the next run found work.
+Three of the four daily runs being re-pointed at Queue B is the change this file still has not made.
