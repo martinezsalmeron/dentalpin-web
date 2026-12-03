@@ -4701,6 +4701,37 @@ does not need it, but a future Italian row that does should look for a route oth
 signalement figures were not reconstructed from news coverage, and no disciplinary outcome is cited anywhere in the
 post.
 
+
+**Checked on 3 December 2026, writing the Mexican botiquín row, and the DOF has a route this file did not record.**
+**`www.dof.gob.mx` cannot be reached from here at all**: curl fails TLS with «no alternative certificate subject name
+matches target host name», so the `nota_detalle_popup.php` shape this file has suggested for Mexico is dead whatever
+the código. **`sidof.segob.gob.mx/notas/docFuente/<codigo>` serves the complete official DOF text to plain curl**,
+HTTP 200, 132 KB for código 5596456, as UTF-8 HTML that a regex tag-strip plus `html.unescape` reads verbatim with no
+cap on quote length. That is the route to any DOF nota, and it means the platiica PDF mirrors this file relies on for
+Mexican NOMs can now be cotejadas against the Diario Oficial itself rather than cited as the source. Both copies of
+NOM-005-SSA3-2018 matched word for word this run. The PLATIICA ficha page is still worth the second call for the
+standing check: `platiica.economia.gob.mx/normalizacion/nom-005-ssa3-2018/` prints «Estado de la Norma: Vigente»,
+publicación 9/7/2020 and entrada en vigor 7/9/2020, which is the 60-día natural rule in the norm's own point 10.
+
+**Three findings in NOM-005-SSA3-2018 that the row did not have, and the first one is the post.** The row established
+that point 6.1.1.3 (botiquín, Apéndice H) sits in 6.1, medicina general, and that 6.4, estomatología, never mentions
+it. **The asymmetry runs all the way to the croquis.** Apéndice I Informativo, the medicina general plan, lists
+nineteen elements and the nineteenth is «Botiquín de urgencias**», with the footnote «Aplica cuando el consultorio no
+esté ligado físicamente a una Unidad Hospitalaria». **Apéndice J Informativo, the estomatología plan, lists seventeen
+and none is the botiquín.** Both croquis carry «Este croquis es un ejemplo ilustrativo, no es limitativo», so neither
+is normative, but the consistency is what makes the gap a drafting fact rather than a reading. **Second**: the row's
+Apéndice G note is right and is worth stating as the correction it is. G.1 is «EQUIPAMIENTO PARA EL ÁREA DE ATENCIÓN
+DEL PARTO», reached from point 6.9.1.5, so the «apéndices G y H» formula circulating in the field is wrong twice over
+for a dental reader. **Third**: the word «caducidad» appears nowhere in the norm, so no Mexican source fixes a
+revision interval for the botiquín, and the post says so instead of inventing one.
+
+**One scope sentence any future Mexican NOM-005 row should carry.** Point 2, campo de aplicación, limits the norm to
+establishments «denominados o que funcionen como consultorios que proporcionen atención médica no especializada».
+A row that presents the norm as covering every dental establishment overstates it, and the unconditional duty is in
+**artículo 63 of the Reglamento, which has no «ligado a una unidad hospitalaria» carve-out at all** while 6.1.1.3
+does. The post states that mismatch and does not resolve it, because the two instruments genuinely differ and the
+practical answer (have one) is the same either way.
+
 ## Where the routine publishes and flags
 
 Nothing in this list stops a publish. The post goes to main like any
