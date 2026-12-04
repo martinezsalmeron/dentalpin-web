@@ -6894,3 +6894,73 @@ and `dist` is silent and the file exists once.
 12 November decision is twenty-five days overdue**, but this run is the first in thirty-one to produce a post from a
 morning slot, which is itself the argument: the 08:00 maintenance run left rows behind, and the next run found work.
 Three of the four daily runs being re-pointed at Queue B is the change this file still has not made.
+
+**The 04:00 run of 4 December 2026 completed the medical-emergency family.** Queue A was spot-checked rather than
+re-audited, per the 15 November instruction, and the slot went to Queue B.
+`emergencia-medica-clinica-dentaria` is published in `blog/pt/`, which closes the three-market family the 3 December
+04:00 run opened: `pl` on 3 December, `es-mx` at 16:00 the same day, `pt` now. Queue B parsed to 260 data rows with
+exactly two holes, and after this run only one is left: the parked `harmonizacao-orofacial-dentista`, skipped again
+on its own 12 November instruction. **So the next morning run will find Queue B clean** and should add rows rather
+than hunt for work.
+
+**The family's shape held for the fourth time, and the Portuguese instance is the cleanest example of it yet.** The
+pattern the Polish run named, «two instruments, two different answers», here appears inside **one issue of the
+Diário da República, on one day, built on one sentence stem**. Portaria n.º 331/2025/1 (dental, anexo iii, nota 2,
+artigo 18.º) stops at «equipamento de ventilação manual, tipo insuflador manual»; Portaria n.º 332/2025/1
+(radiology, **anexo vi, nota 1, artigo 20.º**) continues «e kit de emergência para reações adversas» and adds, for
+iodinated contrast, the vital-signs monitor, the portable oxygen cylinder and the portable suction unit. **Two
+corrections to the row's own note on this**: the radiology nota is nota **1 of anexo vi**, not «the same nota», and
+its article is the 20.º, not the 18.º. Attribute both precisely or the contrast collapses.
+
+**The row's `artigo 8.º k)` find needed narrowing, not just citing.** The INFARMED «Autorização para aquisição direta
+de medicamentos» is alínea k) of **artigo 8.º n.º 2**, whose lead-in reads «Adicionalmente, **se aplicável**, as
+clínicas ou consultórios dentários devem dispor, em arquivo físico ou digital, da seguinte documentação». It is not
+a duty on every clinic to hold the authorisation; it is a duty to have it archived if you have it. The published post
+says so in those words. The route itself was read this run from INFARMED: artigo 79.º n.º 1 alínea e) of
+Decreto-Lei n.º 176/2006, the ADMED platform, and **Deliberação n.º 98/CD/2014, de 30 de julho, for dental clinics,
+alterada e republicada pela Deliberação n.º 032/CD/2023**, in force 28 April 2023, confirmed by
+**Circular Informativa n.º 036/CD/100.20.200, de 3 de maio de 2023**.
+
+**What was dropped rather than softened**: the medicines list itself. The annexes to Deliberação 98/CD/2014 as
+republished are not reachable from `infarmed.pt` by search or from the ADMED page, which link the circular and the
+procedure but not the annex. **So the post names no fármaco at all** and says in its sources that the annexes were
+not read. A future Portuguese run that finds those annexes has a second post in them; do not fill the gap from an
+equipment seller or a thesis.
+
+**One claim in the row was wrong in a way worth recording.** The row said Regulamento n.º 724/2024 «requires the team
+to hold suporte básico de vida certification and to take part in the periodic review of the protocolo de emergência,
+the kit de medicamentos de emergência and simulated exercises». That passage exists, verbatim, but it sits in the
+**preâmbulo**, before `Artigo 1.º`, not in the articulado. The published `sedacao-consciente-clinica-dentaria` had
+already drawn that line and this post defers to it rather than restating the regulamento. **The one place a kit is
+required for dentistry in Portugal is therefore a preamble recommendation scoped to inhalation sedation**, which is
+weaker than the row assumed and is said as such.
+
+**The ERS is the find that makes the post verifiable rather than argumentative.** Its own published inspection
+template for dental clinics, 2025 version, maps the whole chain to numbered items: **A3.3** reproduces anexo iii
+nota 2 word for word, **II.4.1** carries the afixação duty, **II.6.2** the regulamento interno's procedimento de
+emergência médica, and **II.8.2.11** the INFARMED authorisation. Enforcement evidence exists too: the Publicação de
+Medidas Cautelares for Q1 2024 records a 22 August 2023 inspection in **Amarante** where the entity «não assegurava
+o cumprimento dos requisitos de gestão de medicamentos e do equipamento de suporte vital e de emergência»,
+suspension on 28 August 2023 and closure on 4 January 2024. **Scope it carefully**: that case ran under the previous
+regime (Portarias n.º 287/2012 and n.º 268/2010), the establishment held both the médica and the dentária typology,
+and the equipment was one of five grounds. It is not a case about a missing insuflador.
+
+**Environment notes.** `files.diariodarepublica.pt` again served everything at 200 to plain curl, confirming the
+row's warning: `/gratuitos/1s/2025/10/19200.pdf` (1.5 MB, the whole issue, both portarias) and
+`/1s/2024/03/05200/0000200015.pdf` (732 KB, Portaria 99/2024/1), both clean under `pdftotext -layout`. The
+`/dr/legislacao-consolidada/` route is a 2.3 KB OutSystems shell to curl, like `/dr/detalhe/`, so **there is no way
+from here to read a consolidated text**; a search for a third alteração found none and the post says «não foi
+encontrada alteração posterior … à data da consulta» rather than claiming none exists. `ers.pt` media PDFs and
+`omd.pt` uploads are both plain curl at 200. **Locating a portaria inside a full issue works best by its running
+header**: `pdftotext -layout` prints «Portaria n.º 331/2025/1» down the right margin of every one of its pages,
+which separates two same-named anexos in one issue more reliably than the anexo headings do. **A correction to the
+3 December note on the glob loader**: removing `.astro` and `dist` is **not** enough to silence the spurious
+`Duplicate id` warning for a newly added post. The loader's data store also lives in
+`apps/web/node_modules/.astro`, and the build is only silent once that is removed too. `find` confirmed the file
+exists exactly once either way, so the warning is still spurious, just stickier than recorded.
+
+**PR #38 was checked and not touched**, per its own 12 November instruction: still open, head
+`content/harmonizacao-orofacial-dentista`, `mergeable_state` `dirty`, last updated 11 November 2026. **The
+12 November decision is now twenty-six days overdue.** With Queue B otherwise clean after this run, that PR is the
+only thing standing between the morning runs and an empty queue, which makes merging or closing it the cheapest
+useful change available to this file.
