@@ -7032,3 +7032,53 @@ queue maintenance rather than a post. The decision cannot be taken inside a run:
 schedule of its own, or three of the four daily runs are re-pointed at Queue B and this file says so. **PR #38 is
 the smaller and cheaper half of the same problem**: merging or closing it returns one writable row to the queue
 and costs one decision, and it has been waiting since 11 November.
+
+
+**Checked on 4 December 2026, writing the Italian musica in sala d'attesa row, and it corrects that row's own
+hinge in the one direction that matters.** The row was written on the premise that the strongest line available
+was a verifiable absence: that SIAE's «Musica d'ambiente» category list names no studio odontoiatrico, so no
+figure could be published. **SIAE publishes a tariff that covers it.** The category is «Luoghi di lavoro ed
+altro», whose page is titled «Musica di sottofondo in luoghi di lavoro e studi professionali» and whose body
+names «banche, poste, uffici pubblici, studi professionali». From that page hang four tariff prospectuses, and
+one is **`P_4_Sale_d_attesa_2026`, headed «DIRITTO D'AUTORE PER MUSICA DI SOTTOFONDO IN SALE D'ATTESA DI STUDI
+PROFESSIONALI»**, with 2026 base figures of 35,05 € (radio FM), 64,45 € (riproduzione audio), 86,60 € (TV) and
+255,75 € (riproduzione video), al netto dell'IVA, plus multi-device reductions, a 100% surcharge over 40", a 10%
+per extra speaker, seasonal fractions and the 28 February renewal date from the separate
+`Termini_pagamento_Md_A` PDF. **So the row's «no price goes in the post» instruction was wrong for Italy, and a
+run that had followed it would have published a verifiable absence that is not absent.** The mechanic worth
+keeping: SIAE's tariff PDFs are not on siae.it, they are on `d2aod8qfhzlk6j.cloudfront.net/SITOIS/`, so WebFetch
+of the category page reports «tariffs are only in linked PDFs» and a run stops there. **Curl the category page
+and grep for `href="[^"]*\.pdf`**; the filenames are self-describing.
+
+**The second correction is to the case law, and it runs the opposite way to what the row predicted.** The row
+framed Reha Training as having «re-based» Del Corso, so that a post presenting 2012 as the last word is «four
+years out of date». Read in full from CELLAR, C-117/15 does not undercut Del Corso on a dental practice, it
+**restates it**: at point 52 the Grand Chamber recalls that for phonograms in a studio dentistico the patients
+«non attribuiscono nessuna importanza a tale diffusione, cosicché quest'ultima non è idonea a determinare un
+aumento di attrattiva e quindi di clientela di tale studio». What Reha Training changes is the scope of the
+criteria, not the outcome: its operative part requires «gli stessi criteri interpretativi» for art. 3(1) of
+2001/29 and art. 8(2) of **2006/115** (not 92/100, which is what the row says and what Del Corso applied ratione
+temporis, per its own points 17 and 18). The honest conclusion, and the one the post was built on, is that the
+criteria that would decide the SIAE side are the same ones that in 2012 went against the collecting society on
+all three limbs. **The de/ and pt-br/ rows of this family carry the same «re-based» framing and it should be
+re-derived, not inherited.**
+
+**Three source mechanics, two of them new.** The CELLAR route recorded on 4 December works and serves Italian:
+`curl -sSL -H "Accept: application/xhtml+xml" -H "Accept-Language: ita"
+https://publications.europa.eu/resource/celex/<CELEX>`, 118 KB and 100 KB for the two judgments. **`-L` is not
+optional**: without it the endpoint answers **303 with an empty body**, which the previous run's note does not
+mention and which reads exactly like a dead host. Paragraph numbers survive the fetch as standalone lines, so a
+tag-strip plus a regex for `^\d{1,3}$` gives a paragraph-indexed dictionary and quotes can be cited by point
+number rather than by offset. **SCF's own tariffario is the clean primary source for the other half**:
+`scfitalia.it/kdocs/2239243/tariffario_2026.pdf`, 46 pages, answered plain curl, and its «Quale differenza con
+SIAE?» box states the two-society split in SCF's own words. Its alphabetical index has about fifty categories
+including FARMACIE, BANCHE and CASE DI CURA and **no studi professionali and no sale d'attesa**; its LUOGHI DI
+LAVORO entry is scoped to «uffici pubblici, stabilimenti industriali, mense, spacci aziendali, depositi merci,
+bar e locali comuni riservati ai dipendenti» and priced per numero di dipendenti, so it is not the waiting-room
+tariff a reader would otherwise assume it to be.
+
+**One thing deliberately not claimed.** No Italian decision applying the authors' right to a dental waiting room
+was sourced this run, and the post says so rather than filling the gap: it states that the valutazione dei fatti
+belongs to the national judge, per point 93 of C-135/10. Every euro figure in the post comes from the two
+collecting societies' own published prospectuses, and nothing was taken from a commercialista blog, which is
+where every other number on this subject comes from.
