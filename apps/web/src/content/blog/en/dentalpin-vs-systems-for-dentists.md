@@ -1,11 +1,12 @@
 ---
-title: "Dentalpin vs Systems for Dentists: three decades of NHS work, on a Windows server"
-description: "Systems for Dentists runs on Windows with a Firebird database and publishes no price. Sourced from their own pages, specs and downloads, September 2026."
+title: "Dentalpin vs Systems for Dentists: three decades of NHS work, cloud or self-hosted"
+description: "Systems for Dentists publishes no price and, since its site was rebuilt, no hardware or OS requirements either. Sourced from their own pages, re-checked December 2026."
 pubDate: 2026-09-11
+updatedDate: 2026-12-05
 tags: [comparison, systems-for-dentists, uk, nhs, dental-software]
 ---
 
-Systems for Dentists puts 1987 in its copyright line and the NHS in the middle of its product, where most of this industry treats NHS work as a feature. Read the two pages nobody reads, Tech requirements and Downloads, and you also learn the architecture underneath it: Windows on the server, Windows on every workstation, and Firebird offered as a utility beside the installer.
+Systems for Dentists has been building for UK dentistry since 1987, and the NHS sits in the middle of its product, where most of this industry treats NHS work as a feature. Its site was rebuilt since this comparison was first written, and the new one offers two deployment options, cloud-hosted and self-hosted, without publishing the hardware or operating system behind either.
 
 We make Dentalpin, so we are not neutral. What we can be is accurate.
 
@@ -13,7 +14,7 @@ We make Dentalpin, so we are not neutral. What we can be is accurate.
 
 ## In thirty seconds
 
-**Systems for Dentists** is a Newcastle company that calls itself "one of the UK's Big Three Dental Practice Management Software providers" and "the UK's longest-running" one. It ships automated NHS transmissions, UDA tracking and integrated FP17 forms, a patient portal with online payments, periodontal charting with BPE scoring, and ten named imaging bridges. It answers a published phone number on weekdays.
+**Systems for Dentists** is a Newcastle company founded in 1987, with "almost four decades of dental software knowledge" behind it. It ships NHS transmission and claim handling across England, Scotland, Wales and the Isle of Man, a patient portal with online payments, periodontal charting with BPE scoring, and over 40 named imaging bridges. It answers a published phone number on weekdays.
 
 **Dentalpin** is open source and costs nothing to license: no fee per surgery, per dentist or per patient, the code published, the records on hardware you choose. In exchange it is from 2026, somebody has to own the server, it bridges to no imaging system, and it submits nothing to the NHS.
 
@@ -25,35 +26,23 @@ The question that decides between them is whether you do NHS dentistry. If you d
 
 ## What Systems for Dentists is
 
-A Windows practice management system published by Systems for Dentists Limited, trading from Principal House, Back Grove Avenue, Gosforth, Newcastle-Upon-Tyne. Their terms page gives the registered office as Rosehill, New Barn Lane, Cheltenham, GL52 3LZ and the company registration number as 02199244, registered in England and Wales.
+A practice management system published by Systems for Dentists Limited, trading from Suite 9, Q11, Quorum Business Park, Newcastle upon Tyne, NE12 8BU. Their terms page gives the registered office as Rosehill, New Barn Lane, Cheltenham, GL52 3LZ and the company registration number as 02199244, registered in England and Wales.
 
-The About page dates the company by claim rather than by year: "the UK's longest-running Dental Practice Management Software (DPMS) provider, with a legacy of innovation stretching back over three decades". The footer is more precise, and reads "Copyright (c) 1987 - 2025 Systems for Dentists Limited".
+The About page no longer makes the claims this comparison first sourced, that they are one of the UK's "Big Three" and its "longest-running" DPMS provider. What it says now is plainer: "Founded in Newcastle upon Tyne in 1987" and "Almost four decades of dental software knowledge, still rooted in practical service." It also no longer publishes a customer or practice count of any kind, where it previously said "thousands of dental professionals".
 
-The NHS side is where the depth is, and it is specific rather than a badge:
+The NHS side covers NHS England, NHS Scotland, NHS Wales and NHS IOM, described on the product page as "Efficient NHS England transmission and claim handling". The specifics this comparison previously sourced here — integrated FP17 forms, UDA forecasting, real-time eligibility checking, and a published Transmissions guide — no longer appear on the current site. Their user guides are now organised by role rather than by named PDF, and "transmissions" is listed among the roles.
 
-- **Automated NHS transmissions and claims**, with integrated FP17 forms and NHS number lookup.
-- **UDA management and forecasting**, plus NHS contract performance monitoring and real-time eligibility checking.
-- **A Transmissions guide** published as a PDF, covering how to submit courses of treatment, track UDAs and manage NHS responses.
+Around that sits a broad clinical and front-desk product. The patient portal gives "secure online access to appointments, forms, payments and key information": online booking, account and payment management (Clover or Stripe), personal-details updates and digital treatment-plan approval. Periodontal charting records BPE scores and full pocket charts and tracks change between visits. Clinical notes are "templated notes that keep records consistent and complete across every clinician" — the same-day-editing restriction and the audit trail detail this comparison flagged before no longer appear on the page.
 
-Around that sits a broad clinical and front-desk product. The patient portal does online booking, digital forms and medical history updates, secure messaging, online payment, treatment plan acceptance and "Document and X-ray access". Periodontal charting records recession, pocket depth and mobility on 2, 4 or 6 points with a user-defined starting direction and BPE scoring. Clinical notes are templated with rich text, spell check and search.
+A Referral Management System is still listed among the Practice Management features, though the NHS Trusts page that previously claimed integration "with existing NHS systems including PAS, EPR, and national databases" and described the product as "HL7 FHIR compliant" has been rewritten and no longer makes either claim.
 
-Two details in the feature list are worth more than their billing. The appointment history records "date, time, user, and computer for all changes", so the audit trail names the machine and not only the user.
-
-The other is one line under clinical notes: "Same-day editing of notes". Read plainly that describes a record that stops being editable after the day it was written, which is a defensible design for clinical documentation and an awkward one if a colleague writes up a visit the next morning. Their page does not spell out which, so ask.
-
-They also publish a referral management system aimed at NHS Trusts and community dental services, and their NHS Trusts page claims integration "with existing NHS systems including PAS, EPR, and national databases" and describes the product as "HL7 FHIR compliant".
-
-Imaging is handled through bridges rather than built in. The compatibility list names DBSWin, Schick, Digora, Dental Eye, MediaDent, Blue Soft, Pattersons, Medivision, Prolmage and Florida Probe, with "custom links available on request", and card payments run through Clover machines.
+Imaging is handled through bridges rather than built in, and the list has grown: it now names over 40 systems, including Dexis, iTero, Carestream, Schick, Digora, Sidexis, Kodak and KaVo, with Clover and Stripe for payments (Stripe marked "in development") and an AI-powered reception integration also marked "in development".
 
 ### What runs it
 
-The home page offers "Cloud & Local Hosting Solutions" and "Flexible Deployment Options - Choose cloud-based for anywhere access or on-premise for complete control". The Tech requirements section on the same site publishes one architecture, and it is a Windows one.
+The site now describes two hosting options rather than a single architecture: "Cloud Hosted", where Systems for Dentists manages the underlying infrastructure and you reach it securely from multiple sites, and "Self-Hosted", where you keep control of your own infrastructure with their software and support on top. Neither page states the operating system, CPU or RAM either option needs, so the Windows-only specification this comparison previously sourced from a dedicated Tech requirements page is no longer published anywhere we could find, and we are not restating it.
 
-The recommended server is "Windows 10 or Windows Server 2012 r2 or newer" with a quad core CPU, 16 GB of RAM and two drives. The minimum client is Windows 10 with 2 GB of RAM, the recommended client a Windows 10 machine with an "Intel core i3/i5 8000 series or better". No macOS, no Linux and no browser appears in any of the four specification lists.
-
-The Downloads page fills in the rest. The current release is Version 6, build 6.25.5.27 dated 27/05/2025, distributed as an installer, and the utilities offered alongside it are Firebird Win32 / Win64, WebView2 and the Microsoft Visual C++ 2015-2022 Redistributable. Firebird is a database engine, and it is published there as a utility for their own software, which tells you more about the shape of the product than the marketing pages do.
-
-> **The remote access is the same Windows program, published remotely.** Step 4 of their own onboarding reads "Install Winflector and apply licenses", and Winflector's publisher describes it as "remote access to Windows applications" and an alternative to Remote Desktop Services and Citrix. That is a legitimate way to reach a desktop application from anywhere, and it is not the same thing as software that runs in a browser, so ask which one you are buying.
+The current release, per their release notes, is version 6.26.11.5, dated 1 December 2026. The Firebird, WebView2 and Visual C++ Redistributable utilities this comparison previously sourced from a Downloads page are no longer listed there, and no page we checked names the database engine behind the product.
 
 Remote support runs through LogMeIn Rescue, with a six-digit pin from a technician.
 
@@ -76,56 +65,52 @@ Only verifiable rows. Where nothing is published, the row says so.
 | | Systems for Dentists | Dentalpin |
 |---|---|---|
 | Model | Commercial licence and support | Open source (BSL 1.1, Apache 2.0 after 4 years) |
-| NHS transmissions, UDA, FP17 | ✓ Built in | ✗ Nothing |
-| Patient portal | ✓ Booking, forms, payments, x-ray access | ✗ Listed as coming soon |
-| Imaging bridges | ✓ Ten systems named | ✗ None |
-| Years in market | ✓ Copyright line starts 1987 | ✗ Since 2026 |
+| NHS transmissions and claim handling | ✓ Built in, NHS England/Scotland/Wales/IOM | ✗ Nothing |
+| Patient portal | ✓ Booking, forms, payments, treatment approval | ✗ Listed as coming soon |
+| Imaging bridges | ✓ Over 40 systems named | ✗ None |
+| Years in market | ✓ Founded 1987 | ✗ Since 2026 |
 | Published support line and hours | ✓ Phone, Mon to Fri | ✗ Telegram and GitHub |
-| Staffed migration | ✓ Test conversion, live conversion, on-site training | ~ Self-service import tool |
-| Server | ✗ Windows, per the published specs | ✓ Any Docker host |
-| Client machines | ✗ Windows 10 in all four spec lists | ✓ Any modern browser |
-| Database | Firebird, published as a utility on their Downloads page | PostgreSQL |
+| Staffed migration | ✓ Test conversion, on-site training | ~ Self-service import tool |
+| Hosting | ~ Cloud-hosted or self-hosted; OS/hardware not published | ✓ Any Docker host, any modern browser |
 | Published price | ✗ No pricing page exists | ✓ £0, everything included |
 | Source code | ✗ Not available | ✓ Published on GitHub |
 | API documentation | ✗ Not on any page consulted | ✓ Full REST, OpenAPI |
 | Customer contract | ✗ Not published, issued during onboarding | ✓ Licence published |
-| Install base | ~ "thousands of dental professionals", no figure | ✗ Very few so far |
+| Install base | ✗ No figure published | ✗ Very few so far |
 
 Several of those rows deserve the detail behind them.
 
 ## What Systems for Dentists does not publish
 
-**A price.** Their sitemap lists 26 URLs and none of them is a pricing page, no figure appears on any page consulted, and `/pricing.html` serves the Features page rather than a tariff. Every route through the site ends at "Book a Demo".
+**A price.** Their sitemap lists 38 URLs and none of them is a pricing page, and no figure appears on any page consulted. Every route through the site ends at "Book a Demo", which asks for your current software and says only that "the sales team will come back to you within one working day".
 
-Their testimonials page carries practices making the price argument for them, one saying the software is "less expensive than the leading offers in the market" and another that it was "cheaper than the other systems". Those are customers' words about their own quotes, not a published rate, and they are not a number you can budget against.
+**A customer contract.** The Terms page governs use of the website only, and no service agreement, SLA or contract terms appear on any page we checked. Their onboarding page describes five steps — Planning & Preparation, Data Validation, Personalisation, Training & Go-Live and Post-Launch Support — without naming a contract, an SLA or a Direct Debit mandate at any of them, so contract length, notice period and what happens to your data on the way out are all things to ask for in writing before you sign.
 
-**A customer contract.** The Terms & Conditions page governs use of the website only. The service agreement exists, because step 3 of the onboarding is "Issue and complete SLA & Direct Debit Mandate", but it is not on the open web, so contract length, notice period, what happens to your Firebird database on the way out and the terms of that SLA are all things to ask for in writing before you sign.
+**An uptime figure, or any certification.** Their status page shows current system status and an incident history, but no availability percentage, no ISO 27001, no Cyber Essentials and no NHS Data Security and Protection Toolkit status appears on it or on any other page consulted. For a product sold to NHS Trusts that is the first thing to ask their sales team, and the answer may well be good.
 
-**An uptime figure, or any certification.** No availability percentage, no ISO 27001, no Cyber Essentials and no NHS Data Security and Protection Toolkit status appears on any page consulted. For a product sold to NHS Trusts that is the first thing to ask their sales team, and the answer may well be good.
+**Where hosted data lives.** Their privacy policy has been rewritten since this comparison first ran. The outdated "Data Protection Act 1998" citation and the GBP10 subject-access fee it previously stated are both gone; it now says plainly that "this policy does not cover patient or practice data processed within SfD software on behalf of dental practices" and that the practice itself is the data controller. It still does not say where the cloud-hosted option physically stores clinical data.
 
-**Where hosted data lives.** The privacy policy covers website visitors rather than patient records, and it is dated by its own text: it tells you your access rights come from "The Data Protection Act 1998" and that a request "may be subject to payment of a fee of GBP10". The Data Protection Act 2018 replaced that statute, and the fee went with it. Nothing on the pages consulted says where the cloud-hosted option stores clinical data.
+**An install base.** No customer or practice count appears anywhere on the current site. The "thousands of dental professionals" figure and the "2 or 200 practices" / "50+ location groups" range this comparison previously cited have both been removed.
 
-**An install base.** "Thousands of dental professionals" is the figure, repeated on three pages. The groups page adds "2 or 200 practices" and "50+ location groups" as the range they serve, which is a description of the market rather than a count of customers.
-
-**API documentation.** The NHS Trusts page claims HL7 FHIR compliance and "secure data exchange protocols", and no developer documentation, endpoint list or integration guide appears anywhere on the site.
+**API documentation.** No developer documentation, endpoint list or integration guide appears anywhere on the site, and the HL7 FHIR compliance claim this comparison previously cited from their NHS Trusts page has been removed along with the rest of that page's content.
 
 ## Choose Systems for Dentists if
 
 This is not a formality. For a large share of UK practices, these are decisive.
 
-- **You do NHS dentistry.** Automated transmissions, FP17 forms, UDA tracking and forecasting, eligibility checking and contract monitoring, plus a published guide on managing NHS responses. We do none of it, and no amount of open source makes up for a claim you cannot submit.
-- **You are an NHS Trust or a community dental service.** The referral management system, the multi-site pathways and the reporting aimed at commissioners are built for exactly that buyer, and almost nobody else builds for it.
-- **You want a phone number and named hours.** Support on 0191 500 6789, Monday to Thursday 08:30 to 17:30 and Friday to 17:00. We have Telegram and GitHub issues.
-- **You want someone else to do the migration.** A test conversion with quality checks, a live conversion, on-site training for the whole team, a day of floorwalking and a Hypercare phase with daily check-ins and NHS transmissions monitored while you settle in.
-- **You take intraoral x-rays.** Ten named imaging systems with custom bridges on request. We store images in the record and integrate with none of them.
-- **You want a patient portal today.** Booking, forms, medical history updates, payments, plan acceptance and x-ray access, ready made. Ours is still on the coming soon list.
+- **You do NHS dentistry.** Automated NHS transmission and claim handling across England, Scotland, Wales and the Isle of Man. We do none of it, and no amount of open source makes up for a claim you cannot submit.
+- **You run a multi-site group or an NHS Trust.** A referral management system and multi-site management tools built for exactly that buyer, and almost nobody else builds for it. The NHS-systems integration detail (PAS, EPR, HL7 FHIR) their NHS Trusts page once claimed is no longer published, so ask for specifics in writing.
+- **You want a phone number and named hours.** Support on 0191 500 6789, Monday to Thursday 08:30 to 17:30 and Friday 08:40 to 17:00. We have Telegram and GitHub issues.
+- **You want someone else to do the migration.** Test conversions as part of their Data Validation step and on-site training delivered at your practice, with Post-Launch Support after go-live.
+- **You take intraoral x-rays.** Over 40 named imaging systems, with more in development. We store images in the record and integrate with none of them.
+- **You want a patient portal today.** Booking, forms, payments and treatment-plan approval, ready made. Ours is still on the coming soon list.
 - **You have no technical staff and do not want any.** Dentalpin is self-hosted. Somebody has to own the server and the backups.
 
 ## Choose Dentalpin if
 
 - **You are wholly private.** Everything above about the NHS stops applying, and the question becomes who holds the records and what you pay as the practice grows.
 - **You want to know the price before the demo call.** Ours is published and it is zero. Theirs is a conversation.
-- **You do not want to buy Windows to run your practice software.** Their published specifications name Windows on the server and Windows on every workstation. Ours runs in a browser, on whatever the machine is.
+- **You want to know what your software runs on.** Their site names cloud-hosted or self-hosted as the options but not the hardware or operating system behind either. Ours runs in a browser, self-hosted on any Docker host.
 - **You want to read the code that stores clinical records.** It is on GitHub, and so is the licence.
 - **You want to integrate and automate.** A documented REST API with an OpenAPI schema, rather than a compliance claim with no developer documentation behind it.
 - **Getting your data out should not require a support ticket.** It is your PostgreSQL database, on your machine, always.
@@ -149,30 +134,34 @@ Systems for Dentists does this for you instead, which for most practices is the 
 
 ## The honest read
 
-For a practice doing NHS work in the UK, Systems for Dentists is the sensible choice today and this comparison is not going to pretend otherwise. Transmissions, FP17s and UDA forecasting are years of unglamorous work that nobody enjoys, they are the daily reality of the job, and we have not done them.
+For a practice doing NHS work in the UK, Systems for Dentists is the sensible choice today and this comparison is not going to pretend otherwise. NHS transmissions and claims handling are years of unglamorous work that nobody enjoys, they are the daily reality of the job, and we have not done them.
 
-What we would push back on is the framing that the rest follows from it. A price you can only get on a call, a contract that is not on the open web, a Windows-only estate and a privacy policy still citing the 1998 Act are decisions, not consequences of doing NHS dentistry well.
+What we would push back on is the framing that the rest follows from it. A price you can only get on a call and a contract that is not on the open web are decisions, not consequences of doing NHS dentistry well.
 
 Dentalpin is the other bet: that the software holding a practice's clinical records should be readable and ownable by that practice, price included. It is younger and it shows. You can [see what it costs](/en/pricing/), [try the demo](https://demo.dentalpin.com) without installing anything, or [stand it up on your own server in three minutes](/en/blog/install-dentalpin-in-three-minutes/) and judge it yourself.
 
 ## Sources
 
-All consulted on 11 September 2026.
+All consulted on 11 September 2026, and re-checked on 5 December 2026, when sfd.co turned out to have been rebuilt on a new URL structure since the first check. Several claims that depended on pages which no longer exist in their old form — the "Big Three"/"longest-running" framing, the FP17/UDA/HL7 FHIR specifics, the Windows hardware specification, the Firebird/WebView2 utilities, the install-base figures and the testimonials quoted on price — were removed or rewritten to match what the rebuilt site actually says today; the outdated Data Protection Act 1998 citation and GBP10 fee this comparison flagged in their privacy policy are also gone, which we note as a correction in their favour, not a fault:
 
-- [Systems for Dentists home page](https://www.sfd.co/): "Cloud & Local Hosting Solutions", "Flexible Deployment Options", "Developed with UK dental professionals over 30+ years", the feature summary and the support hours and phone numbers.
-- [About us](https://www.sfd.co/about-us.html): "one of the UK's Big Three", "the UK's longest-running Dental Practice Management Software (DPMS) provider", Newcastle upon Tyne, "trusted by thousands of dental professionals".
-- [Product, features, onboarding and tech requirements](https://www.sfd.co/product.html): the full feature list, the patient portal, NHS integration, periodontal charting and BPE scoring, "Same-day editing of notes", the imaging compatibility list, Clover payments, the five onboarding steps including "Install Winflector and apply licenses" and "Issue and complete SLA & Direct Debit Mandate", and all four hardware specification lists.
-- [Downloads](https://www.sfd.co/downloads.html): Version 6 build 6.25.5.27 dated 27/05/2025, Version 5, and the Firebird, WebView2 and Visual C++ utilities.
-- [NHS Trusts](https://www.sfd.co/nhs-trusts.html): PAS and EPR integration and the "HL7 FHIR compliant" claim.
-- [Dental Groups](https://www.sfd.co/dental-groups.html): "2 or 200 practices" and "50+ location groups".
-- [User guides](https://www.sfd.co/user-guides.html): the seven published PDF guides, including the Transmissions guide.
-- [Terms & Conditions](https://www.sfd.co/terms-conditions.html): registered office in Cheltenham, company number 02199244, and the website-only scope.
-- [Privacy](https://www.sfd.co/privacy.html): the Data Protection Act 1998 reference and the GBP10 subject access fee, against the [Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/contents) on legislation.gov.uk.
-- [Testimonials](https://www.sfd.co/testimonials.html): the two customer statements about price quoted above.
-- [Connect to a technician](https://www.sfd.co/connect-to-technician.html): LogMeIn Rescue remote support.
-- [Winflector](https://www.winflector.com/en/), for what Winflector is, quoted from its own publisher rather than from Systems for Dentists.
+- [Systems for Dentists home page](https://www.sfd.co/): support hours and phone numbers, and the "Cloud Hosting" tile.
+- [About](https://www.sfd.co/company/about): "Founded in Newcastle upon Tyne in 1987", "Almost four decades of dental software knowledge", office address, and the absence of any "Big Three", "longest-running" or customer-count claim.
+- [Key features](https://www.sfd.co/product/key-features): the Practice Management, Clinical Management, Reporting & Analytics, NHS Dentistry and Patient Portal feature lists, "Efficient NHS England transmission and claim handling", "Templated notes that keep records consistent and complete across every clinician", and the absence of the same-day-editing and audit-trail detail previously cited.
+- [Product solutions](https://www.sfd.co/product/solutions): "Cloud Hosted" and "Self-Hosted" deployment options, with no hardware or OS requirements published for either.
+- [Product integrations](https://www.sfd.co/product/integrations): the 40+ imaging systems, Clover and Stripe (Stripe "in development"), and the patient-engagement integrations.
+- [Onboarding](https://www.sfd.co/product/onboarding): the five-step process (Planning & Preparation, Data Validation, Personalisation, Training & Go-Live, Post-Launch Support), with no Winflector, SLA or Direct Debit mandate step.
+- [Book a demo](https://www.sfd.co/product/book-a-demo): the current-software dropdown (Bridge-IT, Carestream R4, Carestream Sensei, Dentsys Edge, Do-IT, iSmile, Orthotrac, OrthoBridge, Pearl, SOE Dentally, SOE Exact) and the absence of any price or timeline.
+- [Release notes, v6.26.11.5](https://www.sfd.co/updates/release-notes/v6-6-26-11-5): the current version number and its 1 December 2026 release date.
+- [NHS Trusts](https://www.sfd.co/nhs-trusts.html): now a generic description of NHS and community-service support, with no PAS/EPR integration or "HL7 FHIR compliant" claim.
+- [Dental Groups](https://www.sfd.co/dental-groups.html): no "2 or 200 practices" or "50+ location groups" figures remain.
+- [User guides](https://www.sfd.co/user-guides.html): guides now organised by role rather than by named PDF; "transmissions" is one of the listed roles.
+- [Terms](https://www.sfd.co/company/terms): registered office in Cheltenham, company number 02199244, and the website-only scope.
+- [Privacy](https://www.sfd.co/company/privacy): no Data Protection Act 1998 or GBP10 reference; states the policy does not cover patient/practice data processed within SfD software, and the practice is the controller.
+- [Status](https://www.sfd.co/support/status): current status and incident history, with no uptime figure or security certification.
+- [Support contact](https://www.sfd.co/support/contact): support phone and email.
+- [Connect to a technician](https://www.sfd.co/support/remote-support): LogMeIn Rescue remote support with a six-digit pin.
 - [Dentalpin licence](https://github.com/martinezsalmeron/dentalpin/blob/main/LICENSE) and [source code](https://github.com/martinezsalmeron/dentalpin).
 
-Three checks worth stating: sfd.co has no pricing page, with none in its own sitemap and `/pricing.html` serving the Features page instead; no uptime figure, no ISO certification, no Cyber Essentials and no NHS Data Security and Protection Toolkit status appears on any page consulted; and no customer contract or SLA is published, so this comparison asserts nothing about contract length, notice period or exit terms.
+Two checks worth stating: sfd.co still has no pricing page, now across 38 sitemap URLs; and no uptime figure, no ISO certification, no Cyber Essentials and no NHS Data Security and Protection Toolkit status appears on any page consulted, including the dedicated status page.
 
 Something wrong or out of date here? [Tell us](https://github.com/martinezsalmeron/dentalpin/discussions) and we will fix it. That goes for Systems for Dentists too.
