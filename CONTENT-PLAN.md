@@ -7275,3 +7275,57 @@ judgments as PDFs by docket number and appeared in the intent search; it was **n
 and not a verified route.
 
 **Nothing was published this run.** Per the *both queues empty* rule, only the plan changed.
+
+**The 11:00 run of 6 December 2026 published the Polish refusal-of-treatment row added three hours earlier**, so the
+morning slot took Queue B per the *Queue A ran dry* rule: the spot check found no vendor added to any A-section since
+the 15 November drain, and comparisons per directory still read `de` 13, `fr` 13, `it` 14, `es` 17, `pl` 17, `pt` 20,
+`es-mx` 21, `en` 22, `pt-br` 23, which is the drain's own table plus nothing. `pl/odmowa-leczenia-pacjenta-gabinet-stomatologiczny`
+is the one file the row was due, and it closes the seven-directory refusal family the 29 November row predicted.
+
+**The 3 December `/references` rule paid for itself twice this run, and in both directions.** On the ustawa o zawodach
+lekarza i lekarza dentysty the rule cleared the citation: `api.sejm.gov.pl/eli/acts/DU/1997/152` has status «akt posiada
+tekst jednolity», «Inf. o tekście jednolitym» resolves it to **Dz. U. z 2026 r. poz. 37** (obwieszczenie of 4 December
+2025), and that act's own `/references` holds **«Nowelizacje po tekście jednolitym» with two entries**, Dz. U. 2026
+poz. 203 and poz. 791. Both were fetched and read: poz. 203 amends **only art. 7**, and poz. 791's Art. 1 has exactly
+seven points, touching **art. 3 ust. 5 and ust. 8, art. 15b, 15d, 15f, 15g, 15h and 41a**. Neither reaches art. 30,
+art. 38 or art. 3 ust. 1, so the tekst jednolity was quotable verbatim, and saying so in the post is itself a
+verifiable line. On the **ogólne warunki umów** the same rule caught the opposite case and a published post would have
+been wrong without it. The OWU tekst jednolity is **Dz. U. z 2026 r. poz. 712** (obwieszczenie MZ of 20 May 2026) and
+three rozporządzenia follow it: **poz. 863** (26 June 2026, in force 1 July 2026) **replaces § 13 ust. 1 outright**, so
+the consolidated text carries superseded wording for that paragraph; **poz. 1137** (25 August 2026, in force
+1 November 2026) touches **§ 30 ust. 1 pkt 1** but only adds a new **lit. h** and leaves **lit. d** alone; **poz. 1409**
+touches neither. The cheap check that found all three: `pdftotext -layout` each amendment and
+`grep -oE "§ [0-9]+[a-z]*" | sort -u`, which prints the amended paragraphs in one line per act.
+
+**The NFZ asymmetry this family of posts keeps asking about has a clean textual answer, and it is not a narrowing.**
+Art. 38 is addressed to the lekarz; the OWU binds the **świadczeniodawca**, and its § 2 ust. 1 pkt 8 names **leczenie
+stomatologiczne** as a contract subject, so it reaches the gabinet directly. The OWU **never mentions art. 38 and does
+not condition it**. What it does is attach a **kara umowna of up to 2 % of the kwota zobowiązania per established
+breach** for «nieuzasadnionej odmowy udzielenia świadczeń świadczeniobiorcy» (**§ 30 ust. 1 pkt 1 lit. d**), on top of
+the availability duties in **§ 9 ust. 1** and **§ 13 ust. 1 and ust. 4**. So the two instruments run in parallel: the
+statute permits the refusal, the contract asks the practice whether it was justified, and the art. 38 ust. 4 entry is
+the same document that answers the second question in a kontrola. **§ 30 ust. 1 is also conditional** on the contract
+stipulating kary umowne at all and on the breach arising «z przyczyn leżących po stronie świadczeniodawcy»; a post that
+states the 2 % without those two conditions overstates it.
+
+**Two findings in the statute's own wording that no commercial page on this query has, and they are the post.**
+First, **art. 3 ust. 1** («Ilekroć w przepisach ustawy jest mowa o lekarzu bez bliższego określenia, rozumie się przez
+to również lekarza dentystę») is what makes art. 38 a dental provision at all, and it is worth quoting rather than
+assuming. Second, **art. 38 distributes its duties unevenly**: ust. 1 covers «nie podjąć lub odstąpić», but ust. 2 and
+ust. 4 both open «w przypadku odstąpienia od leczenia», so the statute attaches the notice, the signposting and the
+documentation duty to **odstąpienie** and not to **niepodjęcie**. The **Kodeks Etyki Lekarskiej closes that gap and is
+the stricter of the two instruments**: art. 7 of the text adopted by uchwała nr 5 of the Nadzwyczajny XVI Krajowy Zjazd
+Lekarzy of 18 May 2024, **in force since 1 January 2025**, requires «szczególnie uzasadnione wypadki», a threshold the
+ustawa does not set, and its second sentence signposts for both («nie podejmując albo odstępując»). Cite it from the
+NIL's own PDF, `nil.org.pl/uploaded_files/art_1716532029_kel-2024.pdf` (**200 to curl with `-L`, 220 537 bytes,
+18 pages, clean `pdftotext`**), and as an act of professional self-government, never as a statute. **art. 38 ust. 3
+names only «stosunku pracy lub w ramach służby»**, so the przełożony's consent does not arise from it for a dentist on
+a civil-law contract, which is the common Polish arrangement and the question the published pages answer backwards.
+
+**Environment notes.** `api.sejm.gov.pl` served act metadata, `/references` and `/text.pdf` at 200 throughout, for six
+different acts, so the Polish ELI route is in good health for a fourth consecutive run. `/eli/acts/search` needs
+`curl -G --data-urlencode`: a query with raw accented characters in the URL returned a non-JSON body. `nil.org.pl`
+serves its PDFs to plain curl and needs `-L`. **Not used and not needed this run**: `sn.pl`, `pip.gov.pl` and the
+RPWDL, which belong to the second Polish row, and the ustawa o świadczeniach opieki zdrowotnej, whose tekst jednolity
+(Dz. U. z 2025 r. poz. 1461) carries **seven** post-TJ nowelizacje; the OWU rozporządzenie answered the NFZ half on its
+own, so none of those seven had to be read. Worth knowing before the next run that needs that act.
