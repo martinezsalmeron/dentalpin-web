@@ -115,7 +115,7 @@ De todo lo anterior, lo único que hace que la inspección ocurra es una fecha a
 
 *Una pantalla de informes. La fecha de la próxima revisión solo sirve cuando se puede sacar la lista completa el día que la piden.*
 
-En [Dentalpin](/es/precios/) la ficha de cada equipo lleva su fecha de próxima revisión y el certificado adjunto, que es exactamente el par de datos que el artículo 9 pide tener disponible. Si todavía estás montando esa ficha, el post sobre [inventario de equipos y mantenimiento](/es/blog/inventario-mantenimiento-equipos-clinica-dental/) explica qué columnas lleva, y el de la [evaluación de riesgos laborales](/es/blog/evaluacion-riesgos-laborales-clinica-dental/) cubre la otra carpeta que pregunta una inspección.
+Una nota sobre nuestro producto, y es pequeña a propósito: [Dentalpin](/es/precios/) no inspecciona equipos a presión y hoy no tiene un módulo de inventario de equipos, así que la ficha del compresor se queda donde la tengas. Lo que sí cierra es el eslabón de la fecha: una revisión entra en la agenda de la clínica como cualquier otra cita, con su aviso, y ahí la ve el equipo cada mañana. Si todavía estás montando esa ficha, el post sobre [inventario de equipos y mantenimiento](/es/blog/inventario-mantenimiento-equipos-clinica-dental/) explica qué columnas lleva, y el de la [evaluación de riesgos laborales](/es/blog/evaluacion-riesgos-laborales-clinica-dental/) cubre la otra carpeta que pregunta una inspección.
 
 ## Fuentes
 

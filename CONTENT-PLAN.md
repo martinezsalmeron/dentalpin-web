@@ -7479,3 +7479,61 @@ two-month deadline for the French visite d'information et de prévention, which 
 wrong: art. R. 4624-10 of the code du travail says **three months**, and the two months belongs to the
 apprentice experiment of décret n° 2018-1340, which expired on 31 December 2021. A run that had taken the
 figure from the public-service page would have shipped it.
+
+
+**The 11:00 run of 7 December 2026 wrote the Italian compressor row and corrected two route notes in this
+file.** Queue A was spot-checked per the 15 November instruction and no vendor has been added to any
+A-section, so the morning run took Queue B; the first unwritten row was
+`it/verifica-periodica-compressore-studio-odontoiatrico`, added three hours earlier, and the two rows below
+it (`pt/inspecao-compressor-clinica-dentaria`, `fr/medecine-du-travail-cabinet-dentaire`) are still open.
+Open pull requests were checked before any research: thirteen, none a target of this run.
+
+**`caricaArticolo` does serve DM 329/2004 article bodies, and the 5 and 7 December notes are wrong about
+it.** Those notes recorded `caricaArticoloDefault/originario` serving only the premessa and concluded the ELI
+GU print was the only route to article text on that host. The shape that works is the one this file already
+documents for other acts, with `art.idArticolo=<n>` and `art.flagTipoArticolo=0`:
+`gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=005G0017&art.dataPubblicazioneGazzetta=2005-01-28&art.flagTipoArticolo=0&art.idArticolo=<n>&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1`.
+Arts. 2, 5, 6, 7, 8, 10 and 11 each came back as clean HTML to plain curl, article number matching decree
+article number, and the GU numbering carries the per-article notes with the text. **That is what settled the
+glyph.** The GU print drops `≤` in art. 2 lett. i) and art. 11 lett. a) and `pdftotext -raw` drops it too, so
+both renderings of the print are useless for the operator; the HTML spells it out. Art. 11 lett. a) reads
+«purché la pressione PS sia **minore o uguale a** 12 bar e il prodotto della pressione PS per il volume V non
+superi 12.000 bar*l», and art. 2 lett. i) «aventi capacità **minore o uguale a** 25 litri e, se con pressione
+**minore o uguale a** 12 bar, aventi capacità **minore o uguale a** 50 litri». **Try the HTML article route
+before a second PDF rendering on this host**, and note the Conferenza delle Regioni document independently
+spells out the same operator in its verbatim quote of art. 11 lett. b), which is the slower confirmation.
+
+**Three route facts worth keeping.** The Ispettorato publishes a **January 2026** edition of the Testo Unico,
+`ispettorato.gov.it/files/2026/01/TU-81-08-Ed.-Gennaio-2026.pdf`, 25 517 799 bytes to plain curl, which
+carries Allegato VII and art. 71 commi 11 to 13 identically to the July 2025 edition this file names: cite
+the newer one. **INAIL's own publications live on `inail.it/content/dam/...` and answer 302, so curl needs
+`-L`**; `RECIPIENTI%20A%20PRESSIONE,0.pdf` (5 608 152 bytes, 2020 edition) is the volume the 7 December row
+surfaced and did not open, and it is the official source for the procedural layer: CIVA, the matricola, the
+dichiarazione that also goes to the ASL, and the periodicity running from the declared messa in servizio.
+And the TU's **own footnote 30** carries the ISPESL point a post needs when it quotes art. 6 of the DM: art. 7
+comma 1 of d.l. 78/2010, converted by l. 122/2010, abolished ISPESL and moved its functions to INAIL.
+
+**Four things the row listed as unestablished, and all four closed.** Art. 2 was read (lett. i) is the limb
+that matters and it takes a clinic receiver out of the whole regolamento, not merely out of the
+riqualificazione, which is a different answer from art. 11 and the post is built on the difference). The
+categoria comes from the recipient's declaration of conformity, with punto 4.1.1 covering the pre-CE case.
+The simple-pressure-vessel route turned out to be **art. 5 lett. c)**, an exclusion from the messa-in-servizio
+verification at PS ≤ 12 bar and PS·V < 8000 bar·l that **art. 6 comma 4 does not extend to the dichiarazione**,
+so the post carries three distinct thresholds (25 or 50 litri, 8000, 12.000) and says plainly that confusing
+two of them produces the wrong answer. The autoclave was kept as its own Allegato VII line with its own
+exemptions, art. 2 lett. e) and art. 11 lett. c), and the Conferenza delle Regioni document names
+sterilizzatrici in the lett. c) example.
+
+**Art. 10 comma 3 is the clause this family was missing and it should go into any future compressor row.**
+The frequency «va modificata qualora il fabbricante delle singole attrezzature, nel manuale d'uso e
+manutenzione, indichi periodicità di interventi inferiori a quelle indicate nella citata tabella **con
+particolare riguardo al problema della corrosione ed erosione**». The decree ties the manual's shorter
+interval to the same corrosion question that art. 11 lett. a) makes the condition of the exemption, which is
+why the honest headline for a condensate-collecting vessel is not a reassurance.
+
+**One product overclaim was corrected in an already published post, and it is a sibling of this row.**
+`es/inspeccion-compresor-clinica-dental`, published 5 December, ended «en Dentalpin la ficha de cada equipo
+lleva su fecha de próxima revisión y el certificado adjunto». There is no equipment-inventory module, and
+`es/inventario-mantenimiento-equipos-clinica-dental` says so in those words, as do the German and Polish
+members of this family. The Spanish ending now says what they say. **When a family row reaches the product
+mention, read the sibling that already published it**: three of the four were honest and the fourth was not.
