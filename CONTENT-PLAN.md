@@ -7333,3 +7333,88 @@ serves its PDFs to plain curl and needs `-L`. **Not used and not needed this run
 RPWDL, which belong to the second Polish row, and the ustawa o świadczeniach opieki zdrowotnej, whose tekst jednolity
 (Dz. U. z 2025 r. poz. 1461) carries **seven** post-TJ nowelizacje; the OWU rozporządzenie answered the NFZ half on its
 own, so none of those seven had to be read. Worth knowing before the next run that needs that act.
+
+
+**The 04:00 run of 7 December 2026 published the German Praxisgemeinschaft/BAG row added yesterday at 08:00**, so the
+morning slot took Queue B per the *Queue A ran dry* rule. Queue A was spot-checked rather than re-audited, per the
+15 November instruction: **no vendor has been added to any A-section since the drain**, which is still the only
+condition that restarts the comparison cadence, and comparison slugs per directory read `fr` 12, `de` 12, `it` 13,
+`es` 16, `pl` 17, `pt` 19, `es-mx` 20, `en` 22, `pt-br` 22, the drain's table plus nothing. **Open pull requests were
+checked before any research**, per the 10 November rule: thirteen are open (#5, #7, #26, #31, #32, #33, #35, #37, #38,
+#39, #40, #41, #42), none a target of this run, and **PR #38 has not moved since 11 November, now twenty-six days**.
+`de/praxisgemeinschaft-oder-bag-zahnarztpraxis` is the one file the country-locked row was due.
+
+**The row's first job is done: the slug for the Zulassungsverordnung für Vertragszahnärzte is `zo-zahn_rzte`.**
+`gesetze-im-internet.de/zo-zahn_rzte/__33.html` and `__32.html` both serve the norm text, and the two shapes this file
+recorded as failing (`/zv-z/__33.html`, `/zahnaerzte-zv/`) were never the host's spelling. Find it the way this run
+did, with a WebSearch restricted to `gesetze-im-internet.de`, rather than guessing the abbreviation: the host spells
+the Verordnung out in transliterated form (`zo-zahn_rzte`, and `zo-_rzte` for the Ärzte-ZV), which no guess from the
+citation «Zahnärzte-ZV» reaches.
+
+**One assumption in the row was wrong and a published post would have carried it.** The row paired the Zulassung
+asymmetry with **§ 95 Abs. 1a SGB V**; that provision is about **who may found an MVZ** and says nothing about
+Berufsausübungsgemeinschaften, so it was dropped rather than cited. The Genehmigung requirement is **§ 33 Abs. 3
+Satz 1 Zahnärzte-ZV** («Die Berufsausübungsgemeinschaft bedarf der vorherigen Genehmigung des
+Zulassungsausschusses»), against **§ 33 Abs. 1 Satz 2** for the Praxisgemeinschaft («Die Kassenzahnärztlichen
+Vereinigungen sind hiervon zu unterrichten»). **Check an SGB V paragraph the row names before building a section on
+it**, because a plausible-looking cross-reference in this file is not evidence.
+
+**The centrepiece turned out to be the Bundesmantelvertrag, not the Leitfaden, and it is the find of this run.**
+**§ 10 Abs. 2 Satz 3 BMV-Z** puts the whole question to the Zulassungsausschuss in one clause: it has to decide, from
+the Gesellschaftsvertrag, «ob eine gemeinsame Berufsausübung oder lediglich ein Anstellungsverhältnis bzw. eine
+gemeinsame Nutzung von Personal- und Sachmitteln vorliegt». Satz 4 and Satz 5 then set the test: «die auf Dauer
+angelegte berufliche Kooperation selbständiger, freiberuflich tätiger Zahnärzte», requiring **Teilnahme aller
+Mitglieder am unternehmerischen Risiko und an unternehmerischen Entscheidungen sowie eine gemeinschaftliche
+Gewinnerzielungsabsicht**. That is a binding norm of the Bundesmantelvertrag, it is dentist-specific, and it does the
+work the row expected from a Krankenkassen lexicon. **The BMV-Z is the first place to look for any vertragszahnärztliche
+mechanism**, ahead of the Leitfaden and far ahead of the trade press. Also in it and used: **§ 21a** (Zahnarztnummer
+per dentist, «Zahnarztnummern aller am Behandlungsfall beteiligten Zahnärzte der Praxis», Abrechnungsnummer per Praxis
+under the § 75 Abs. 7 SGB V Richtlinien), **§ 9** (persönliche Leistungserbringung), **§ 10 Abs. 3 Satz 2** (the
+one-third limit for the überörtliche BAG) and **§ 27** (the Richtlinien reference).
+
+**The Patientenidentität figure was not sourceable and the post says so, per the row's own fallback.** The zahnärztliche
+Richtlinien nach § 106d Abs. 6 SGB V are **referenced by § 27 BMV-Z and not published** on the KZBV or
+GKV-Spitzenverband pages reached this run; what is published is the **ärztliche** Abrechnungsprüfungs-Richtlinie
+(`gkv-spitzenverband.de/media/dokumente/krankenversicherung_1/aerztliche_versorgung/...2020-06-09_106d_Abrechnungspruefungs-RL_Lesefassung.pdf`,
+Stand 20 May 2020), whose § 10 speaks of «Grenzwerte des Anteils identischer Patienten» without the extract giving a
+number. **No percentage went in the post.** A future run should not reach for the ärztliche figure to fill the gap,
+and the statute says why: **§ 106d Abs. 2 Satz 5 SGB V reads «Satz 2 bis 4 gilt nicht für die vertragszahnärztliche
+Versorgung»**, so the best-known half of the Plausibilitätsprüfung, the Zeitrahmen over the Zeitaufwand je Tag, does
+not reach dentists at all. The patient-count half sits with the Krankenkassen instead, in **§ 106d Abs. 3 Nr. 2 and
+Nr. 3**, the latter on «der Plausibilität der Zahl der vom Versicherten in Anspruch genommenen Ärzte». That asymmetry
+is the ranking case on this query and no commercial page consulted had it.
+
+**A numbering correction to the Leitfaden, which matters because the Leitfaden is otherwise the backbone of this post.**
+It cites **§ 17 Abs. 1 MBO** for the dentist-to-dentist Praxisgemeinschaft condition, but the BZÄK's own current
+Wortlaut puts «eigenverantwortliche, fachlich unabhängige sowie freiberufliche Berufsausübung gewährleistet ist» in
+**§ 16 Abs. 1**, with § 16 Abs. 2 adding that a BAG needs a gemeinsamer Praxissitz; **§ 17 Abs. 1 covers the
+Zusammenschluss with Angehörige anderer Heilberufe**. The post cites § 16 Abs. 1, from the Wortlaut page. **Verify a
+paragraph number the Leitfaden gives against the MBO Wortlaut before quoting it**, and remember the MBO is a Muster:
+binding is the Berufsordnung of the Landeszahnärztekammer, which the post says.
+
+**Route facts established this run.** `kzbv.de/wp-content/uploads/bmv-z-2026-04-01_gesamtausgabe.pdf` is **HTTP 200 to
+plain curl, 10 181 662 bytes**, `pdftotext -layout` reads it in 11 686 lines, and it is **Stand 01.04.2026** on its
+title page, so it is the current Gesamtausgabe and supersedes the 2025-07-01 and 2026-01-01 copies the searches
+surface. Its § numbering is stable enough to grep: `grep -n "^§ "` prints the Paragrafenteil index in one pass.
+`lzk-bw.de`'s BZÄK Leitfaden answered **200 to plain curl at 389 659 bytes**, exactly as logged on 6 December, and the
+two-column `pdftotext -layout` output interleaves the columns, so read it by page range and expect each chapter's text to
+alternate between left and right halves. `bzaek.de` served the MBO Wortlaut to WebFetch. **`gesetze-im-internet.de` is
+still intermittent and the fix is a retry loop, not a different URL**: § 32 answered on the first try, § 33 on the
+second, § 106d on the first of a six-try loop, and § 95 failed `ws_closed_mid_exchange` four times to curl and was
+answered by WebFetch instead. **WebFetch's own domain safety check rate-limited twice this run**, on
+`gkv-spitzenverband.de` and then on `gesetze-im-internet.de`; it is shared across the network, it clears on its own,
+and the advice not to loop on it is right, so alternate between curl and WebFetch rather than retrying either.
+`gkv-spitzenverband.de/krankenversicherung/zahnaerztliche_versorgung/richtlinien_vertraege_und_beschluesse/...jsp`
+returned **404**, and `kzbv.de/richtlinien-und-vertraege.47.de.html` and `/abrechnungspruefung.1172.de.html` both
+**404**, so the dental Richtlinien index is not at any of those three paths.
+
+**A build note worth keeping, because it looks like a content error and is not.** `npm run build` over a newly added
+post **intermittently** emits `[WARN] [glob-loader] Duplicate id "<locale>/<slug>" found`, naming the single file that
+exists. It is **not** a duplicate file and **not** reliably the stale `.astro` cache either: this run saw it on one
+incremental build, saw a clean `rm -rf dist .astro` build emit nothing, then saw it again on the next clean build and
+nothing on the one after that, with the file untouched in between. The loader pattern is `*/*.md` over
+`src/content/blog`, so the id is `<locale>/<filename>` and cannot collide while one file carries that name. The
+checks that settle it, and the ones this run ran before publishing: `find src -name '<slug>*' | wc -l` returns **1**,
+the build reports **Complete!**, and `dist/client/<locale>/blog/<slug>/index.html` exists and contains the post's
+title, its images and its own-language links. **Do not go looking for a second file and do not treat the warning as a
+publish blocker**; confirm those three and move on.
