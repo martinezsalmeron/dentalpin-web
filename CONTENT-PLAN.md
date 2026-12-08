@@ -7628,3 +7628,82 @@ extension schedule of its own, or three of the four daily runs are re-pointed at
 **Forty-two days in, twenty-one comparison slots a week are producing nothing.** The variant sweep that fed this
 queue for a month produced a false hole this run and a reasoned rejection, and the family sweep produced three
 rows, so the seam that still has depth is **families with holes**, not variants with gaps.
+
+
+**The 16:00 run of 8 December 2026 wrote `musique-salle-attente-cabinet-dentaire` in `blog/fr/`**, the second
+of the three music-family rows the 08:00 run added the same day. The hour picked the queue. **Queue B parsed to
+275 data rows and the sweep found exactly three holes**: the parked `pt-br/harmonizacao-orofacial-dentista`,
+skipped again on its own 12 November instruction, and the French and Polish music rows at lines 2214 and 2215.
+The French one is the first unwritten, so it was the target; **`pl/muzyka-w-poczekalni-gabinetu-stomatologicznego`
+is still open** and is the next run's row if the hour gives it. Open pull requests were checked before any
+research, per the 10 November rule: thirteen are open and none is a target of this run. The 125 directory-locked
+rows were resolved by filename and the 150 full-breadth rows by `translationKey`; the two that read as `pl` holes
+on a naive parse (`verifactu-clinicas-dentales`, `historia-clinica-electronica-dental`) are six-position rows
+carrying `—`, so `pl` is not due on either, which is the 26 October rule doing its job.
+
+**The find of the run is that the SPRE publishes a «Salles d'attente» line and this family did not know it.**
+`spre.fr/utilisateurs/autres-lieux-sonorises/`, under «Tarifs applicables au 1er janvier 2026 tenant compte de
+l'indexation», carries a table of annual minima with **«Salles d'attente» at 110,60 € HT**, **«Centre de soins»
+at the same figure**, and a floor of 102,27 € HT per établissement. Its «Établissements de santé» lines are
+scoped to chambres, parties communes, salles de restaurant, salles réservées au personnel and parkings, which is
+a hospital and not a cabinet, so the Spanish post's hospital-versus-clinic split **inverts here**: in France it
+is the waiting room that is named and the health-establishment lines that are not the clinic's. **Do not turn
+that line into a liability claim**: a barème is a price grid, art. L. 214-1 is only due if there is a
+communication au public, and the décision carrying the line is from 2010 and was not taken in view of the 2012
+judgment. The post says exactly that and it is the strongest paragraph on the page.
+
+**The art. 6 mechanism is the structural fact that reverses the Ordre's «par extension», and it should go into any
+future member of this family.** Décision du 5 janvier 2010 de la commission prévue à l'art. L. 214-4 CPI, JORF du
+23 janvier 2010, texte 49 sur 131, NOR MCCB1001545S, art. 6: «l'assiette est constituée par le montant des droits
+dus au titre de l'exercice du droit d'auteur correspondant à l'utilisation des œuvres pour cette sonorisation ;
+le taux applicable à cette assiette est de 65 %», minimum 90 € HT indexed by art. 9, and the enumerated lieux
+include «espaces communs sonorisés comme les salons, salles d'attente et de détente». So in France the
+rémunération équitable of this category is computed **from** the droit d'auteur, not alongside it: the SACEM bill
+is the assiette of the SPRE bill. The ONCD fiche reasons in the opposite direction («ni par extension en faveur
+des auteurs»), and the post reports that as the Ordre's reasoning, attributed, rather than as the dispositif.
+**SPRE also states on that page that it «a mandaté la SACEM pour facturer et percevoir en son nom»**, which is why
+in France the two rights arrive in one envelope and nobody separates them. That has no Spanish equivalent.
+
+**The telephone half turned out to be a different mechanism, not a smaller version of the same one.** The ONCD
+fiche's SCPA warning was sourced from the society itself: `lascpa.org` 301s to **`scpa.fr`, which answers 200**,
+and its own text puts phone hold music outside the remuneration regime, «communication au public de son
+phonogramme **autres que celles mentionnées à l'article L. 214-1**», i.e. an authorisation to obtain rather than a
+legal remuneration to pay. That is why the 2012 judgment cannot reach it, and the post says so instead of just
+repeating the Ordre's warning. Its published «Tarification 2026» puts the first band, 1 to 5 lignes or 1 to 19
+salariés, at **38 € HT/an**, with +8 € HT for self-installation and a mobile counted as 0,3 ligne.
+
+**Four host findings, two of them regressions against the 08:00 note of the same day.** **`legifrance.gouv.fr`
+returns 403 to WebFetch**, on `codes/article_lc/<LEGIARTI>` and on `codes/id/<LEGIARTI>/`, as well as to plain
+curl, so the 29 October reversal **does not hold this run** and no CPI article could be quoted verbatim; the
+article numbers are cited from documents that invoke them (the JORF décision for L. 214-1 to L. 214-5 and
+L. 214-4, the ministerial answer for L. 122-2 and L. 122-5) and the operative wording quoted is **art. 8, § 2, of
+directive 2006/115 from the cellar**, CELEX 32006L0115. **`courdecassation.fr` answers 200 with a 222-byte
+JavaScript redirect wall**, so Cass. 1re civ. 11 December 2019, 18-21.211 could not be read and **was dropped, not
+softened**; the post never cites it. `sacem.fr` 403 is confirmed and the post carries no SACEM figure and says why.
+The cellar needs **`-L`**, as the 7 December note records and the 8 December one omits: without it, 303 and an
+empty body.
+
+**The row's article guess was wrong and the sourced pair is better.** It named arts. L. 122-4 and L. 122-5 for the
+authors' side. The accurate pair, from the French state's own answer to **question écrite n° 18308** (JO 4 March
+2008, réponse JO 8 September 2009, `questions.assemblee-nationale.fr/q13/13-18308QE.htm`, 200 to plain curl), is
+**L. 122-2** for the exclusive right and **L. 122-5** for the cercle-de-famille exception, which that answer also
+construes «au sens strict». **Date it when citing it**: it predates the 2012 judgment and is about hospitals and
+the médico-social sector, so it sources the articles and not the dental answer. The Senate answer of 12 July 2012
+(`senat.fr`, 200) supplies the other half of the limits section, «les pouvoirs publics ne sont donc pas compétents
+pour intervenir dans la fixation de la rémunération des titulaires de droits»: there is no official source against
+which a SACEM figure could be checked, which is worth more in the post than the figure would have been.
+
+**Two quotes were caught by the verification pass and both were already written.** Point 96 of C-135/10 reads
+«cette pluralité de personnes est peu importante, voire insignifiante», not «est peu important, voire
+insignifiant»: the adjectives agree with «pluralité», and a draft that re-cased them to fit its own sentence had
+them inside quotation marks. The SCPA footnote reads «le nombre de lignes correspond **au** nombre de canaux
+mixtes et arrivées». **Diff every «» span against the fetched source, not just the long ones**: both of these
+would have read as fluent French and neither was the source's sentence. A tariff band label split across table
+cells («De 1 à 5 lignes*» / «ou» / «de 1 à 19 salariés :») was also moved out of quotation marks into prose,
+because joining layout into a quoted sentence is the same mistake in a smaller size.
+
+**One point worth carrying into the Polish row and the three unwritten members.** The 2012 constat is built on
+radio: point 96 adds that successive patients «ne sont pas destinataires des mêmes phonogrammes, notamment de ceux
+radiodiffusés». A looped playlist makes everyone hear the same titles, which is a different situation of fact, and
+every member of this family should make that distinction rather than letting the reader carry a radio holding into
+a streaming subscription. `en`, `pt` and `es-mx` members remain unwritten and are not yet rows.
