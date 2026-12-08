@@ -157,6 +157,34 @@ were left out of the published post rather than taken from an index.
 
 **`pip.gov.pl` is blocked to this environment as of 6 December 2026.** Every path, including the bare host, returns HTTP 200 carrying a reCAPTCHA interstitial («Potwierdź, że nie jesteś robotem», ~1.5 kB, a `g-recaptcha` sitekey and no content), so the inspectorate's own programme and powers pages cannot be read here. This matters because two Polish rows send a run to that host. **Take PIP's powers from the statute instead**, which is the stronger source anyway: the ustawa o Państwowej Inspekcji Pracy as amended by **Dz. U. z 2026 r. poz. 473** (in force 8 July 2026) carries the whole new reclassification machinery, and it reads cleanly from `api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf` under `pdftotext -layout`. Its art. 19 even publishes PIP's and the courts' budget limits per year, which is the kind of figure the trade press paraphrases badly. Leave any claim about the inspection *programme* out until the host answers.
 
+**Checked on 8 December 2026, writing the Spanish waiting-room music row, and this one retires two dead
+routes for EU case law.** A judgment of the Court of Justice is a primary source these rows now reach often, and
+neither obvious host serves it from here. **`eur-lex.europa.eu` answers HTTP 202 with a zero-byte body**, to curl
+and to WebFetch alike, on `legal-content/ES/TXT/`, on `legal-content/ES/TXT/HTML/` and on the `CA` summary shape.
+**`curia.europa.eu` has been migrated to a single-page app**: the old `juris/document/document.jsf` and
+`juris/document/document_print.jsf` URLs return 200 with a 130 kB Angular shell whose `<title>` is `RPEX` and
+which carries none of the judgment, and `juris/showPdf.jsf` returns 403. **The route that works is the EU
+Publications Office cellar**: `http://publications.europa.eu/resource/celex/<CELEX>` with
+`Accept: application/xhtml+xml` and `Accept-Language: spa` serves the complete official text as UTF-8 XHTML to
+plain curl, which a regex tag-strip plus `html.unescape` reads verbatim. It has **no quote-length cap**, unlike
+the WebFetch summariser, so the fallo and individual numbered apartados come out whole. C-135/10 came out at
+120 kB and C-117/15 at 102 kB this run. The CELEX for a judgment is `6<year>CJ<4-digit case number>`, so C-135/10
+is `62010CJ0135`; the `CA` variant is the OJ summary notice and is not the judgment. Change `Accept-Language` for
+another language. One limit worth knowing before citing: **the cellar text does not carry the judgment's own
+ECLI**, only the ECLIs of the judgments it cites, so an ECLI has to come from a document that prints it or be
+left out.
+
+Three Spanish route facts from the same run. **An `agedi-aie.es` URL returns 403 to curl on every path**,
+including the bare host, but it is only a redirect: the entities trade as Somos Música and `somos-musica.es`
+answers normally, with their Ministerio de Cultura certificate at
+`somos-musica.es/assets/files/Certificado-Ministerio-de-Cultura-AGEDI-AIE-2026.pdf`. That certificate is the
+official answer to «which entidad de gestión holds this mandate», a question these rows keep asking, so look for
+the equivalent file before inferring it from an entity's own marketing. **The COEM argumentario PDF needs
+`curl -L`**: without it the first request returns 301 and writes a zero-byte file, which is the «first attempt
+returned 0 bytes» this file already warns about and it is a redirect rather than flakiness. And **SGAE publishes
+its whole tariff book as one S3 PDF linked from `tarifas.sgae.es`**, 220 pages, clean under `pdftotext -layout`,
+which is where any claim about a Spanish SGAE tariff should come from rather than from a tariff page.
+
 These do answer, and are worth going to first: `boe.es` (consolidated
 texts, fetch with `&tn=0` and grep locally, the pages are ~1 MB),
 `gesetze-im-internet.de` (**checked 23 October 2026: the advice here was
