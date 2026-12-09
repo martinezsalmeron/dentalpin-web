@@ -7707,3 +7707,100 @@ radio: point 96 adds that successive patients «ne sont pas destinataires des m�
 radiodiffusés». A looped playlist makes everyone hear the same titles, which is a different situation of fact, and
 every member of this family should make that distinction rather than letting the reader carry a radio holding into
 a streaming subscription. `en`, `pt` and `es-mx` members remain unwritten and are not yet rows.
+
+
+**The 04:00 run of 9 December 2026 wrote `muzyka-w-poczekalni-gabinetu-stomatologicznego` in `blog/pl/`**, the
+third of the three music-family rows the 8 December 08:00 run added. The hour picked the queue and Queue A was
+spot-checked rather than re-audited, per the 15 November instruction: **no vendor has been added to any A-section
+since the drain**, and `dentalpin-vs-*` counts per directory are unmoved. **Queue B parsed to 275 data rows with
+two holes**, this row and the parked `pt-br/harmonizacao-orofacial-dentista`, skipped again on its own 12 November
+instruction; **PR #38 has still not moved since 11 November, now twenty-eight days**. Open pull requests were
+checked before any research, per the 10 November rule: thirteen are open and none was a target. After this run
+Queue B's only hole is the parked one.
+
+**Both of the row's "things to establish before publishing" are now established, and the first one corrects this
+file.** The table is **not** an uchwała of the ZAiKS Zarząd. Its own header carries the **orzeczenie Komisji Prawa
+Autorskiego z dnia 10 lipca 2013 r., sygn. akt DWiM.PZ-006/1-5/12**, and the 2026 figures are the **minister's**
+indexation, not the organisation's: art. 80 ust. 5 of the 2018 ozz act makes the minister index kwotowe stawki by
+15 March each year on the GUS średnioroczny wskaźnik and publish the result in the BIP, ust. 6 applies them from
+1 April, and art. 133 ust. 1 and 3 are what carry an old-law table into that regime. So **the citable source is
+the ministry, not ZAiKS**: `gov.pl/web/kultura/tabela-stawek-wynagrodzen-za-odtwarzanie-utworow-i-przedmiotow-praw-pokrewnych--2026`,
+published 2 April 2026, attachment `gov.pl/attachment/de175db9-b272-4d67-8f28-31a7dde03c30`. The
+`app.zaiks.org.pl` file this file recorded is **byte-identical** to it (both 317 285 bytes, md5
+`8218dc3cab7a048d7a9aa60ebdb668fd`), so the row's route was not wrong, only second-best. ZAiKS's own
+`/licencje/wynagrodzenia-autorskie` says tables are approved „przez Komisję Prawa Autorskiego lub przez Zarząd
+ZAiKS-u" and never says which this one is, which is why the document beats the explainer page.
+
+**The ministerial page also answers the question the row could not.** It states the table „jest prawomocna
+z wyłączeniem" two definitions from the postanowienia ogólne (sezon turystyczny / miejscowość atrakcyjna
+turystycznie, and podwyższony standard / stopień atrakcyjności) and **part 5 NOCLEGI (O/HT)** for hotels.
+**Neither O/OU nor O/OD is excluded**, so both parts that could reach a dental waiting room are final, which is
+what makes "which part applies" the whole post rather than a quibble.
+
+**Four structural facts for every future member of this family, and two of them invert the German post.**
+**(1) `art. 81 ust. 2` ozz is the opposite of the German "ein Tarif ist kein Gesetz" line**: in a contract with
+the OZZ holding an approved table, „postanowienia umowne określające wynagrodzenie inne, niż wynikałoby to
+z zatwierdzonych tabel wynagrodzeń, są nieważne, a ich miejsce zajmują odpowiednie postanowienia tych tabel" —
+binding in both directions, no negotiating below it, while saying nothing about whether a contract is owed at all.
+**(2) The German radio-versus-streaming split does not transfer, because Polish law groups them.** Art. 6 ust. 1
+pkt 9 defines `odtworzenie` as public communication by means of carriers, **or** radio/TV receivers, **or** devices
+giving on-demand access: one statutory act covering all three. The split lives in the **exception** instead, since
+art. 24 ust. 2 reaches only „urządzeń służących do odbioru programu" and „nadawane utwory". So the useful sentence
+in Poland is that the exception is narrower than the right, not that two different rights exist.
+**(3) `art. 100` collapses the two-track analysis**: „Wykonywanie praw pokrewnych podlega odpowiednio
+ograniczeniom wynikającym z przepisów art. 23–35", and art. 24 sits in that range, so one exception answers twórcy,
+artyści wykonawcy and producenci fonogramów at once. The joint table's three-column layout is the same fact seen
+from the invoice side. **(4) Art. 24 ust. 2's „choćby" is a concession, not a condition** — general accessibility
+of the room does not defeat the exception — and a draft of this post miscounted it as a fourth condition. Three
+conditions, one concession.
+
+**Three table mechanics worth not re-deriving.** The **35 % reduction** in the postanowienia ogólne cites
+`art. 110-12 ust. 5` of the upapp, **an article that no longer exists** (the Komisja chapter moved to the 2018 act);
+read from the 2017 tj, Dz.U. 2017 poz. 880, it covers „podmioty prowadzące działalność kulturalną oraz instytucje
+oświatowe" acting without korzyści majątkowe, and the current equivalents are **art. 46 ust. 1 and art. 77 ust. 2**
+ozz. **A dental practice does not qualify**, so no future run should offer it as a saving. **`stanowisko` is not
+defined** anywhere in the table, although O/OU's whole banding rests on it; the DEFINICJE list ten terms and that
+is not one of them. And the **+25 % uplift for a television set** lives in part **15 TV – INNE (O/TV–OD)** and is
+computed on the O/OG, O/OH, O/OU, O/OR and O/OD rates. The telephone half is **inside the same table** here, part
+10 CENTRALE TELEFONICZNE (O/CT), do 10 aparatów 94,74 zł, which is the opposite of the French finding where the
+SCPA regime sat outside art. L. 214-1 altogether.
+
+**The abonament leg carried a stale citation and this run fixed it.** The current tekst jednolity of the ustawa
+o opłatach abonamentowych is **Dz.U. 2025 poz. 1585** (obwieszczenie of 7 November 2025); **Dz.U. 2020 poz. 1689,
+which this file would otherwise have reached for, has ELI status „wygaśnięcie aktu"**. Arts. 2, 3 and 5 are
+unchanged between them, and the only amendment in between, Dz.U. 2025 poz. 620, touches art. 4 ust. 1 pkt 7 lit. c
+and d alone. The fact that makes the section worth writing is **art. 2 ust. 5 pkt 2**: the one-fee-per-building
+concession is for „podmioty lecznicze **niebędące przedsiębiorcami**", sanatoria, żłobki, schools and uczelnie, so
+a private practice pays **per receiver** under ust. 4. Rates: 9,50 zł / 30,50 zł a month for 2026 (Dz.U. 2025
+poz. 885) and 10,80 zł / 34,50 zł from 1 January 2027 (Dz.U. 2026 poz. 664), with art. 5 ust. 3's
+trzydziestokrotność for an unregistered set.
+
+**Six host findings, one of them a route this file did not have.** **The cellar needs
+`Accept: application/xhtml+xml` for judgment text**: `publications.europa.eu/resource/celex/62010CJ0135` with
+`Accept: text/html` returns **404** with „does not hold a content datastream of the requested type", with `*/*` a
+7 KB stub, and with `application/xhtml+xml` plus `Accept-Language: pol` the full Polish judgment at 116 487 bytes.
+That is how the Polish text of C-135/10 was read, and it is the fix for any language of any CJEU judgment.
+**The ELI `status` field is worth reading on every act**, because it is what caught the superseded abonament tj;
+`api.sejm.gov.pl/eli/acts/<ELI>/references` then gives the current one under „Inf. o tekście jednolitym". **`sn.pl`
+returns 403 to plain curl and to WebFetch**, unchanged from 8 December, so Polish Supreme Court judgments still
+cannot be read from the court's own site. **`orka2.sejm.gov.pl` serves a human-verification page** to WebFetch and
+403 to curl, so the interpelacja route this row proposed is **closed, and was not circumvented**;
+`sejm.gov.pl/sejm7.nsf/InterpelacjaTresc.xsp` serves an empty body. **`orzeczenia.ms.gov.pl` answers 200 at its
+root** while its `/search/simple` endpoint returns „Nul byte in header" to curl: that is the Ministry of Justice's
+own judgment portal for common courts, it is official, and **nobody has yet got a query through it**, which makes
+it the most promising unexplored route for the case-law gap. `gov.pl/attachment/<uuid>` downloads fine with
+`curl -L`, and `zaiks.org.pl` answers 200 with a browser user agent.
+
+**What the post does not claim, because it could not be sourced.** No Polish case law on „osiąganie korzyści
+majątkowych" or on who bears the burden of proving its absence: the post says so in a section of its own rather
+than reaching for the business blogs, exactly as the German member handled its press-release-only judgment. The
+„ok. 50 zł miesięcznie" figure the row flagged was not merely dropped but **answered with arithmetic**: it is
+within 2,54 zł of the O/OD 100 m² rate of 47,46 zł and nowhere near the O/OU floor of 132,55 zł, so quoting one
+number without naming the part, the metraż or the liczba stanowisk and the town band omits what decides. The
+C-135/10 radio caveat the 8 December note asked to carry in is in the post as a callout: a looped playlist makes
+every patient hear the same titles, which is a different situation of fact from point 96.
+
+**The music family now runs `de`, `it`, `pt-br`, `es`, `fr` and `pl`. `en`, `pt` and `es-mx` remain unwritten and
+are not yet rows**, and the Mexican one still has its groundwork in the 8 December note. **The decision named on
+12 November is unchanged**: forty-three days in, the three daily comparison slots are producing nothing, and either
+Queue A gets an extension schedule or three of the four runs are re-pointed at Queue B and this file says so.
