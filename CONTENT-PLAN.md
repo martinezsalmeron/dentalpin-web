@@ -4785,6 +4785,47 @@ A row that presents the norm as covering every dental establishment overstates i
 does. The post states that mismatch and does not resolve it, because the two instruments genuinely differ and the
 practical answer (have one) is the same either way.
 
+**Checked on 10 December 2026, writing the Spanish certificado de delitos sexuales row, and the run answered the
+question that row left open from a source the row had not expected to carry it.** The row recorded that nothing
+dentistry-specific was found on the pages consulted, so the post could not assert whether a clinic's roles sit inside
+art. 57.2 LOPIVI. **The Ministry's own trámite page states the test from the other direction and that is the finding**:
+`mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-delitos-naturaleza-sexual` says that, per the AEPD's
+Informe 0401/2015 and its FAQs, «trabajo habitual con Menores» needs the minors to be «los destinatarios principales
+del Servicio prestado», and spells out the consequence: «No es por tanto necesario presentar el Certificado en aquellas
+Profesiones que, teniendo un contacto habitual con el Público en General, entre los que pueden encontrarse Menores de
+edad, no estén por su Naturaleza exclusivamente destinados a un Público Menor de edad.» **Do not write that up as a
+settled no.** Art. 57.2's «así como, en todo caso» reads as an additional in-all-cases group, not a cumulative
+requirement, so the statute and the Ministry's gloss genuinely differ, and **AEPD FAQ-1053, consulted the same run,
+reproduces art. 57 and does not carry the destinatarios-principales matiz at all**. The post states both and decides
+nothing, which is the honest shape for any future row in this family (a German or French counterpart would be a new
+row, not a translation: the register, the certificate and the issuing ministry are all national).
+
+**Three route facts from that run, two of them worth more than the row.** `boe.es/buscar/act.php?id=<id>&tn=0` answered
+plain curl for all four acts needed (LO 8/2021 at 364 kB, LO 3/2018 at 402 kB, LO 1/1996 at 264 kB), and a regex
+tag-strip plus `html.unescape` reads them verbatim with no quote cap, so **the row's `offset: 100000` WebFetch note is
+obsolete: use curl and locate the article by `find`**, which is one call instead of four. **The AEPD serves everything
+needed over plain curl**: `aepd.es/preguntas-frecuentes/...`, `aepd.es/documento/<ref>.pdf` for a Gabinete Jurídico
+informe, and `aepd.es/guias/<slug>.pdf` for a guide (the relaciones laborales guide is 7.5 MB and «actualizada en
+diciembre 2025»). One mechanic that cost a verification pass: **that guide is two-column, so `pdftotext -layout`
+interleaves the columns and every quote spanning a line fails a substring check**. Re-extract the single page without
+`-layout` (`pdftotext -f N -l N`) and de-hyphenate before checking; the guide's criminal-records passage is page 21.
+
+**A citation trap in the AEPD's own current guide, and it is the kind of thing that makes a post look wrong when it is
+right.** The December 2025 guide's example points at **art. 13.5 of LO 1/1996**, and the consolidated text of LO 1/1996
+at the BOE, read this run, contains **zero occurrences of «delincuentes sexuales» or «certificación negativa»**: art. 13
+now has three apartados and none is the certificate rule, which lives in art. 57 LOPIVI. LOPIVI's disposición final
+octava does not say «se suprime el apartado 5» in those words, so **state the absence as read from the consolidated
+text rather than attributing a repeal to a specific provision**. The same guide is still the best source for the
+retention answer, because its "La base jurídica para el tratamiento de esos datos desaparece al finalizar la relación
+laboral" is current where the detailed AEPD informe is not: **Gabinete Jurídico N/REF 054185/2016** (`2016-0061.pdf`)
+reasons under LO 15/1999 and art. 13.5 LO 1/1996, so cite it for the mechanics it alone carries (conservation for the
+duration of the relationship, a self-issued justificante being insufficient, access restricted to one responsible
+person, the three-month antiquity criterion by reference to art. 19.2 RD 95/2009) **and say on the page that it
+predates the RGPD and the LOPIVI**. Two things that need no interpretation and that the trámite page settles outright:
+the certificate is free and normally immediate, except 30 días naturales for ECRIS nationalities, and art. 58.2 is the
+Ministry's own authority for there being no periodic renewal duty.
+
+
 ## Where the routine publishes and flags
 
 Nothing in this list stops a publish. The post goes to main like any
