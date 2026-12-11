@@ -30,7 +30,7 @@ Violar os n.os 1 e 3, ou usar serviço de médico não habilitado nos termos do 
 
 ## A regra anual que circula não está na alínea
 
-Procure a periodicidade em português e encontra, repetida quase palavra por palavra em vários sítios, uma frase com três grupos: anual para trabalhadores expostos a riscos elevados, para os menores e para os maiores de 50 anos.
+Procure a periodicidade em português e encontrará, repetida quase palavra por palavra em vários sítios, uma frase com três grupos: anual para trabalhadores expostos a riscos elevados, para os menores e para os maiores de 50 anos.
 
 > **A alínea b) tem dois grupos, não três.** O texto é "exames periódicos, anuais para os menores e para os trabalhadores com idade superior a 50 anos, e de 2 em 2 anos para os restantes trabalhadores". A expressão "riscos elevados" não aparece no artigo 108.º. Foi importada de outro sítio da mesma lei.
 
