@@ -8081,3 +8081,41 @@ extension schedule of its own, or three of the four daily runs are re-pointed at
 **Forty-five days in, twenty-one comparison slots a week are producing nothing.** The seam with the most depth left
 is the one that produced two of this run's rows: **a family named differently in every language, swept by key across
 all nine directories rather than by any phrase**, plus the `garantia-protesis-dental` question above.
+
+**The 11:00 run of 11 December 2026 wrote `pt/medicina-do-trabalho-clinica-dentaria`**, the row added at 08:00 the
+same day. Queue A was spot-checked rather than re-audited, per the 15 November instruction: no vendor has been added
+to any A-section since the drain, so the morning run took Queue B. The parked
+`pt-br/harmonizacao-orofacial-dentista` was skipped again on its own 12 November instruction and PR #38 was not
+touched. One directory, one file, country-locked PT.
+
+**The row's open question is settled, and the answer is that the rule does not exist.** Article 108.º n.º 3 b) of
+Lei n.º 102/2009 names two groups, minors and the over-50s, and the «trabalhadores expostos a riscos elevados» third
+group that the Portuguese search surface repeats is imported from **article 79.º**, which defines risco elevado «para
+efeitos da presente lei» and is consumed by article 78.º n.º 3 c) and article 81.º n.º 1 to decide how the SST
+service is organised. It never touches periodicity. Three regimes reach a dental clinic through the «sem prejuízo do
+disposto em legislação especial» opening of n.º 3, and only one carries a number: **DL n.º 84/97 article 11.º n.º 2**
+(as amended by DL n.º 102-A/2020) puts the exam before exposure and hands the periodicity back to the médico do
+trabalho and to article 108.º n.os 1 to 5; **article 44.º n.º 1** of the law itself, in the património genético
+chapter whose article 41.º n.º 1 e) and f) reach ionising radiation and TB, herpes and HIV, wants an exam «antes da
+primeira exposição» and no interval; and **DL n.º 108/2018 article 85.º n.º 5** is «pelo menos anuais» only for
+categoria A, defined in article 73.º n.º 1 a) at over 6 mSv a year. The annual rule therefore keys on the clinic's own
+worker classification, not on owning an X-ray. A sibling row in another language can reuse this shape but not these
+numbers.
+
+**Environment notes.** **Portaria n.º 71/2015 now has a verified route**, which the 11 December 08:00 row recorded as
+unresolved: the DRE `dr/detalhe/portaria/71-2015-66702118` page is still the 2 346-byte OutSystems shell, and the
+official 1.ª série PDF serves it at `files.diariodarepublica.pt/1s/2015/03/04800/0149801500.pdf`. **The filename is
+derivable from the page range**, 1498 to 1500 giving `0149801500.pdf`, and the `gratuitos/1s/...` variant of the same
+path 301s to nothing. Articles 1.º to 3.º come out of `pdftotext`; **the ficha de aptidão model on page 1500 is an
+image**, so it was read by rendering that page with `pdftoppm -r 150 -f 3 -l 3 -png` and looking at the PNG, which is
+how the eight blocks in the post come from the official model rather than from a trade association's mirror of it.
+That mechanic generalises to every DR annex that is a form. **`portal.act.gov.pt` could not be reached at all**: every
+attempt at the Nota Técnica n.º 4 PDF ended in `ws_closed_mid_exchange` through the egress proxy, so nothing in the
+post is attributed to the ACT and the post says so. **The DGS page `saude-ocupacional/legislacao/portarias.aspx`
+serves plain HTML to curl and is usable for in-force checks, with one trap**: its «REVOGADA» marks sit *before* the
+entry they belong to, so the mark next to Portaria n.º 71/2015 is Portaria n.º 112/2014's, and the same page dates
+71/2015 to «10 de maio» when it was published on 10 March.
+
+**A stale `node_modules/.astro` produces a false `[glob-loader] Duplicate id` warning on a new post.** It survives
+deleting `.astro` and `dist` and names a file that exists exactly once. Clearing `node_modules/.astro` as well makes
+it go away. It is not a YAML problem and does not need debugging a second time.
