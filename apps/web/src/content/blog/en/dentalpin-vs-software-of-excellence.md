@@ -2,7 +2,7 @@
 title: "Dentalpin vs Software of Excellence: an installed EXACT, and code you can read"
 description: "Software of Excellence installs EXACT into your practice and publishes no price. A sourced comparison with Dentalpin, which is open source and self-hosted."
 pubDate: 2026-08-17
-updatedDate: 2026-09-12
+updatedDate: 2026-12-12
 tags: [comparison, software-of-excellence, dental-software]
 ---
 
@@ -37,7 +37,7 @@ Its published history is unusually specific, and worth reading before anyone cal
 - **2020.** They "continued to support thousands of practices internationally with our practice management software solution."
 - **2024.** "Added AI capabilities to EXACT with Second Opinion by Pearl integration."
 
-Henry Schein One's own product page states the market plainly: "Software of Excellence is available in the UK, Australia and New Zealand." There is also an Irish site at the same domain.
+Henry Schein One's own product page states the market plainly: "Software of Excellence is available in the UK, Ireland, Australia and New Zealand."
 
 ### The modules, which is where the product actually lives
 
@@ -123,7 +123,7 @@ This section is meant seriously, not as a formality.
 - **You want somebody else to own the switch.** Their migration team "will connect to your server to export your data", run a test trial, then hold a "Trial Review with your team and our Customer Success Consultant to verify that the data is accurate". That is a service, not a download.
 - **You want imaging from the same supplier.** Examine Pro puts digital images "into one single database" with the records, and Second Opinion by Pearl reads radiographs. We offer neither, and pretending otherwise would help nobody.
 - **You want the hardware handled.** They will check your machines or sell you preconfigured ones. A practice with no IT contact should weigh that heavily.
-- **You want a person, not a forum.** Their Customer Success Programme is "a one-to-one relationship with your very own dental business coach", and they claim "92% of customers told us the programme had either a significant or major impact on business outcomes". We have GitHub and a chat channel.
+- **You want a person, not a forum.** Their Customer Success Programme promises to "achieve success with your own dedicated coach", and they claim "92% of customers told us the programme had either a significant or major impact on business outcomes". We have GitHub and a chat channel.
 - **You want training on site.** "Training is available both remotely and on-site." Ours is documentation.
 
 A product with that many practices behind it has solved problems we do not yet know exist.
@@ -166,7 +166,7 @@ Dentalpin is the other bet: that the software holding clinical records should be
 
 ## Sources
 
-All pages consulted on 17 August 2026, and re-checked on 12 September 2026, when the module descriptions and the Chairsyde link above were corrected. Note that softwareofexcellence.co.uk redirects to softwareofexcellence.com/en-gb/.
+All pages consulted on 17 August 2026, re-checked on 12 September 2026, when the module descriptions and the Chairsyde link above were corrected, and re-checked again on 12 December 2026, when the Henry Schein One market list was corrected to include Ireland and the Customer Success Programme coach quote was updated to match the page's current wording. Note that softwareofexcellence.co.uk redirects to softwareofexcellence.com/en-gb/.
 
 - [Software of Excellence home](https://www.softwareofexcellence.com/en-gb/): "The UK's number one dental practice software", "Join thousands of dental practices in the UK", the 48% private revenue claim, and the Gillingham address.
 - [Our story](https://www.softwareofexcellence.com/en-gb/company/our-story): founded in New Zealand in 1989, the 1000th UK customer in 2002, "became part of Henry Schein" in 2007, "the market leader with over 4,500 dental practice customers" in 2009, the 2020 line about supporting thousands of practices internationally, and the 2024 Second Opinion by Pearl integration.
@@ -174,9 +174,9 @@ All pages consulted on 17 August 2026, and re-checked on 12 September 2026, when
 - [NHS practices](https://www.softwareofexcellence.com/en-gb/solutions/exact/nhs-practices): "Track your NHS contracts with our Predictive UDA Manager", the intelligent predictions wording, "96% of practices in our Customer Success Programme hit their NHS contracts", and the absence of any named nation or claim submission route.
 - [Practice efficiency](https://www.softwareofexcellence.com/en-gb/solutions/practice-efficiency): Examine Pro "into one single database", My Practice Cloud "from any device", MPC Pay, Dentist Portal and Workflow Manager.
 - [Patient experience](https://www.softwareofexcellence.com/en-gb/solutions/patient-experience): Patient Portal, Second Opinion AI, Online Booking and Clinipad. [Chairsyde](https://www.softwareofexcellence.com/en-gb/solutions/patient-experience/chairsyde): the consultation and patient-education platform, moved to its own page since 17 August 2026.
-- [Customer Success Programme](https://www.softwareofexcellence.com/en-gb/support/customer-success-programme): "your very own dental business coach" and the 92% impact claim.
+- [Customer Success Programme](https://www.softwareofexcellence.com/en-gb/support/customer-success-programme): "achieve success with your own dedicated coach" and the 92% impact claim.
 - [Contact us](https://www.softwareofexcellence.com/en-gb/contact-us): the phone numbers, the Gillingham address, "© 2026 Henry Schein One Inc." and no published price.
-- [EXACT on Henry Schein One](https://www.henryscheinone.com/products/exact/): "Software of Excellence is available in the UK, Australia and New Zealand", the remote install into the practice, the migration team connecting to your server and the Trial Review, the equipment checks and preconfigured IT, on-site training, and the Pearl AI description.
+- [EXACT on Henry Schein One](https://www.henryscheinone.com/products/exact/): "Software of Excellence is available in the UK, Ireland, Australia and New Zealand", the remote install into the practice, the migration team connecting to your server and the Trial Review, the equipment checks and preconfigured IT, on-site training, and the Pearl AI description.
 - [Dentalpin's licence](https://github.com/martinezsalmeron/dentalpin/blob/main/LICENSE) and [source](https://github.com/martinezsalmeron/dentalpin).
 
 Something wrong or out of date in this comparison? [Tell us](https://github.com/martinezsalmeron/dentalpin/discussions) and we will fix it. That goes for Software of Excellence too.
