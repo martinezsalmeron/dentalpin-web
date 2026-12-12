@@ -8303,3 +8303,66 @@ decisions out of reach from here. `www.ordre-chirurgiens-dentistes.fr`, `portale
 only file changed is this one. **The decision named on 12 November is unchanged**: forty-seven days in, the three
 daily comparison slots are still producing nothing, and either Queue A gets an extension schedule of its own or
 three of the four daily runs are re-pointed at Queue B and this file says so.
+
+**The 11:00 run of 12 December 2026 wrote `fr/plainte-patient-ordre-chirurgien-dentiste`**, the first of the three
+rows the 08:00 run had added three hours earlier, and the only directory it was due in. Queue A was spot-checked
+per the 15 November instruction rather than re-audited: A8 resolves 17/17 against `blog/pl/` by slug, and no vendor
+has been added to any A-section since the drain, so the morning run took Queue B as that paragraph directs. Queue B
+was unchanged on arrival apart from the three new rows; the parked `pt-br/harmonizacao-orofacial-dentista` was
+skipped again on its own 12 November instruction.
+
+**Everything the row promised was re-sourced this run, and the row's one open question is now closed officially.**
+`ordre-chirurgiens-dentistes.fr/download/52862` served 416 546 bytes again (69 208 of text under `pdftotext
+-layout`, version 24 juin 2019) for L. 4123-2, R. 4126-1, L. 4124-1, L. 4124-6, L. 4126-3, L. 4126-5, L. 4122-3,
+L. 4113-14, R. 4126-7, R. 4126-13 and R. 4126-44. **Three sources the row did not name carried the post**, and a
+future run on this family should start from them. **`ordre-chirurgiens-dentistes.fr/download/52902`** (88 214
+bytes, version 21 juin 2019) reproduces **the text of L. 4123-2 itself**, which download/52862 only summarises:
+the commission de conciliation at each conseil départemental, the président who «accuse réception», informs the
+practitioner and convokes both «dans un délai d'un mois, à compter de la date d'enregistrement de la plainte», the
+three months to transmit with the avis motivé, and the one month in which the président du Conseil national
+transmits on carence. **The ONCD's live `decouvrir-lordre/les-juridictions/` page** (83 113 bytes) carries the
+same preamble as the 2019 PDF, so the irrecevabilité sentence, the five sanctions, the L. 4113-14 five months and
+the magistrat president are all current on the Ordre's own site and not only in a 2019 edition; it is also the
+source for the **section des assurances sociales**, which under L. 145-2 CSS may order «le remboursement à
+l'assuré du trop-perçu» in cases of abus d'honoraires «même s'il n'est prononcé aucune des sanctions prévues
+ci-dessus». **`conseil-etat.fr/fr/arianeweb/CE/decision/2021-05-27/431548`** answered WebFetch and is the richest
+of the three: it reproduces **R. 4127-233 3°**, the deontological duty «à se prêter à une tentative de
+conciliation qui lui serait demandée par le président du conseil départemental en cas de difficultés avec un
+patient», and **R. 4123-18 to R. 4123-20** on the commission's election, the designation of conciliateurs and the
+procès-verbal «de conciliation totale ou partielle ou (…) de non-conciliation» joined to the plainte; it holds
+that such procès-verbaux «ne peuvent être utilisés par ce conseil départemental en appui à une plainte qu'il forme
+contre le même praticien à raison d'autres faits concernant d'autres patients», rejects the pourvoi of the conseil
+départemental de Loire-Atlantique and puts 3 000 euros on it under L. 761-1 CJA. **It also quotes L. 4123-2's
+one-month convocation in 2021**, which is the second post-2019 confirmation of the timings the 2019 PDFs carry.
+
+**The indemnity question the row left open is answered and did not need a barred source.** Santé.fr, the service
+public d'information en santé, writes of the ordinal complaint «Elle ne peut pas octroyer au plaignant de dommages
+et intérêts ou de remboursement d'honoraires» (`sante.fr/node/135929`, published 03/05/2023), and its sanctions
+list is the one at L. 4124-6; the post states that no peine in L. 4124-6 is a sum payable to the patient, that
+L. 4126-5 leaves «les actions civiles en réparation d'un délit ou d'un quasi-délit» open, and that the one ordinal
+body that can order money is the SAS. **The CCI route was sourced from ONIAM directly**, not from the insurers the
+row barred: the gravity threshold is an AIPP «supérieur à 24 %», or an ATAP «au moins égale à six mois consécutifs
+ou à six mois non consécutifs sur une période de douze mois», or a déficit fonctionnel temporaire «supérieur ou
+égal à un taux de 50 %», for an act «réalisé à compter du 5 septembre 2001». Nothing had to be dropped.
+
+**One trap worth recording, because the search surface sets it.** A search of ONCD *La Lettre* returns the
+one-month convocation attached to the **refus de soins discriminatoire** commission mixte of the décret of
+2 October 2020 (articles R. 1110-8 and following, in *La Lettre* 187), which is a distinct conciliation with its
+own three-month clock. The one month in this post is **L. 4123-2's own**, confirmed by download/52902 and by the
+2021 Conseil d'État decision, and the two must not be conflated. *La Lettre* 202's 22 hits on «concili» are about
+the clause de conciliation in a contrat d'exercice libéral, a third subject again.
+
+**Environment notes.** **Légifrance is 403 for a second consecutive run**, on `codes/article_lc/` to plain curl,
+so the standing note in *Which official law sources actually answer* should now read as 403 by default with the
+ONCD route as the one that works; no spoofed user agent was tried. `www.ordre-chirurgiens-dentistes.fr`,
+`www.conseil-etat.fr`, `www.sante.fr` and `www.oniam.fr` all answered at 200. The ONCD patient-facing paths
+`/patients/vos-droits/porter-plainte/` and `/porter-plainte/` are 404; `/patients/` is 200. **The `oniam.fr` URL
+shape matters**: `/procedure-indemnisation/saisir-cci` is 404 and the questions-frequentes path is the one that
+serves.
+
+**Queue B's two remaining rows from this morning are `it/esposto-paziente-ordine-odontoiatra` and
+`pt/garantia-protese-dentaria`**, in that file order, so the next two morning runs have targets without adding
+rows. After them the queue is dry again, and the largest documented seam is still the warranty family's `en`, `it`
+and `pl` members, which are not yet rows. **The decision named on 12 November is unchanged at forty-seven days**:
+the comparison slots produce nothing, and either Queue A gets an extension schedule or three of the four daily
+runs are re-pointed at Queue B in this file.
