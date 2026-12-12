@@ -8366,3 +8366,68 @@ rows. After them the queue is dry again, and the largest documented seam is stil
 and `pl` members, which are not yet rows. **The decision named on 12 November is unchanged at forty-seven days**:
 the comparison slots produce nothing, and either Queue A gets an extension schedule or three of the four daily
 runs are re-pointed at Queue B in this file.
+
+**The 16:00 run of 12 December 2026 wrote `it/esposto-paziente-ordine-odontoiatra`**, the second of the three
+rows the 08:00 run added, and the only directory it was due in, so the target is done. The hour put the run on
+Queue B as the *Two queues* rule directs; Queue A was not consulted, because a 16:00 run never takes it.
+
+**Every route the row recorded worked again, and three of them are worth repeating verbatim.**
+`odmeo.re.it/wp-content/uploads/2015/04/DPR221-1950.pdf` served 2 174 144 bytes to plain curl, and the mechanic
+the row got slightly wrong is worth correcting: **run `pdftotext` WITHOUT `-layout` on that file**. Plain
+extraction gives 55 721 characters in clean reading order with the article bodies intact and the footnotes
+collected at each page foot, where `-layout` gives 80 803 and interleaves the two columns. Every article of Capo
+IV read as a contiguous substring that way, so 38, 39, 40, 41, 45, 46, 47, 50, 51 and 53 were all quoted
+verbatim and all 41 quotes in the finished post passed a substring check. The only normalisation needed is
+**stripping the footnote reference digits**, which sit inline mid-sentence (`del prefetto 35 o del procuratore`),
+so a quote spanning one of them has to be cut either side of it.
+`gazzettaufficiale.it/eli/gu/2018/01/31/25/sg/pdf` again answered 000 on the first attempt and 200 at 2 702 047
+bytes on the second, confirming the row's retry note.
+
+**Two sources the row did not name carried the post, and both generalise.** The first is the
+**CCEPS Massimario**, the Ministero della Salute's own digest of Commissione centrale decisions
+(Direzione generale delle professioni sanitarie, Uff. 3 Segreteria CCEPS). `salute.gov.it` is still unreadable
+from here, now with a **Gcore bot interstitial** rather than a bare 403: the 2026 edition at
+`salute.gov.it/new/sites/default/files/2026-04/MASSIMARIO CCEPS 2026.pdf` returned 403 with a 15 kB HTML body to
+curl and a "security check in progress" page to WebFetch, so the standing note should read as the whole host
+being gated, not one path. **The 2017 edition is readable from an Ordine's mirror of the ministerial file**,
+`opipavia.it/wp-content/uploads/2020/06/C_17_pubblicazioni_2803_allegato-1.pdf` (the `C_17_pubblicazioni_2803`
+filename is the Ministry's own), and it settles the question the row could not: massima 19 holds that art. 45's
+ban on `assistenza di avvocati o di consulenti tecnici` "deve considerarsi superato dal costante e consolidato
+orientamento della Suprema Corte di Cassazione", with "disapplicazione, per contrasto con l'art. 24 Cost.,
+dell'art. 45, comma tre", citing Cass. sez. III n. 636 del 15 gennaio 2007 and Sezioni unite nn. 3195/1989 and
+4630/1998, and only "a condizione che venga avanzata istanza al riguardo". Massime 23 and 26 hold that a
+contestazione referring only generically to an esposto is not defective where the sanitario learned its content
+at the audizione preliminare, and massima 62 that an archiviazione is not impugnable before the Commissione.
+**That mirror route is the one to use for any CCEPS claim while the Ministry host is gated**; note that curl to
+`opipavia.it` was reset by the egress proxy and WebFetch is what delivered the file.
+
+The second is **FNOMCeO Comunicazione n. 16 del 23 gennaio 2026**,
+`portale.fnomceo.it/wp-content/uploads/2026/01/COM-N-16.pdf`, which carries as its attachment the Federation's
+own audizione relazione of 22 January 2026 to the Camera's Commissione Affari sociali on DDL n. 2700. It asks the
+legislature to "adottare il regolamento attuativo già previsto dall'articolo 4, comma 5, della Legge n. 3/2018"
+and to revisit the uffici istruttori di albo, which "risulterebbero troppo onerosi per gli Ordini territoriali e
+le Federazioni nazionali". **That one document is how to date the transitional state of Italian ordinal
+discipline without proving a negative**: art. 4 comma 7 of L. 3/2018 keeps d.P.R. 221/1950 applicable "per quanto
+compatibili" until regolamenti that the Federation was still asking for in January 2026, so the 1950 procedure is
+what applies and a run can say so with a source instead of asserting that nothing was published. The same
+circular is addressed "AI PRESIDENTI DELLE CAO", which is the sourced warrant for calling the dentists' albo
+commission a CAO.
+
+**One claim was dropped rather than softened.** Footnote 38 of the odmeo edition records an interdizione of at
+least a year under art. 8 of L. 5 febbraio 1992, n. 175 but does not say what art. 8 covers, and the search
+surface describes it two incompatible ways (prestanomismo for abusive practice, versus specialist-title and
+foreign-title misuse). The GU print of L. 175/1992 was not reached this run, so the post states only what the
+footnote supports and tells the reader to read the article in force. **A future run on any Italian sanction
+outside art. 40 needs the GU n. 50 del 29 febbraio 1992 print first.**
+
+**Two route facts that contradict earlier entries in this file.** `omceopr.it`, logged this morning as 000 and
+empty, **answered plain curl at 200** this run and served a 2 292 356 byte PDF, so that host is intermittent
+rather than blocked. And its `ITER-DISCIPLINARE-1-e-2.pdf` is a **university lecture deck**, not an Ordine
+document, so it was used only as a lead and cited nowhere, per the standing bar on federation slide decks; every
+proposition it suggested was then taken from the statute or the ministerial massimario instead.
+
+**Queue B's one remaining row is `pt/garantia-protese-dentaria`**, so the next morning run has a target without
+adding rows, and after it the queue is dry again. The warranty family's `en`, `it` and `pl` members are still the
+largest documented seam and still not rows. **The decision named on 12 November stands at forty-seven days**: the
+three daily comparison slots produce nothing, and either Queue A gets an extension schedule or three of the four
+daily runs are re-pointed at Queue B in this file.
