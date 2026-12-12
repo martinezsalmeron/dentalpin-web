@@ -8162,3 +8162,85 @@ entry they belong to, so the mark next to Portaria n.º 71/2015 is Portaria n.º
 **A stale `node_modules/.astro` produces a false `[glob-loader] Duplicate id` warning on a new post.** It survives
 deleting `.astro` and `dist` and names a file that exists exactly once. Clearing `node_modules/.astro` as well makes
 it go away. It is not a YAML problem and does not need debugging a second time.
+
+**The 04:00 run of 12 December 2026 wrote `en/dental-practice-complaints-procedure`**, the third of the three rows
+added at 08:00 on 11 December. Queue A was spot-checked rather than re-audited, per the 15 November instruction: no
+vendor has been added to any A-section since the drain, so the morning run took Queue B. Queue B parsed to 284 data
+rows and the row at line 2224 was the only unwritten one besides the parked
+`pt-br/harmonizacao-orofacial-dentista`, skipped again on its own 12 November instruction. Open pull requests were
+checked before any research, per the 10 November rule: **thirteen are open and none is a target of this run**, and
+**PR #38 has not moved since 11 November, now thirty-three days**. One directory, one file, country-locked UK.
+
+**Read the 2009 Regulations whole, not article by article, and most of this subject becomes sourceable in one
+fetch.** `legislation.gov.uk/uksi/2009/309` with no path suffix served the complete instrument at 292 239 bytes to
+plain curl, and a regex tag-strip read regs. 1(5), 3, 4, 5, 8, 12, 13, 14, 16, 17, 18 and the Schedule in a single
+pass. That matters here because **the CQC page the row was built on states about a third of what the Regulations
+do**, and the parts it omits are the ones a practice would actually be caught by: the **twelve-month patient
+deadline** at reg. 12, the duty to **make a written record of an oral complaint and give the complainant a copy**
+at reg. 13(2), the **offer to discuss the response period** at reg. 13(7), the response **signed by the responsible
+person** with its five mandated contents at reg. 14(2), the **monitoring record** at reg. 17 and the **annual
+report** at reg. 18, which runs to 31 March, must be available to any person on request and goes to the ICB.
+
+**The row's open question is settled, and the answer is a guidance paragraph rather than a regulation.** The row
+asked how to reconcile the CQC routing private patients to ISCAS and saying «there is no legal obligation to have an
+appeals process» with the GDC funding the DCS. Both are true and they are about different things: the obligation to
+*run* a complaints system is **Regulation 16**, which reaches a private practice because it is CQC-registered, and
+what is optional is only the independent appeal on top. **What answers the private practice's real question is GDC
+guidance 5.1.4**: a private practice, «including private practice owned by a dental body corporate», should have a
+procedure which «sets similar standards and time limits to the NHS (or equivalent health service) procedure». So the
+NHS clocks are the private benchmark by way of registration, not by way of a contract, and that is the sentence the
+row was looking for. **ISCAS reaches a dental practice only if that practice subscribes**: it is a voluntary
+subscriber scheme, and its published directory of just under 300 names carries **no name containing «dental»**, read
+this run. A future run should not restate that as «no dental practice subscribes», which the directory does not
+establish.
+
+**Two freshness findings, either of which would have made the post wrong if taken from memory.** **ISCAS becomes
+the Private Healthcare Ombudsman on 1 April 2027**, following approval by the Ombudsman Association, with the route,
+the telephone number and the subscription arrangements unchanged; the CQC page that points to ISCAS was last updated
+**2 October 2023**. And **Northern Ireland changed on 1 January 2026**: the **NIPSO Model Complaints Handling
+Procedure** replaces the DoH Guidance and Directions, with Stage One at 5 working days (one 5-day extension) and
+Stage Two at 20. The MCHP reaches a dental practice expressly, because a provider under contract to an HSC body
+«must follow the MCHP» and that «includes organisations delivering Family Practitioner Services», and **its own
+worked Stage Two example is a patient deregistered from a GP or dental practice without warning**, which is the
+hinge to the 11 December refusal row and is cross-linked.
+
+**Three provisions worth carrying into any future member of this family.** **Reg. 8(1)(c)** exempts an oral
+complaint «resolved to the complainant's satisfaction not later than the next working day» from the Regulations
+entirely, and reg. 8(2A) removes even the written notice, so resolving something at the desk is the procedure
+working rather than a shortcut. **CQC says acknowledgement is «usually 3 working days» where reg. 13(3) makes it a
+requirement**, which is the one place the guidance is softer than the instrument. And **Welsh reg. 15(3) is a hard
+three-year bar** on notifying a concern, where England's reg. 12(2) discretion has no outer limit at all: the two
+nations look identical at twelve months and are not.
+
+**Two claims were cut rather than softened**, both prevalence claims with no source: that the reg. 18 annual report
+is the requirement NHS practices miss most often, and that most practices lack the two record duties. The annual
+report section now says what is sourceable instead, that it has no counterpart anywhere in the GDC standards.
+
+**Environment notes.** **The CQC mythbuster slug is not derivable from the row's description**: the row's
+`dental-mythbuster-34-complaints-handling-dental` 404s and the real path is
+`dental-mythbuster-34-complaints-management`, found by listing `mythbuster` hrefs off
+`/guidance-regulation/dentists/mythbusters-tips-dentists`. That index is the way to any mythbuster, and note that
+four of them (37, 41, 42 and the recently-updated list) sit one level up, directly under `/dentists/`, rather than
+under `mythbusters-tips-dentists/`. **The 11 December `data.xml` rate limit did not reproduce and nor did any 202**:
+seven plain-curl requests to `legislation.gov.uk` whole-instrument and section paths all answered 200, which agrees
+with that run's own correction. **The GDC standards PDF is also served from
+`/docs/default-source/standards-for-the-dental-team/standards-printer-friendly-colour.pdf`**, a shorter path than
+the hashed one the refusal post cites, 508 214 bytes, same document. **`nipso.org.uk` returns nothing at all to
+curl on its HTML pages** (`000`, empty) while `www.nipso.org.uk/sites/default/files/...` serves its PDFs at 200, so
+the MCHP is reachable and the Ombudsman's site is not. **`health-ni.gov.uk` 404s on guessed article paths** but its
+real `/publications/...` and `/topics/...` paths answer 200, and the 1 January 2026 MCHP notice lives on the
+*publications* page for the superseded 2022 guidance rather than on the topic page, which still links only the old
+documents. `iscas.cedr.com` and `iscas.org.uk` both answer 200, `dcs.gdc-uk.org` 200 with its section pages under
+`/patients/` and `/professionals/`.
+
+**A search summary is not a source, and this run nearly treated one as one.** The web search that surfaced the
+Northern Irish change asserted that the Department's *guidance* page states the 1 January 2026 transition. It does
+not: the topic page still points at the 2022 Standards and Guidelines with no mention of the MCHP, and the notice is
+on the publications page. The claim was right and the attribution was wrong, which is the same failure shape as the
+13 November Mexican article numbers. **Fetch the page the summary names before citing it.**
+
+**The complaints family now runs `es`, `pt`, `de`, `pl`, `es-mx` and `en`. `fr`, `it` and `pt-br` remain unwritten
+and are not yet rows.** The `garantia-protesis-dental` question from the 11 December 08:00 note is still open and is
+still the largest single seam left. **The decision named on 12 November is unchanged**: forty-six days in, the three
+daily comparison slots are producing nothing, and either Queue A gets an extension schedule of its own or three of
+the four daily runs are re-pointed at Queue B and this file says so.
