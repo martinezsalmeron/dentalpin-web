@@ -8565,3 +8565,63 @@ from both `pt-br` and `es-mx`, and the Mexican needlestick row is still blocked 
 official source, unchanged since 13 November. **The decision named on 12 November stands at forty-nine days**: three of the four
 daily runs are pointed at a queue that has produced nothing since 15 November, and either Queue A gets an extension schedule of
 its own or this file re-points them at Queue B.
+
+**The 11:00 run of 13 December 2026 wrote `en/dental-restoration-guarantee-uk`**, the first of the three rows the 08:00 run
+added the same day. Queue A was spot-checked rather than re-audited, per the 15 November instruction: no vendor has been added
+to any A-section since the drain, so the morning run took Queue B. One directory, one file, country-locked UK.
+
+**The row's own instrument number was wrong and the correction is the one this file already carries.** The row says Scotland's
+instrument is SSI 2010/205; it is **SSI 2010/208**, exactly as the 12 December note records, and the dental provision is
+**Schedule 1 paragraph 7**, amended on 1 November 2023 by SSI 2023/247, regs. 1(1), 12(6). Any later row quoting the Scottish
+guarantee should take 208 from here rather than 205 from the queue row.
+
+**The find that makes this post worth more than its row promised is Welsh and it is nine months old.** `WSI 2006/490` is
+**revoked**, and the current instrument is **WSI 2026/37, the National Health Service (General Dental Services Contracts and
+Patient Charges) (Wales) Regulations 2026**, in force 11 March 2026 under reg. 1(2), applying "in relation to Wales" under
+reg. 1(3), with an amendment already at WSI 2026/49. Its **Schedule 3 paragraph 11** keeps the five English restorations and
+changes three things: the relevant period in 11(5) is **24 months "in the case of treatment provided under a care package"** and
+12 only "at an urgent care appointment"; the recorded-advice exception in 11(4)(b) covers **only a temporary restoration**, the
+"patient nevertheless requested" limb being dropped; and 11(6) **defines repair and replace** as "the substitution of the same or
+a similar form of restoration". So the row's instruction not to write a Welsh number without finding it was right, and the answer
+was not a renumbered copy of the English one.
+
+**The four restoration lists are not the same list, which is the table the post is built on.** England and Wales: filling, root
+filling, inlay, porcelain veneer, crown. Scotland (SSI 2010/208 Sch 1 para 7(2), as amended): filling, root filling, inlay,
+**onlay**, crown, with "manage oral health" replacing "secure". Northern Ireland (NISR 1993/326 Sch 2 para 7(2)): filling, root
+filling, inlay, **pinlay**, crown. **Dentures are in none of them.** Scotland and Northern Ireland also attach the obligation to
+an arrangement rather than to the treatment: 7(4) in each ties it to the capitation and continuing care arrangement and ends it
+when that arrangement terminates or lapses.
+
+**The charging instrument repeats the guarantee with one exception fewer, and that is a finding the row did not have.**
+**Regulation 6(1) of SI 2005/3477** forbids a charge for the repair or replacement within the relevant period, expressly reaching
+a patient who "would have been" charged but for an exemption, and **reg. 6(2) has three limbs where Sch 3 para 11(5) has four**:
+the "cannot satisfactorily be repaired and different treatment is now required" limb is absent. The post states the textual
+difference and the narrow reading (reg. 6(1) attaches only to a repair or replacement of that restoration) without asserting a
+conclusion neither instrument states. Two further numbers came from the same instrument: **reg. 3(2)(e)(ii)**, no charge for "the
+examination and assessment of a patient leading to ... the repair of a dental appliance" where nothing else listed is provided,
+which is the real shape of the "free denture repair" patients cite; and **reg. 4, substituted 1 April 2026 by SI 2026/265**,
+regs. 1(2), 16, giving Band 1 £27.90, Band 2 £76.60 and Band 3 £332.10. **Reg. 6(4) and the new 6(4A)** (inserted 23 June 2026 by
+SI 2026/554, regs. 1(2), 24) are a banding rule about follow-on treatment and are explicitly not a guarantee, which the post says.
+
+**The private half held up and the two misquoted numbers were both read.** CRA 2015 s. 1(4) to (6) on mixed contracts, s. 49 on
+reasonable care and skill with s. 55 repeat performance, s. 9(3) listing durability among the quality aspects, s. 15 on incorrect
+installation, s. 19(3), (4) and **(14), the presumption that is six months and not two years**, and s. 23 on repair or
+replacement. **Section 30 is the strongest clinic-side section available on this subject in English**: a published guarantee
+"takes effect, at the time the goods are delivered, as a contractual obligation", and 30(4) and (5) impose plain language, a
+statement that statutory rights are unaffected, English, the guarantor's name and address, and the duration and territorial
+scope, enforceable by injunction under 30(8). The limitation figures are **s. 5 of the Limitation Act 1980** (six years, simple
+contract) and **s. 11(4)** (three years, personal injury), and the post says plainly that a limitation period is not a guarantee.
+**Which CRA chapter governs a given crown is left open**, because neither the Act nor anything read this run classifies dental
+prosthetic work, and the 11 November `pt-br` lesson applies: a judicial classification is not asserted from a secondary summary.
+
+**Environment notes, all from this run.** `legislation.gov.uk` HTML paths answered plain curl 200 about twenty times with a
+single transient **504 on `ukpga/2015/15/section/9`**, which succeeded unchanged two calls later, so retry once before concluding
+anything about a path. `-L` is still needed. **Two extraction traps on that host.** A schedule's component list does not come out
+of the `viewLegSnippet` strip at all: `SCHEDULE 1` of SI 2005/3477 strips to its heading plus "Commencement Information", and the
+Band 1 items had to be pulled with a regex on `LegP3No`/`LegP3Text` span pairs. And the whole-instrument URL
+(`/uksi/2005/3477` with no section) is a table of contents, 285 900 bytes of navigation that strips to 565 bytes of text, so
+fetch `regulation/N` and `schedule/N` individually. The `all?title=` search page is the cheap way to find an unknown instrument
+number and is what surfaced the revocation of WSI 2006/490 and the 2026 Welsh instrument in one call.
+
+**Both queues now hold two unwritten rows**, `it/garanzia-protesi-dentaria` and `pl/gwarancja-na-proteze-zebowa`, so the next two
+runs have a target without adding rows. **The decision named on 12 November stands at fifty days.**
