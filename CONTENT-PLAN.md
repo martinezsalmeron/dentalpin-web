@@ -8431,3 +8431,52 @@ adding rows, and after it the queue is dry again. The warranty family's `en`, `i
 largest documented seam and still not rows. **The decision named on 12 November stands at forty-seven days**: the
 three daily comparison slots produce nothing, and either Queue A gets an extension schedule or three of the four
 daily runs are re-pointed at Queue B in this file.
+
+**The 04:00 run of 13 December 2026 wrote `pt/garantia-protese-dentaria`**, the last remaining Queue B row and
+the only directory it was due in, so the target is done. The hour put the run on Queue A, but that queue is still
+dry: a spot check of A1, A6 and A8 against the filesystem found `dentalpin-vs-gesden`, `dentalpin-vs-odontonet`,
+`dentalpin-vs-klinikare`, `dentalpin-vs-clinic-cloud`, all six German rows checked and all six Polish rows
+checked already published, so the 15 November paragraph was confirmed rather than re-derived and the run took
+Queue B as that paragraph directs.
+
+**The row's ELI route worked exactly as recorded and generalises to a second act.**
+`data.dre.pt/eli/dec-lei/84/2021/10/18/p/dre/pt/pdf` served 2 413 986 bytes at 200, 105 086 characters under
+`pdftotext -layout`, the same figures the row logged, and the same shape served the RJCE:
+`data.dre.pt/eli/dec-lei/9/2021/01/29/p/dre/pt/pdf` returned 17 890 653 bytes whose annex carries the coima
+scale. **Everything HTML on DRE is the 2 346-byte OutSystems shell**, confirmed this run on
+`diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2021-173547170` and on `.../indice`,
+`legislacao-consolidada-pdf/...`, `.../consolidado/pdf`, and on four `data.dre.pt` ELI `/html` shapes including
+the `cons/<date>` ones, so **do not spend a run looking for a consolidated text on that host: fetch the DR print
+by ELI `/pdf` and say in Fontes that the consolidated page did not serve.** Two searches for an act amending
+DL 84/2021 returned none, and the PGDL copy carries no version banner, which is corroboration and not proof; the
+post therefore cites the published text with the date consulted rather than asserting a consolidated version.
+
+**The EU cellar route from the 8 December entry works for directives too, not only judgments.**
+`http://publications.europa.eu/resource/celex/32019L0770` with `Accept: application/xhtml+xml` and
+`Accept-Language: por` served 252 781 bytes of official XHTML to plain curl, recitals and operative text
+together, with no quote-length cap. That is what settled the scope question the row asked about: art. 4.º, n.º 2,
+of DL 84/2021 is, in order and in wording, the list of art. 3.º, n.º 5, of that directive, whose alínea c) is
+«serviços de saúde» and whose considerando 29 extends the exclusion to digital content or services constituting a
+medical device. **The post names the fronteira between the clinical act and the piece as unresolved rather than
+closing it**, which is the honest state of the sources; what carries the piece instead is art. 43.º, art. 48.º,
+n.º 1, alínea l), and art. 51.º, n.º 1, which do not depend on it. Note in the superscript trap: the cellar
+renders `3.º` as `3.<span class="oj-super">o</span>`, so a verbatim substring check of a quote containing an
+ordinal fails until the markup is read.
+
+**Three Portuguese consumer-authority hosts are unreadable from here and one OMD path is the answer instead.**
+`consumidor.gov.pt` returns 403 to curl on every path including the bare host and 403 to WebFetch, and
+`asae.gov.pt` was reset by the egress proxy to curl and answered 503 to WebFetch, so the DGC and ASAE guidance
+pages cannot be cited and the statute has to carry those claims on its own, which it does.
+`anacom.pt/render.jsp` also answered 503. **`omd.pt` answers plain curl at 200**, and the Código Deontológico is
+at `omd.pt/content/uploads/2021/01/omd-codigo-deontologico.pdf`, which is the *Diário da República*, 2.ª série,
+n.º 115, print of Regulamento n.º 515/2019; the `2017/12/codigo-deontologico.pdf` path this file does not record
+is a 404. **Run `pdftotext` WITHOUT `-layout` on that file**, per the 12 December note about two-column DR prints:
+plain extraction gives articles 39.º, 40.º and 43.º as contiguous substrings where `-layout` interleaves the
+columns and splits every paragraph. Art. 39.º, n.os 4 and 5, and art. 43.º, n.º 3, alínea b), are the deontological
+half of any Portuguese pricing or warranty row and are worth reaching for again.
+
+**Queue B is now dry, and so is Queue A.** The next run arrives at two empty queues and its instruction is to add
+three new Queue B targets, verified that run, and commit only that. The largest documented seam is unchanged: the
+warranty family's `en`, `it` and `pl` members are still not rows, and they are the obvious three. **The decision
+named on 12 November stands at forty-eight days**: three of the four daily runs are pointed at a queue that has
+produced nothing since 15 November, and either Queue A gets an extension schedule or this file re-points them.
