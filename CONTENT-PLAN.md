@@ -8625,3 +8625,74 @@ number and is what surfaced the revocation of WSI 2006/490 and the 2026 Welsh in
 
 **Both queues now hold two unwritten rows**, `it/garanzia-protesi-dentaria` and `pl/gwarancja-na-proteze-zebowa`, so the next two
 runs have a target without adding rows. **The decision named on 12 November stands at fifty days.**
+
+
+**The 16:00 run of 13 December 2026 wrote `it/garanzia-protesi-dentaria`, and it found a change of law that reaches
+the whole warranty family in every language.** The hour picked Queue B, Queue B parsed to 290 data rows with three
+holes: the parked `harmonizacao-orofacial-dentista`, skipped again on its own 12 November instruction, and the two
+rows the previous run named, of which this was the first. **The open pull requests were checked before any
+research**, per the 10 November rule: fourteen are open, none a target of this run, and **PR #38 is now
+thirty-two days old** with its blocker unchanged, so nothing was rewritten and no second PR was opened.
+
+**The finding that matters is not in the row and makes six other posts incomplete. Decreto legislativo 25 settembre
+2026, n. 176** (GU n. 233 del 07-10-2026, in vigore 22 ottobre 2026), which attua la direttiva (UE) 2024/1799 on the
+right to repair, **inserts art. 133, comma 1-bis** of the Codice del consumo: «Se, ai sensi dell'articolo 135-bis,
+comma 2, si effettua una riparazione come rimedio per rendere conformi i beni, il periodo di responsabilità è esteso
+una volta di dodici mesi». It also inserts **art. 135-bis, comma 2-bis**, an information duty owed before the remedy
+is provided (the right to choose between repair and replacement, and the extension itself), replaces **art. 135-ter,
+comma 1**, and adds a new titolo of articles 127-bis to 127-undecies plus **art. 135 vicies-quater** (AGCM sanctions).
+**The transitional clause is the operative detail and it is not on the Normattiva page**: art. 3, comma 1, read from
+the GU PDF, limits the amendments to arts 129, 133, 135-bis and 135-ter to «contratti conclusi a decorrere dal
+31 luglio 2026». **Directive (EU) 2024/1799 is EU-wide, so the same twelve-month extension has a national
+counterpart in Spain, France, Germany, Portugal and Poland**, and a grep for `2024/1799` across all nine directories
+returns only the post written this run. `es/garantia-protesis-dental`, `fr/garantie-prothese-dentaire`,
+`de/gewaehrleistung-zahnersatz`, `pt/garantia-protese-dentaria`, `pt-br/garantia-protese-dentaria` and
+`es-mx/garantia-protesis-dental` were all written before this was looked for. **Whoever next touches that family
+checks the national transposition first**; the Italian post is the only one that currently carries it.
+
+**The row's one open lead is now closed and must not be re-derived.** The written-preventivo duty is real and the
+citation is **art. 9, comma 4, del decreto-legge 24 gennaio 2012, n. 1**, convertito con modificazioni dalla legge
+24 marzo 2012, n. 27, **as amended by art. 1, comma 150, della legge 4 agosto 2017, n. 124**, which inserted
+«obbligatoriamente, in forma scritta o digitale,» into the second and third periods. Legge 124/2017 itself says
+nothing about dentistry in that comma: its odontoiatria provisions are commi 153 to 156 and they are about who may
+exercise the activity and the direttore sanitario, not about preventivi. **The other open question was left open on
+the page**, as the row allowed: the mezzi/risultato classification is judicial, italgiure is not reachable from here,
+and the post says in its own words that it does not assert it rather than taking a massima from a portal.
+
+**Two scope provisions were read before the 2026 practice rules were used, and one of them is why the post is
+sourceable at all.** Art. 128, comma 2, lettera c), defines venditore as anyone who, «nell'esercizio della propria
+attività imprenditoriale o professionale», uses the comma 1 contracts, and lettera e), numero 1, defines bene as
+«qualsiasi bene mobile materiale anche da assemblare». **Art. 131, comma 1, lettera a), is the one the row did not
+name and it closes the lab-blaming gap**: a difetto deriving from «errata installazione del bene» is a difetto of the
+bene itself where installation «è prevista dal contratto di vendita ed è stata eseguita dal venditore o sotto la sua
+responsabilità», which is the studio fitting the piece. And **Italy has no installation-completion rule**: unlike
+Portugal's art. 11.º n.º 2, the only reference is **art. 61, comma 2** («L'obbligazione di consegna è adempiuta
+mediante il trasferimento della disponibilità materiale o comunque del controllo dei beni al consumatore»), read from
+the GU text of D.Lgs. 21/2014, so the date to record is the seduta in which the piece passed to the patient.
+
+**D.Lgs. 30/2026 was re-read and the row's reading of it is correct**: it amends arts 18, 21, 22, 23, 45, 48, 49 and
+51 and adds art. 65-ter and allegato II-octies, and nothing between 128 and 135-septies. Its new art. 23, lettera
+bb-octies, «asserire falsamente che, in condizioni d'uso normali, il bene presenta una determinata durabilità in
+termini di tempo o intensità d'uso», is on the page with the art. 18 definitions that give it its reach, not asserted
+bare. **D.Lgs. 6 novembre 2026, n. 211** (direttiva (UE) 2024/2853, product liability, in vigore 6 dicembre 2026) was
+fetched and read far enough to establish that **it does not touch arts 128 to 135-septies**; it is a separate seam and
+may be worth a row of its own.
+
+**Environment notes, all from this run.** `gazzettaufficiale.it` and `normattiva.it` both answer plain curl, but
+**both drop the first connection often enough that a single attempt is not evidence of a block**: the GU act fetch
+failed once and succeeded on the second try, and the Normattiva fetches took two and three attempts. Retry three or
+four times with a short sleep before concluding anything. The row's
+`caricaArticoloDefault/originario?...codiceRedazionale=21G00185...` URL served the whole capo at **69 718 bytes**,
+exactly as recorded. **The `eli/id/<yyyy>/<mm>/<dd>/<codice>/ORIGINAL` shape on Normattiva works and is the cheap way
+to read a 2026 decree**, and its page header prints «Entrata in vigore del provvedimento», which is where the dates
+above come from. **But it truncates a long act**: L. 124/2017 came back at comma 100 of 192 and the odontoiatria and
+preventivo provisions were simply absent, which reads like they do not exist. **For a long act use the GU issue PDF**
+(`gazzettaufficiale.it/eli/gu/<yyyy>/<mm>/<dd>/<n>/sg/pdf`), which served GU n. 189 of 2017 at 3 572 830 bytes and
+GU n. 233 of 2026 at 3 388 853 bytes. Those PDFs are **two-column, so `pdftotext -layout` interleaves the columns on
+one line**: a substring check against the whole text fails on any quote that wraps, and the fix is
+`awk '{print substr($0,61)}'` to read one column at a time. Three of this run's quotes read as unverified until that
+was done. **`normattiva.it/uri-res/N2Ls?urn:nir:...!vig=` still serves only the navigation shell**, 212 027 bytes that
+strip to 16 611 characters of menu, which is the limitation this file already records.
+
+**Queue B now holds one unwritten row**, `pl/gwarancja-na-proteze-zebowa`, so the next topic run has a target without
+adding rows. **The decision named on 12 November stands at fifty days**, unchanged from this morning's run.
