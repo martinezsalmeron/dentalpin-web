@@ -8696,3 +8696,95 @@ strip to 16 611 characters of menu, which is the limitation this file already re
 
 **Queue B now holds one unwritten row**, `pl/gwarancja-na-proteze-zebowa`, so the next topic run has a target without
 adding rows. **The decision named on 12 November stands at fifty days**, unchanged from this morning's run.
+
+
+**The 04:00 run of 14 December 2026 wrote `pl/gwarancja-na-proteze-zebowa`, the last unwritten Queue B row, and it
+closes the warranty family's open EU question for Poland with a negative answer.** The hour said comparison, Queue A
+has had no vendor added to any A-section since the 15 November drain, so the run took Queue B per the standing
+instruction and spot-checked rather than re-audited: comparison-ish slugs per directory came to `es` 19, `en` 24,
+`fr` 15, `pt` 22, `de` 15, `it` 16, `pl` 18, `pt-br` 24 and `es-mx` 22, all at or above the counts recorded at the
+drain. **The open pull requests were checked before any research**, per the 10 November rule: fourteen are open, none
+a target of this run, and **PR #38 is now thirty-five days old** with its blocker unchanged, so nothing was rewritten
+and no second PR was opened. One directory, one file, country-locked PL.
+
+**The row's mandatory post-consolidation check was run and it resolved the opposite way to the 3 and 6 December
+cases.** `api.sejm.gov.pl/eli/acts/DU/2014/827/references` (not the consolidated text's own references endpoint,
+which the row correctly warns is useless here) lists every act amending the ustawa o prawach konsumenta, and after
+the 4 September 2026 tekst jednolity, **Dz.U. 2026 poz. 1244**, there is exactly one: **Dz.U. 2026 poz. 1353**. Its
+metadata gives `entryIntoForce` **2027-09-27**, its `references.Akty zmienione` dates the change to DU/2014/827 to
+the same day, and its own odnośnik nr 1 declares it implements **dyrektywa (UE) 2024/825**, not 2024/1799. **So the
+row's warning to read poz. 1353 before quoting any article was right and the answer is that poz. 1244 is the text in
+force today.** Two of its additions are worth recording anyway: it inserts **art. 2 pkt 10**, the definition of
+gwarancja trwałości, into the UPK, and **art. 7ac** on the harmonised durability-guarantee label. The oddity that
+makes a paragraph: **art. 43g ust. 2 already uses "gwarancja trwałości" and nothing in the text in force defines it**,
+because the definition arrives with poz. 1353 in September 2027.
+
+**The family finding from 13 December does not reach Poland, and that is the finding.** A twelve-month post-repair
+extension of the statutory period is absent from rozdział 5a: it is not in poz. 1244, the only later amending act is
+poz. 1353 (2024/825, 2027), and a scan of all 3 719 titles in `api.sejm.gov.pl/sejm/term10/prints` for `napraw` and
+`prawach konsumenta` surfaced only print 2799, which is poz. 1353's own bill. **What Poland does have is art. 581 § 1
+KC, which restarts the term of the contractual gwarancja after istotne naprawy**, so the answer exists in the other
+regime and with a narrower reach. The post carries that distinction and asserts nothing about the statutory term.
+**Directive (EU) 2024/1799 itself could not be read this run and the claim about its content was dropped, not
+softened** (see the environment note below); the published post states only what the Polish texts say.
+
+**The structural point the row did not have, and it is the backbone of the post.** Art. 43a ust. 1 excludes
+«przepisów księgi trzeciej tytułu XI działu II» KC, and that had to be resolved against the code itself rather than
+assumed: in **Dz.U. 2026 poz. 795**, księga trzecia tytuł XI is Sprzedaż, **dział II is Rękojmia za wady** (art. 556
+and following) and **dział III is Gwarancja przy sprzedaży** (art. 577 to 581). **Dział III is not excluded**, so the
+contractual gwarancja survives for a consumer with all of its KC defaults, and that is what makes the second half of
+the post possible: art. 577 § 4 (two years where no term is reserved, from wydanie), art. 577[1] § 2 (the five
+mandatory contents of an oświadczenie gwarancyjne) with § 3 (a breach of those requirements costs the gabinet, not
+the patient), art. 578 (only causes inherent in the thing, absent a different reservation), art. 580 § 2 (fourteen
+days where the statement sets no term) and art. 581. The route a prosthesis takes into rękojmia in the first place is
+**art. 638 § 1 KC**, and art. 43a closes it for a consumer.
+
+**Three provisions the row did not name earn their place and two of them are the most practical thing on the page.**
+**Art. 7a ust. 1 and 2**: fourteen days to answer a reklamacja and «uważa się, że uznał reklamację» if the deadline
+passes, with ust. 3 requiring paper or another trwały nośnik. **Art. 8 pkt 4, 5 and 6**, the pre-contract information
+duty for contracts concluded on the premises, which is exactly the kosztorys conversation: the complaints procedure,
+the statutory conformity liability and the content of guarantees. And **art. 43b ust. 4**, the only lawful way to put
+a specific feature outside the conformity requirement, which needs both wyraźne poinformowanie and a separate
+acceptance. Also used: art. 7aa ust. 1 (rozdziały 4, 5a, 5b reach a non-professional sole trader), art. 43d ust. 6
+(the gabinet pays to remove and refit the piece) and art. 43f (the patient may withhold the price).
+
+**Poland has no installation-completion rule, the same gap Italy has and Portugal does not.** Nothing in poz. 1244
+defines the chwila dostarczenia of a towar; the only delivery definition is art. 43j, for digital content and
+services. The post says so and records the handover appointment as the date to document, rather than inventing a
+rule.
+
+**The NFZ half checked out exactly as the row recorded it, and the pozycja numbers are worth keeping.** Dz.U. 2025
+poz. 615 fetched at **1 862 946 bytes**, byte-identical to the row's figure. The prosthetic rows are in **załącznik
+nr 1, tabela nr 1, pozycje 36 to 42** (the row did not say which annex, and it matters: the same services recur in
+załącznik nr 4 for the high-risk group, at lp. 39 to 45). Codes **23.3102, 23.3103, 23.3104, 23.3105** carry «1 raz na
+5 lat», **23.3112** and **23.3116 / 23.3117** carry «1 raz na 2 lata», and the four five-year rows carry the
+twarzoczaszka exception verbatim. `references` on the base act **DU/2013/1462** confirms no amending rozporządzenie
+after the 13 March 2025 obwieszczenie: Dz.U. 2025 poz. 1 amended the 2021 tekst jednolity and took effect 3 January
+2025, so it is already inside poz. 615.
+
+**Environment notes, all from this run.** `api.sejm.gov.pl` answered every call on the first attempt, both the
+`/eli/acts/...` metadata and `/sejm/term10/prints`, which returns all 3 719 prints of the term as a single 2 MB JSON
+array and is the cheap way to prove a bill does not exist. **`text.pdf` is still the only reliable text route**:
+`/eli/acts/DU/2026/1244/text.html` was not retried after the row recorded it returning 200 with zero bytes. Two
+extraction traps. **`pdftotext -layout` on these Dziennik Ustaw PDFs duplicates every line across some page breaks**
+(the whole Gwarancja przy sprzedaży heading and art. 577 came out twice), so pipe through `awk '!seen[$0]++'` before
+reading, and never conclude a provision appears twice. And **it drops the space in «nie później», yielding
+`niepóźniej`**, which fails a verbatim substring check on art. 580 § 2 and art. 43e ust. 3; normalise it before
+verifying. A de-hyphenating normaliser plus those two fixes verified all twenty quoted fragments in the post against
+the three source texts automatically, which is worth doing as a script rather than by eye.
+
+**`eur-lex.europa.eu` is effectively unreachable from here and this is new.** Six URL shapes were tried for directive
+2024/1799 (`legal-content/{PL,EN}/TXT/{,HTML/,PDF/}?uri=`, `?uri=CELEX:32024L1799`, `eli/dir/2024/1799/oj`,
+`eli/dir/2024/1799/oj/pol/html`), each returning **HTTP 202 with zero bytes** to curl, and WebFetch received an empty
+document. 202 with no body is the host accepting the request and rendering asynchronously, not a block, and no retry
+changed it. **Any post needing a directive's own text should plan to source the national transposing act instead**,
+which is what the Italian run did on 13 December without needing EUR-Lex at all.
+
+**One gap in the warranty family was found and deliberately not fixed in this run's commit.**
+`pt/garantia-protese-dentaria.md` carries **no `translationKey`**, so the Portuguese post is invisible to the
+family's hreflang while `en`, `fr`, `de`, `it` and now `pl` all declare `garantia-protesis-dental`. It is a one-line
+frontmatter addition and it belongs to whoever next touches that family, not to a run whose target was a different
+directory.
+
+**Queue B now holds no unwritten row**, so the next run adds rows before it can write. **The decision named on
+12 November stands at fifty-one days.**
