@@ -8845,3 +8845,68 @@ Légifrance is the one source in the set that refuses as often as it answers and
 service des équipements sous pression had not been read when the row budget ran out. **The decision named on 12 November stands
 at forty-nine days**: three of the four daily runs are pointed at a queue that has produced nothing since 15 November, and
 either Queue A gets an extension schedule of its own or this file re-points them.
+
+**The 11:00 run of 14 December 2026 wrote `en/dental-compressor-autoclave-written-scheme`, the first of the three rows
+the 08:00 run of the same day added.** The hour put the run on Queue A, which the 15 November paragraph says is dry;
+the spot check came back at `es` 16, `en` 22, `fr` 12, `pt` 19, `de` 12, `it` 13, `pl` 17, `pt-br` 22, `es-mx` 20, which
+is the 08:00 figure with the one `en` post that run wrote, and **no vendor has been added to any A-section since the
+drain**, so the run took Queue B. **Open pull requests were checked before any research, per the 10 November rule:
+fourteen are open (#5, #7, #26, #31, #32, #33, #35, #37, #38, #39, #40, #41, #42, #43) and none is a target of this
+run.** PR #38 has still not moved since 11 November, now **thirty-three days**. The row is country-locked UK, so the
+target is done with one file; the `pt-br` and `es-mx` members of the family are still unwritten and are the next two
+targets, and the `fr` member is still unadded.
+
+**The row's three preconditions all resolved, and one of them resolved against what this file believed.** **First, the
+extent question**, which the 11 and 13 December runs got wrong twice on English SIs: PSSR 2000 is marked E+W+S and its
+own **reg. 3(1)(a) applies it "in Great Britain"**, so Northern Ireland is the **Pressure Systems Safety Regulations
+(Northern Ireland) 2004, SR 2004/222**, in operation 21 June 2004, whose reg. 2 defines "the Executive" as the Health
+and Safety Executive for Northern Ireland and whose **Sch. 1 Pt. II para. 2(1) and reg. 8(1) are word for word the GB
+text**. HSENI publishes L122 itself as the "GB ACOP approved for use in NI" and associates it with the 2004 Regulations,
+so the guidance reads across and no separate NI ACOP has to be found. **Second, reg. 14 is the record-keeping duty** and
+it was served this run: 14(1)(a) the last report, 14(1)(b) earlier reports that materially assist, 14(1)(c) the
+Pressure Equipment (Safety) Regulations 2016 instructions, **14(2)(a) kept at the premises where the system is
+installed**, and **14(3) handed to the new user in writing on a change of user or owner**, which is the clause that
+matters when a practice is sold. **Third, and this is the correction: the 14-month and 26-month intervals are in HSE's
+own Approved Code of Practice after all.** The row said they came back from an insurer's table and from dental
+inspection vendors and must not be printed as law. Half of that is still right, they are not law, but they are not
+vendor folklore either: **L122 para. 115** records that earlier legislation set maximum intervals and that the
+competent person "may wish to consider using these as a guide", for steam plant "usually 14 months", for steam
+receivers 26 to 38 months, for air receivers 24 to 48 months and up to 72 where corrosion was minimal. **Cite para. 115
+rather than suppressing the figures**: a post that refuses to say where the numbers every practice has heard come from
+reads as evasive, and the honest line is that the scheme's own interval is the one that binds.
+
+**Four source notes, three of them route facts.** **`legislation.gov.uk` HTML plus a regex tag-strip is the right shape
+and has no quote cap**, confirming the 11 December correction and improving on the 14 December note that the WebFetch
+summariser caps quotes at ~125 characters: eighteen plain-curl requests served every provision needed from SI 2000/128, reg. 1 to reg. 14 plus
+Sch. 1 and Sch. 3, whole, so a whole regulation comes out verbatim and `python3 -I` strips it in one pass. **One path 502'd
+twice and served on the third attempt** (`regulation/13`), so a 502 there is flakiness and not a block: retry once
+before switching shapes. **`hse.gov.uk` serves both publications to plain curl**, `pubns/indg178.pdf` at 263 kB and
+`pubns/priced/l122.pdf` at 560 kB, and L122 is the one worth keeping: 69 pages, clean under `pdftotext` with no
+`-layout` needed, carrying the ACOP and the guidance paragraph by paragraph. Note that **`file` reports INDG178 as
+"0 page(s)"** while `pdftotext` reads all five, so do not treat that as a truncated download. And **the SDCEP path this
+file recorded is dead**: `psm.sdcep.org.uk/content/practice-equipment/pressure-vessels/` is a 404, the live page is
+**`www.psm.sdcep.org.uk/topics/health-and-safety-general/pressure-vessels/`**, and the `www.` matters.
+
+**One conflict between a guidance body and the instruments, handled on the page rather than resolved.** SDCEP's page
+says the competent person "is a chartered engineer as defined in the Pressure Systems Safety Regulations (PSSR) 2000".
+The Regulations' own reg. 2(1) definition sets no qualification at all, only that the person is competent and **"other
+than an employee"**, and **L122 para. 99(a) asks for incorporated engineer level for a minor system**, which is what a
+dental steriliser and a dental receiver are under para. 98(a). The post quotes all three and says which are the
+instruments. **The "other than an employee" parenthesis is the useful half for this reader** and is worth reusing: it is
+what stops a practice manager certifying the practice's own scheme.
+
+**Two things established this run that the row did not ask for and that any future member of this family should carry.**
+**The enforcing authority is HSE and not the council**, derivable in two steps: reg. 3(1) of the Health and Safety
+(Enforcing Authority) Regulations 1998 gives the local authority only premises whose main activity is in Schedule 1 and
+leaves the Executive "the enforcing authority in any other case", and **Sch. 1 para. 8 carves out therapeutic treatments
+"carried out under the supervision or control of a registered medical practitioner, a dentist registered under the
+Dentists Act 1984"**. That matters because reg. 9(7)(c) makes a postponement notice go to the enforcing authority and
+reg. 10 sends the imminent-danger report to the same place. And **the 250 bar litre sum does not say which pressure to
+use**: Sch. 3 para. 5 requires only the **maximum allowable pressure** to be marked on the vessel, the internal volume
+is not a required marking at all, and a receiver's cut-out pressure is a different number again. The post states that
+as an open question for the competent person instead of picking one, which is the same shape as the Brazilian row's
+«which alínea excludes the autoclave» caveat.
+
+**Queue B holds two unwritten rows after this one**, the `pt-br` and `es-mx` members added at 08:00, so the next two
+runs have a target and the add-rows instruction does not fire again until both are written. **The decision named on
+12 November stands at fifty days.**
