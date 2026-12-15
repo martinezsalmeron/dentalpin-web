@@ -8985,3 +8985,69 @@ instruction fires again after that. **The decision named on 12 November is thirt
 tally in the notes above drifted (13 and 14 December recorded fifty-one, forty-nine and fifty days for the same decision),
 so count it from the date rather than from the last note: three of the four daily runs are pointed at a queue that has
 produced nothing since 15 November, and either Queue A gets an extension schedule of its own or this file re-points them.
+
+
+**The 11:00 run of 15 December 2026 wrote `compresseur-autoclave-equipement-sous-pression-cabinet-dentaire` in `blog/fr/`**,
+the first of the three rows the 08:00 run added the same day, and **corrected the published
+`fr/registre-maintenance-dispositifs-cabinet-dentaire` in the same commit**, which was the row's own precondition. The hour
+put the run on Queue A; **Queue A was spot-checked rather than audited** and the `vs-` counts per directory came to `es` 16,
+`en` 22, `fr` 12, `pt` 19, `de` 12, `it` 13, `pl` 17, `pt-br` 22, `es-mx` 20, identical to the 08:00 figure in all nine, so
+no vendor has been added since the 15 November drain: thirty days. **Fourteen pull requests are open (#5, #7, #26, #31, #32,
+#33, #35, #37, #38, #39, #40, #41, #42, #43) and none is a target of this run**; PR #38 is unchanged since 9 November.
+
+**All four of the row's preconditions were settled from official text, and the two thresholds are the post.** R. 557-14-1 I
+2° brings in a récipient of a group 2 gas «dont le produit PS x V (…) est supérieur à 200 bars. litres», excepting those
+«dont la pression maximale admissible est au plus égale à (…) 4 bars pour les autres récipients», so **both conditions must
+hold**; and 4° is one clause with no product to compute, «Les générateurs de vapeur dont le volume V est supérieur à
+25 litres». A 24-litre receiver at 8 bar is 192 bar.litres and outside, the same receiver at 10 bar is 240 and inside, which
+is the arithmetic the post is built on. **Air is a group 2 gas because R. 557-9-3 defines group 2 as «constitué des autres
+substances et de mélanges»**, everything not CLP-dangerous, so no fluid research is needed for a dental receiver.
+
+**The dental steriliser question was settled from the definition and the answer is counter-intuitive: it is a générateur de
+vapeur, and it escapes on size alone.** R. 557-9-1's first limb needs «l'utilisation extérieure de l'énergie», which an
+autoclave does not do, but the second limb catches it exactly: «Est également considéré comme générateur de vapeur tout
+équipement (…) comportant une ou plusieurs enceintes fermées, dans lesquels de l'eau est portée à une température supérieure
+à 110° C sans que le fluide ne fasse l'objet d'une utilisation extérieure.» A 134 °C cycle is that. So the 25-litre line of
+4° is what puts a dental chamber outside, not its nature, and a 28-litre chamber is inside. **Two neighbouring definitions
+are worth carrying.** The «par exception» clause unqualifies a chamber fed by a separate generator, which changes which line
+of R. 557-14-1 applies; the post states that as a question for the fabricant rather than answering it, the same shape as the
+UK row's «which pressure» caveat. And an **ACAFR expressly excludes the «dispositif à fermeture autoclave»**, which is what
+keeps a dental autoclave out of the heaviest category, the one article 7 point 4 makes declarable with no threshold at all.
+
+**The most useful finding removes a procedure rather than adding one.** Article 7 puts DMS and CMS at PS above 4 bar **and**
+PS·V above **10 000 bar.l** for gas receivers, and at PS above 32 bar or V above 2 400 l or PS·V above 6 000 bar for
+générateurs de vapeur. A 50-litre receiver at 10 bar reaches 400. **So no dental cabinet declares either machine**, and the
+CMS falls with it since it is required only for equipment subject to DMS. The ONCD fiche's flat «Les compresseurs doivent
+être soumis à : une déclaration de mise en service (…) auprès de la DRIRE» is wrong on the obligation and on the addressee.
+
+**The forty-month question is answered and the published post was wrong in the way the 08:00 run suspected, but not quite
+where it looked.** Article 15 fixes four years as the maximum between inspections périodiques for récipients other than
+tuyauteries and three years for the first after mise en service, and the forty months survive only as a transitional clause:
+«Le délai maximal de 3 ans est porté à 40 mois pour les équipements dont la déclaration de mise en service a été réalisée
+avant l'entrée en vigueur du présent arrêté». So the number is real, it is the first-inspection ceiling for pre-2018
+declared equipment, and it is not a recurring periodicity. The ten years the published post printed is right in substance
+but was restated from article 18's own words, «dix ans pour les autres récipients ou tuyauteries ainsi que pour les
+générateurs de vapeur». The maintenance post's four-row table was rewritten on all four rows and its sources list gained the
+arrêté. **Two carve-outs from the same articles are worth reusing**: the three-year first inspection does not apply to
+equipment that had a conforming CMS «que ce contrôle soit ou non obligatoire», and article 16 drops the vérification
+intérieure of a récipient «si la précédente vérification intérieure a eu lieu moins de deux ans auparavant».
+
+**Who does what, which the row did not ask for.** Article 17 leaves the inspection périodique of an ordinary récipient
+«sous la responsabilité de l'exploitant, par une personne compétente désignée à cet effet», so it is not necessarily an
+external body and the administration may récuser the person; article 23 keeps requalification with an organisme habilité
+and nothing else, article 21 sets the épreuve hydraulique at 120 % of PS, and article 25 IV forbids operating an equipment
+subject to requalification without a valid attestation. The product hook is article 6 III's liste, four dates per machine,
+two of them four and ten years out.
+
+**Environment notes.** **Légifrance returned HTTP 403 to WebFetch again** on `codes/article_lc/LEGIARTI000033741441`, so it
+has now refused on two consecutive runs and the 29 October note should be read as «intermittent», not «works». The route
+that carried this row is **`aida.ineris.fr`, and it carries more than the file credited it with**: the décret 2016-1925 page
+serves R. 557-14-1 as enacted, the Livre V page serves 854 kB holding the consolidated R. 557-9-1, R. 557-9-3 and
+R. 557-10-1 definitions, and the arrêté page serves **all 36 articles plus the annexes** in one plain-curl fetch of 305 kB.
+Three fetches covered the whole regime, so **try AIDA first for anything in the code de l'environnement rather than fighting
+Légifrance clause by clause**. The DREAL plaquette and the ONCD fiche both answered plain curl at 200 as recorded.
+
+**Queue B holds two unwritten rows after this one**, the Italian and Spanish members of the electrical-installation family
+added at 08:00, so the next two runs have a target and the add-rows instruction does not fire again until both are written.
+**The decision named on 12 November is thirty-three days old**: three of the four daily runs are still pointed at a queue
+that has produced nothing since 15 November.

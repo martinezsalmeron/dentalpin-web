@@ -67,18 +67,20 @@ L'exploitant qui n'a pas procédé aux contrôles de qualité et respecté l'obl
 
 ## Le compresseur n'est pas un dispositif médical comme les autres
 
-C'est le point que la plupart des cabinets découvrent tard, et la fiche de l'Ordre lui consacre sa seconde moitié. Un compresseur est un équipement sous pression et relève à ce titre d'un régime propre, qui s'ajoute à l'obligation de maintenance.
+C'est le point que la plupart des cabinets découvrent tard, et la fiche de l'Ordre lui consacre sa seconde moitié. La cuve d'un compresseur est un équipement sous pression dès lors qu'elle dépasse les seuils du code de l'environnement, et elle relève alors d'un régime propre, qui s'ajoute à l'obligation de maintenance.
 
 | Opération | Quand | Par qui |
 |---|---|---|
-| Déclaration de mise en service | Avant la mise en service, puis après réparation ou modification notable | L'exploitant, auprès de l'autorité compétente |
-| Contrôle de mise en service | Complète la déclaration | Organisme habilité, à la demande de l'exploitant |
-| Inspection périodique | ~ Tous les quarante mois | Personne habilitée à reconnaître les défauts |
-| Requalification périodique | ~ Dix ans pour les appareils fixes | Organisme habilité ou centre de requalification |
+| Déclaration de mise en service | ✗ Non due sous les seuils de l'article 7 de l'arrêté du 20 novembre 2017 | L'exploitant, par téléservice |
+| Contrôle de mise en service | ✗ Non dû si la déclaration ne l'est pas | Personne compétente, ou organisme habilité |
+| Inspection périodique | Tous les 4 ans au plus, 3 ans pour la première | Personne compétente désignée par l'exploitant |
+| Requalification périodique | Tous les 10 ans au plus | Organisme habilité |
 
 L'inspection périodique comprend une vérification extérieure et celle des accessoires de sécurité, complétée d'une vérification intérieure pour les récipients et les générateurs de vapeur, et elle doit tenir compte des recommandations de la notice du fabricant. La requalification comprend l'inspection de l'équipement, son épreuve hydraulique et la vérification des accessoires de sécurité.
 
-Un point de méthode, parce qu'il évite une perte de temps. La fiche de l'Ordre citée ici porte la mention V.21 juin 2019, et sa liste d'organismes habilités renvoie à un arrêté de 2005 en précisant elle-même que cette habilitation courait "jusqu'au 31 décembre 2007". Les périodicités ci-dessus viennent de ce document officiel et restent la référence ; la liste des organismes et l'adresse à qui envoyer la déclaration, elles, se vérifient aujourd'hui avant d'écrire à quiconque.
+Un point de méthode, parce qu'il évite une erreur et non une perte de temps. La fiche de l'Ordre citée ici porte la mention V.21 juin 2019 et renvoie à des textes abrogés : elle annonce une inspection « tous les quarante mois », qui est la périodicité de l'arrêté du 15 mars 2000, remplacé par l'arrêté du 20 novembre 2017 en vigueur depuis le 1er janvier 2018. Les quarante mois n'y survivent que comme disposition transitoire, pour la première inspection d'un équipement déclaré avant 2018.
+
+Les seuils, les deux calculs qui décident et le cas de l'autoclave sont détaillés dans [l'article consacré au compresseur et à l'autoclave](/fr/blog/compresseur-autoclave-equipement-sous-pression-cabinet-dentaire/).
 
 Ceci n'est pas un conseil juridique. C'est le contenu des sources citées en fin d'article, consultées le 16 octobre 2026.
 
@@ -113,3 +115,4 @@ D'où la précision honnête pour finir : [Dentalpin](/fr/tarifs/) n'a pas aujou
 
 - Ordre national des chirurgiens-dentistes, *Matériel dentaire et obligations : compresseurs et obligations* (V.21 juin 2019), généralités sur l'obligation de maintenance du matériel, citant les articles R. 5212-25 et suivants du code de la santé publique : [ordre-chirurgiens-dentistes.fr](https://www.ordre-chirurgiens-dentistes.fr/download/53645) (consulté le 16 octobre 2026)
 - ANSM, *Maintenance et contrôle qualité des dispositifs médicaux*, mise en œuvre du contrôle qualité (articles R. 5212-18 et R. 5212-25) : [ansm.sante.fr](https://ansm.sante.fr/documents/reference/maintenance-et-controle-qualite-des-dispositifs-medicaux) (consulté le 16 octobre 2026)
+- Arrêté du 20 novembre 2017 relatif au suivi en service des équipements sous pression et des récipients à pression simples, articles 7 (seuils de déclaration et de contrôle de mise en service), 15 (périodicités d'inspection), 17 (personne compétente) et 18 (échéance de requalification) : [aida.ineris.fr](https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression) (consulté le 15 décembre 2026)
