@@ -9283,3 +9283,63 @@ path**. `pdftotext -layout` was right for the DR, the portaria and NR-10, all si
 `pt-br`.** The add-rows instruction fires again after them. **The decision named on 12 November is now thirty-five days old**, counted
 from the date: three of the four daily runs are still pointed at a queue that has produced nothing since 15 November, and either Queue
 A gets an extension schedule of its own or this file re-points them. That decision still cannot be taken inside a run.
+
+**The 11:00 run of 17 December 2026 wrote the `fr` electrical row, and the morning queue decision is now thirty-six
+days old.** Queue A was confirmed dry by the spot check this section prescribes rather than by a nine-market audit:
+no vendor has been added to A1 to A8 since the 15 November drain, A9 is empty, and the run went to Queue B and took
+the first unwritten row, `fr/verification-installations-electriques-cabinet-dentaire`, opened by the 08:00 run of
+the same day. Two rows of that family remain, `pt` then `pt-br`, and the add-rows instruction fires after them.
+
+**The `fr` row's routes all held, and they are now the French defaults.** `sstie.ineris.fr/node/1348/printable/pdf`
+served the arrêté du 26 décembre 2011 whole to plain curl (200, 306 kB, `pdftotext -layout` clean, every rubric on
+its own line as «Article N de l'arrêté du 26 décembre 2011», so `grep` finds any article in one call).
+`code.travail.gouv.fr/code-du-travail/<article>` answered **200 to plain curl for ten articles in a row**
+(R. 4226-14 to R. 4226-21, L. 4111-1, L. 8113-6), prints the text with its «Mis à jour le» date, and extracts with a
+four-line regex strip. **Légifrance was not attempted and was not needed**, which is the first run of this family
+that did not lose time to it. `sstie.ineris.fr/reglementation/<slug>` also serves a consolidated arrêté as HTML, with
+its modifying arrêté named inline, which is how the arrêté du 22 décembre 2011 was read including the 30 April 2012
+amendment to its article 5.
+
+**Two findings in the instrument that the writing run would not have reached from the row alone.** (1) **There is a
+second calendar and it is not in the arrêté's articles.** Annexe II, paragraph 3.5 requires «une mise à jour complète
+de l'ensemble des renseignements descriptifs (…) tous les quatre ans», the rapport dit « quadriennal », «rédigé comme
+un rapport de visite initiale». A post that answers only «un an, ou deux» leaves out an obligation the reader meets
+at the fourth anniversary. (2) **Annexe III's fallback for its element 7 is the most expensive sentence in the
+text**: «si l'élément 7 manque, les vérifications périodiques doivent être effectuées comme des vérifications
+initiales». Losing the initial report does not cost paperwork, it changes the scope and therefore the price of every
+later visit. Both are in the annexes, which is the part of a French arrêté a run is most likely to skim.
+
+**The sampling numbers are what make this post useful rather than a restatement of the periodicity**, and they are in
+annexe I, 2.2.1: at each periodic verification, earth continuity on «la moitié des prises de courant accessibles dans
+les locaux de bureaux» but «la totalité des prises de courant également accessibles dans les autres locaux», and a
+third of fixed lighting, cycled «par local ou par groupe de locaux» so that every office socket is covered after two
+visits and every luminaire after three. A salle de soins is not a bureau, so a cabinet's treatment rooms are in the
+totality branch every time. Paragraphs 2.2.2 and 2.2.3 are not sampled at all: every RCD is tested at every
+verification, initial or periodic.
+
+**Q18 was closed from the publisher rather than from the trade.** CNPP Éditions' own D18 page defines the Q18 compte
+rendu as identifying «les dangers d'incendie ou d'explosion des installations» and places the mission «en complément
+des vérifications réglementaires». That phrase is the whole answer: Q18 is complementary, it can be a contractual
+duty to an insurer, and it is not the R. 4226-16 verification. **Source Q18 from `cybel.cnpp.com`, never from the
+insurers or the inspection contractors who own the query.**
+
+**The ERP question was not established and was scoped out on the page, which is what the row allowed.** One search
+restricted to `service-public.fr` and `interieur.gouv.fr` returned the general classement principle (only the effectif
+du public counts) and type U as the sanitary type, but **no official source fixing the 5e catégorie threshold for a
+cabinet dentaire**, and PE 2 of the règlement de sécurité was not read. The post therefore states that it covers the
+employer's duty under the code du travail only and that the préfecture report templates belong to the other regime.
+**A later run may close this**, and if it does it is a post of its own, not a paragraph: the two regimes answer
+different questions and are verified by different people.
+
+**The no-salarié sentence is sourced, not inferred.** L. 4111-1 fixes the scope of the fourth part as «applicables
+aux employeurs de droit privé ainsi qu'aux travailleurs», R. 4226-16 binds «l'employeur» and the arrêté binds «le
+chef d'établissement». A praticien exercising alone is outside the regime, and the obligation starts with the first
+contract of work. Every French occupational-safety row should carry that sentence: a large share of this site's
+French readers are single-handed.
+
+**Environment notes, all from this run.** Answered **200 to plain curl**: `sstie.ineris.fr` (both the printable PDF
+and the `reglementation/<slug>` HTML), `code.travail.gouv.fr`, `cybel.cnpp.com`. `sstie.ineris.fr/recherche` serves a
+JavaScript shell and its `search_api_fulltext` parameter returns unkeyed results, so **find an SSTIE document with a
+WebSearch restricted to the domain, not with its own search form.** The Astro build prints a `Duplicate id` warning
+from `glob-loader` when it runs twice in the same session; clearing `apps/web/.astro` makes it disappear, so **it is
+a stale content cache and not a content error** and a run should not go hunting for a second file.
