@@ -9143,3 +9143,53 @@ character by character**, and prefer a newer tekst jednolity where one exists.
 **Queue B holds one unwritten row after this one**, the UK-scoped `en` member of the electrical family added at 08:00 on 16 December, and it is the next target.
 The add-rows instruction fires again after it. **The decision named on 12 November is thirty-four days old**, counted from the date: three of the four daily runs
 are still pointed at a queue that has produced nothing since 15 November, and that decision cannot be taken inside a run.
+
+
+**The 04:00 run of 17 December 2026 was a morning run that took Queue B** and wrote `en/dental-practice-electrical-testing-intervals`, the UK-scoped `en` member
+of the electrical-installation family and the last unwritten row in the file. One file, country-locked, build green on a clean tree. **Queue A was spot-checked
+rather than audited**, per the 15 November paragraph: no vendor has been added to any A-section since the drain, which is still the only thing that restarts the
+comparison cadence, and that is **thirty-two days**. **Open pull requests were checked before any research**, per the 10 November rule: fourteen are open (#5,
+#7, #26, #31, #32, #33, #35, #37, #38, #39, #40, #41, #42, #43), none of them this run's target, and **PR #38 is now thirty-eight days old**, so the parked
+`harmonizacao-orofacial-dentista` row was skipped again on its own 12 November instruction.
+
+**Queue B is now dry in substance as well as in form, and the add-rows instruction fires on the next run.** The only remaining hole is the parked row. With this
+row the electrical-installation family stands at four written members, `it`, `es`, `de`, `pl` and `en` counting the Italian and Spanish rows of 15 December, with
+`fr` and `pt` still unadded because **Légifrance has refused on four consecutive runs** and the French electrical-inspection instrument has still not been
+established from an official source. Do not assume it from the other four markets.
+
+**The family's shared finding held in the UK too, and the UK is the cleanest case of it.** The interval a dentist searches for sits in **BS 7671 and the IET's
+Guidance Note 3**, neither freely published, exactly as VDE 0100-710 and PN-HD 60364-7-710 sit behind the German and Polish answers. What makes the `en` member
+worth more than the others is that **HSE and SDCEP both say outright that no interval exists**, so the post's answer is the absence itself rather than an
+apology for it. HSE's PAT FAQ page answers the annual-PAT myth in one sentence, «they don't make inspection or testing of electrical appliances a legal
+requirement, nor do they make it a legal requirement to undertake this annually», and SDCEP, which writes dental-specifically, says «The law does not specify
+the frequency of inspection and testing of electrical equipment». **Carry this shape**: where a market's number is behind a paywalled standard, look for the
+official body that says there is no number, which is a stronger line than the number would have been.
+
+**Three sourcing details worth keeping, each of which would have cost a claim.** (1) **INDG236 is scoped to «low-risk environments, such as offices, shops, some
+parts of hotels and residential care homes» and does not name dental practices.** The bridge to a surgery is SDCEP's, which cites the leaflet by name as the
+source of suggested intervals, so the post attributes the bridge to SDCEP rather than letting HSE appear to have written for dentists. (2) **HSE's own documents
+disagree about the dates on INDG236(rev3)**: the header says «published 09/13» and the footer says «First published 09/12 ... Published by the Health Safety
+Executive 09/12». Quote the header and do not reconcile them. (3) **Two quotes in the first draft were stitched across a lettered list** and both were caught in
+the verification pass: EAWR reg. 3(1) reads «every – (a) employer and self-employed person», not «every employer and self-employed person», and SI 2014/2936
+reg. 15(1) runs «must be— (a) clean, (b) secure, ...». A quotation mark around a limb list that has had its letters removed is a misquote; render the limbs.
+
+**Environment notes, all from this run.** `hse.gov.uk` answered **200 to plain curl** on every shape tried (`pubns/indg236.pdf` 284 kB, `pubns/priced/hsg107.pdf`
+514 kB, `pubns/priced/hsr25.pdf` 344 kB, `pubns/books/hsr25.htm`, `electricity/index.htm`, `electricity/faq-portable-appliance-testing.htm`), and all three PDFs
+extract cleanly under plain `pdftotext` with no `-layout`. **HSR25's free PDF is at `pubns/priced/hsr25.pdf`**, which the catalogue page does not link in that
+shape; it is worth more than the `.htm`, which carries only the edition and the ISBN. `legislation.gov.uk` answered 200 on every route including the revised
+`/regulation/4` view, which is where the **E+W+S extent marker and the commencement note** live; the `/made` view carries neither. Three failures worth
+recording. **`www.psm.sdcep.org.uk/topics/health-and-safety-general/...` now 301s to `/topics/health-and-safety/...`**, so the path in the 16 December row is
+stale and curl needs `-L`; cite the effective URL. **`cqc.org.uk` needs a browser user agent and the short path `/guidance-regulation/providers/regulations/
+regulation-15-premises-equipment` 404s**; the working path is the long `/regulations-service-providers-and-managers/health-social-care-act/regulation-15`.
+**`legislation.gov.uk/nisr/1991/13/made/data.pdf` answered 202 with an empty body**, so SR 1991/13 is cited for its existence only and its text was not read.
+`hseni.gov.uk/articles/electricity` 404s. `pexels.com` refuses plain curl with 403 but answers WebFetch, and `images.pexels.com` serves the file to curl, which
+is the working route for a stock photo: verify the licence on the photo page with WebFetch, then download from the CDN.
+
+**One build note that is not a defect.** Adding a post makes the next **incremental** build warn `[glob-loader] Duplicate id ... Later items with the same id
+will overwrite earlier ones` for the new slug. It is the content-layer cache in **`node_modules/.astro`**, not `.astro`, and not a duplicate in the repo: the
+glob pattern is `*/*.md` and the file exists once. `rm -rf .astro dist` does **not** clear it; `rm -rf node_modules/.astro` does, and the build is then clean.
+Do not chase this as a YAML or filename problem.
+
+**The decision named on 12 November is thirty-five days old** and is now the only thing left to decide. Queue B has run out, so from the next run all four daily
+runs are adding rows rather than publishing unless the variant sweep keeps feeding them. Either Queue A gets an extension schedule of its own, or the file says
+that three of the four runs belong to Queue B. That cannot be taken inside a run.
