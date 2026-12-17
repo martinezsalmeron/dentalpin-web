@@ -9343,3 +9343,92 @@ JavaScript shell and its `search_api_fulltext` parameter returns unkeyed results
 WebSearch restricted to the domain, not with its own search form.** The Astro build prints a `Duplicate id` warning
 from `glob-loader` when it runs twice in the same session; clearing `apps/web/.astro` makes it disappear, so **it is
 a stale content cache and not a content error** and a run should not go hunting for a second file.
+
+**The 16:00 run of 17 December 2026 wrote the `pt` electrical row, and it found that the row's own premise was wrong.**
+The hour put the run on Queue B, which was parsed across all nine directories rather than by filename prefix: 302 data
+rows, three holes, and the first of them is the parked `pt-br/harmonizacao-orofacial-dentista`, skipped again on its own
+12 November instruction. That left `pt/inspecao-instalacao-eletrica-clinica-dentaria`, opened by the 08:00 run of the same
+morning, as the first unwritten target. One file, country-locked, build green on a clean tree. **Open pull requests were
+checked before any research, per the 10 November rule: fourteen are open (#5, #7, #26, #31, #32, #33, #35, #37, #38, #39,
+#40, #41, #42, #43), none of them a target of this run, and PR #38 is now thirty-nine days old.**
+
+**The finding that matters is that the as-published text of DL n.º 96/2017 would have sent every small Portuguese clinic
+away believing it is exempt, and the row was built on that text.** The row's title said «é o tipo da instalação que
+decide se a clínica está abrangida» and its research note recorded art. 19.º n.º 2 c) ii) as «Estabelecimentos
+hospitalares e semelhantes da **1.ª à 4.ª** categoria». **Lei n.º 61/2018, de 21 de agosto, replaced that subalínea with
+«da 1.ª à 5.ª categoria»**, and the 5.ª categoria is `N ≤ 50` of lotação, which is where essentially every dental clinic
+sits. So the 2018 amendment is precisely what brought ordinary clinics into the five-year cycle, and the post is built on
+that reversal rather than on the type of installation. The same law dropped the commercial limb from 50 kVA to 41,4 kVA
+and did the same to the industrial and agricultural limbs. **This is the exact failure the file's own instruction
+anticipated** («do not print art. 19.º as if nothing had touched it»), and it is worth generalising: **for Portugal,
+always read the amending acts before quoting an as-published article, because the consolidated text is unreadable from
+here and the as-published PDF looks authoritative.**
+
+**Art. 19.º n.º 4 was revoked by the same law, so the maintenance-restart rule does not exist.** The row asked for that
+rule to be read in the PDF or left out; it is in the 2017 text and Lei n.º 61/2018 prints «4 — (Revogado.)» for it. The
+reading order was verified with `pdftotext -raw` as well as `-layout`, because in the two-column DR layout that line sits
+between art. 19's alínea f) and «Artigo 21.º» and a column misread would have attributed it to the wrong article. **What
+replaced it, functionally, is Despacho n.º 13961/2024 of the DGEG**, which types alterations to tipo A up to 100 kVA and
+tipo C installations: «a alteração da utilização do local, nos termos da secção 801» is a *significant* alteration, and
+art. 3.º n.º 2 says such an installation «só pode entrar em exploração após a obtenção de uma nova declaração de
+inspeção». Converting a shop into a clinic is therefore a new declaração, not a restarted clock.
+
+**One asymmetry the post states because both articles were read in their current wording.** Lei n.º 61/2018 widened
+art. 19.º to the 5.ª categoria but **did not touch art. 15.º**, whose n.º 1 d) i) still reads «da 1.ª à 4.ª categoria»
+above 100 kVA. A 5.ª-categoria clinic is therefore never displaced into the técnico-responsável regime by power alone.
+It is a remote case and the post says so, but a flat «above 100 kVA it becomes a técnico responsável» would have been
+wrong as written, so the table row is qualified instead.
+
+**The route find, and it is the second half of the 08:00 run's Portuguese note.** That run established
+`files.dre.pt/1s/<ano>/<mês>/<número>/<páginas>.pdf` and concluded that «no HTML route will ever carry the text». Both
+hold, but the conclusion was too strong in one respect: **`dre.pt/application/conteudo/<id>` serves the as-published PDF
+for any diploma, where `<id>` is the trailing number of its `diariodarepublica.pt/dr/detalhe/...` slug.** Lei n.º 61/2018
+came back as 162 kB of PDF from `/conteudo/116130015`, Declaração de Retificação n.º 33/2017 from `/conteudo/108265120`,
+and **the whole RTIEBT, 7,0 MB, from `/conteudo/303262`**. That route needs no page numbers, which is what makes it
+better than `files.dre.pt` for anything whose DR pagination is not already known: a guessed `files.dre.pt` issue or page
+range falls silently into the 2 346-byte OutSystems shell, and three such guesses were tried this run before the
+`application/conteudo` route was found. **Find the detalhe id with a WebSearch restricted to `diariodarepublica.pt`, then
+fetch `dre.pt/application/conteudo/<id>`.** `pdftotext -layout` read all four documents cleanly.
+
+**The RTIEBT were read this run, as the row required, and they answer more than the categoria question.** Secção 801.2.0.1
+fixes the five categories by lotação (1.ª `N > 1 000`, 2.ª `500 < N ≤ 1 000`, 3.ª `200 < N ≤ 500`, 4.ª `50 < N ≤ 200`,
+5.ª `N ≤ 50`); 801.2.0.2 counts «não só as pessoas que constituem o público como também as pessoas que se possam
+encontrar em qualquer um dos locais (acessíveis ou não ao público)»; and 801.2.0.3 merges several types of
+estabelecimento recebendo público in one building into a single establishment for the count. **The useful part is
+801.2.4.0.2 b), the índice de ocupação table for edifícios do tipo hospitalar**, which names the rooms of a consultório
+directly: zonas de espera de exames e de consultas at 1 pessoa/m², gabinetes de consulta at 0,3, zonas de diagnóstico e
+de terapêutica at 0,2, salas de escritório at 0,2, outros gabinetes at 0,1. A three-gabinete clinic computes to roughly
+32 people, which is the worked example in the post. **The RTIEBT never write «clínica dentária»**, and the post says so:
+what grounds the hospital-type reading is that table plus 801.2.4.2.0's «local de uso médico» («local onde são
+utilizados equipamentos de electromedicina»), against 801.2.6, whose estabelecimentos comerciais are lojas and centros
+comerciais indexed by floor. **Portaria n.º 252/2015 was read to confirm the categoria table is current**: its own
+preamble says the update «consiste no aditamento de uma nova secção à sua Parte 7, a secção 722», on EV charging, so
+secção 801 is untouched. Declaração de Retificação n.º 33/2017 touches art. 19.º only at n.º 3, a cross-reference to
+art. 8.º, and was checked for that reason.
+
+**One correction to this file's own record of Portaria n.º 99/2024/1.** The electrical documents are in **art. 8.º n.º 2**,
+«Adicionalmente, se aplicável», not in the main list. What art. 8.º **n.º 1** requires unconditionally is alínea d), the
+«memória descritiva e justificativa e telas finais dos projetos de arquitetura, instalações e equipamentos elétricos».
+That split is the Portuguese counterpart of the NR-10 10.2.3/10.2.4 split the `pt-br` row records: the as-built drawings
+are owed by everyone, the certificates only «se aplicável». It also has teeth, because Despacho n.º 13961/2024 art. 3.º
+n.os 4 and 8 make the technician verify earthing and equipotential bonding wherever no projeto or traçado exists. The
+«entidades privadas» limb of the sumário was confirmed verbatim, per the 08:00 warning. **Art. 21.º gives licensed units
+five years from entry into force, and art. 23.º puts entry into force the day after publication, so the date is
+14 March 2029.**
+
+**One claim was dropped rather than softened.** A sentence saying Portugal is the only market in this family whose dental
+instrument names the electrical paperwork was cut: it is this file's own observation from the 08:00 run, not something
+any source on the page supports, and a comparative claim about eight markets cannot rest on an internal note. The post
+says what the portaria does and stops there.
+
+**Environment notes, all from this run.** Answered **200 to plain curl** on the first attempt: `files.dre.pt`,
+`dre.pt/application/conteudo/<id>`, `omd.pt`, and `www.dgeg.gov.pt` (58 kB of HTML for the inspeções e vistorias page,
+which carries the EIIEL/IPAC line and names Despachos DGEG n.os 1/2018, 3/2018 and 4/2018).
+`files.diariodarepublica.pt/1s/2015/08/16100/0614306146.pdf` also answered 200, so that host works **with real page
+numbers** and only fails on guesses. **Refused or useless**: three guessed `files.dre.pt` paths for the RTIEBT, all
+2 346 bytes of shell, and every consolidated-text route as before. The `Duplicate id` warning appeared again on the
+second build of the session and disappeared after `rm -rf apps/web/.astro`, exactly as the 11:00 note predicted.
+
+**After this run Queue B has one unwritten row left, `pt-br/instalacao-eletrica-consultorio-odontologico-nr-10`**, plus
+the parked harmonização row. The add-rows instruction fires on the run after that one. **The morning queue decision is
+now thirty-six days old** and still cannot be taken inside a run.
