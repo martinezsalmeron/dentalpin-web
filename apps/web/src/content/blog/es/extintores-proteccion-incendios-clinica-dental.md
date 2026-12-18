@@ -5,9 +5,9 @@ pubDate: 2026-12-18
 tags: [normativa, incendios, extintores, mantenimiento, abrir-clinica]
 ---
 
-Una clínica dental necesita, como mínimo, un extintor portátil de eficacia 21A-113B a quince metros de recorrido como máximo en cada planta desde todo origen de evacuación, más los que exija cualquier zona de riesgo especial. La revisión trimestral de esos extintores la puede hacer el personal de la propia clínica, sin contratar a nadie. La operación anual y la prueba de timbrado a los cinco años, no: esas quedan reservadas al fabricante o a una empresa mantenedora habilitada. Y la inspección decenal por organismo de control, que es lo que más se vende por teléfono, hoy no alcanza a una clínica dental normal.
+Una clínica dental necesita, como mínimo, un extintor portátil de eficacia 21A-113B a quince metros de recorrido como máximo en cada planta desde todo origen de evacuación, más los que exija cualquier zona de riesgo especial. La revisión trimestral de esos extintores la puede hacer el personal de la propia clínica, sin contratar a nadie. La operación anual y la prueba de timbrado a los cinco años, no: esas quedan reservadas al fabricante o a una empresa mantenedora habilitada. Y la inspección decenal por organismo de control, que es la parte que más dudas genera, hoy no alcanza a una clínica dental normal.
 
-> **Esto no es asesoramiento legal.** Es la lectura de las dos fuentes oficiales que se citan al final, consultadas el 18 de diciembre de 2026 en el BOE y en la web del Código Técnico de la Edificación del Ministerio de Vivienda y Agenda Urbana. Quien aplica el reglamento es el órgano competente de cada comunidad autónoma, y es ahí donde se resuelve un caso concreto.
+> **Esto no es asesoramiento legal.** Es la lectura de las fuentes oficiales que se citan al final, consultadas el 18 de diciembre de 2026 en el BOE y en la web del Código Técnico de la Edificación del Ministerio de Vivienda y Agenda Urbana. Quien aplica el reglamento es el órgano competente de cada comunidad autónoma, y es ahí donde se resuelve un caso concreto.
 
 ## Dos reglamentos, y cada uno contesta una pregunta distinta
 
