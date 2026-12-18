@@ -9631,3 +9631,49 @@ at 1.73 MB, `pdftotext -layout` clean, and its tabla 1.1 survives the layout pas
 plain curl**, and `api.openverse.org` returned **429 with a three-hour cooldown**, so no new stock photo could be licensed this run: the post
 reuses `/photos/sala-espera-sillas-vacias.jpg`, whose provenance comment was carried forward, plus `/screenshots/schedule-day.png`. **A run
 that needs a new photo should expect all three of those to fail** and plan on a screenshot or an existing file.
+
+**The 16:00 run of 18 December 2026 took the German fire-safety row, `de/brandschutz-zahnarztpraxis`, and closed every open
+question its own row left.** Queue B parsed to 305 data rows with three holes on arrival: the parked
+`pt-br/harmonizacao-orofacial-dentista`, skipped again on its own 12 November instruction without re-deriving anything, and the
+`de` and `it` members of the fire-safety family added at 08:00. The three rows whose slug column does not parse
+(`sedacion-consciente`, `garantia-protesis-dental`, `contratar-dentista-titulo-extranjero`, each a slug list plus a variant clause)
+were checked by hand and are complete in all fifteen directories they name, so the only live hole after this run is the Italian row.
+
+**The three things the row said to establish were all established, and two of them turned out to be sourceable from official bodies
+rather than the Fachverlag articles the row warned about.** (1) **The 5 % Brandschutzhelfer figure is in the BGW's own
+Fachinformation**, verbatim: «Eine angemessene Zahl von Mitarbeitenden (mind. 5% der Anwesenden) sind in der Handhabung mit
+Feuerlöschern zur schnellen Bekämpfung von Entstehungsbränden zu unterweisen (Brandschutzhelfer)». It is therefore not a trade-press
+number at all. (2) **The LZK BW PDF was read** (`lzk-bw.de`, 301 to `www.`, so follow redirects; 224 kB, `pdftotext -layout` clean,
+Stand 07/2024) and it carries the same 5 % plus the dental sentence that is the best line on the page: «In Zahnarztpraxen ist
+sicherzustellen, dass mindestens ein (aus-/fortgebildeter) Brandschutzhelfer anwesend ist». **Note the two sources use different
+bases**, BGW on the Anwesenden and the Kammer on the Beschäftigten, and the post says so rather than merging them. (3) **The 20 m
+Laufweg was obtained from a Landesbehörde republication**, the KomNet-Wissensdatenbank of the Landesamt für Arbeitsschutz NRW,
+dialog 22352, which quotes ASR A2.2 **Punkt 5.3** (not 5.2.2, which is the LE table) verbatim including the Griffhöhe 0,80 m bis
+1,20 m and the Brandschutzzeichen F001. The post flags in a callout that this is a reproduction and not the regel text.
+
+**The claim the row told the writing run not to guess was not written.** That the Brandschutzhelfer duty begins at one employee
+appears in no source read this run, and **§ 10 ArbSchG was read at gesetze-im-internet.de and contains no threshold**: it ties
+Anzahl, Ausbildung und Ausrüstung to «einem angemessenen Verhältnis zur Zahl der Beschäftigten und zu den bestehenden besonderen
+Gefahren». The post says that explicitly in a callout. **§ 10 Absatz 2 letzter Satz is the find for the single-handed practice** and
+nothing in this family had used it: the employer may take the task on personally «wenn er über die nach Satz 2 erforderliche
+Ausbildung und Ausrüstung verfügt».
+
+**Two accuracy fixes were caught in the re-read and are worth recording as failure modes.** Truncating ASR A2.2 Tabelle 3 at 500 m²
+and then printing the «Je weitere 250: +6» row **misstates the progression**, because the table runs +3 per 100 m² up to 1000 m²
+before that step applies; the full table is now in the post. And a worked example that converted kilograms to LE was dropped: none
+of the sources maps a 2 kg device to a LE value, and the quoted rule only says that devices under 6 LE are not counted toward the
+Grundausstattung.
+
+**Environment notes.** `bgw-online.de` served both PDFs to plain curl at the exact sizes this file recorded on 17 December
+(172 kB Notfallvorsorge Stand 01/2025, 509 kB Feuerlöscher-Fachinformation Stand 05/2022), `pdftotext -layout` clean both times;
+**the Notfallvorsorge PDF is full of soft hyphens and line-break hyphenation**, so verify quotes from it whitespace-insensitively or
+they read as mismatches. `gesetze-im-internet.de` answered 200 for ArbSchG § 10, ArbStättV § 4 and the ArbStättV Anhang (75 kB).
+`lzk-bw.de` needs `-L`. **`baua.de` refused again**, 403 to plain curl on all three URL shapes for ASR A2.2, so the standing note
+holds and the KomNet route above is the workaround. **`pexels.com` and `pixabay.com` answered 403 and `api.openverse.org` returned
+429 with a cooldown of roughly 22 hours**, the third consecutive run to find all three shut, so the post reuses
+`/photos/sala-espera-sillas-vacias.jpg` with its provenance comment carried forward and `/screenshots/schedule-week.png`, chosen
+over `schedule-day.png` because the neighbouring electrical post already uses that file for the same point.
+
+**One build artefact worth not chasing twice.** Rebuilding over an existing `.astro` content store emits
+`[WARN] [glob-loader] Duplicate id "de/brandschutz-zahnarztpraxis"`. There is one source file; the warning is the incremental cache
+re-scanning a file edited between builds and it disappears on a clean build. It is not a content error.
