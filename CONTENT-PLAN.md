@@ -9432,3 +9432,78 @@ second build of the session and disappeared after `rm -rf apps/web/.astro`, exac
 **After this run Queue B has one unwritten row left, `pt-br/instalacao-eletrica-consultorio-odontologico-nr-10`**, plus
 the parked harmonização row. The add-rows instruction fires on the run after that one. **The morning queue decision is
 now thirty-six days old** and still cannot be taken inside a run.
+
+**The 04:00 run of 18 December 2026 wrote the last unwritten Queue B row, `pt-br/instalacao-eletrica-consultorio-odontologico-nr-10`,
+and it found a second federal layer that the row did not know about.** A morning run with Queue A still dry, so it took
+Queue B, and the spot check matched the 15 November drain (comparison slugs per directory: es 17, en 23, fr 13, pt 20,
+de 13, it 14, pl 17, pt-br 23, es-mx 21, counted with a looser grep than that audit used). The parked
+`harmonizacao-orofacial-dentista` row was skipped on its own 12 November instruction rather than re-derived. The
+duplication grep ran first across all nine directories: `NR-10`, `unifilar`, `prontuário de instalações` and `carga
+instalada` each return zero, and the two `NR 10` hits in `pl/` are coincidental matches inside numbered lists.
+
+**The row's spine survived verification and the split is exactly as recorded.** NR-10 was read verbatim again this run
+from the gov.br PDF: item 10.2.3 reaches every estabelecimento with no threshold, item 10.2.4 puts the Prontuário de
+Instalações Elétricas above «carga instalada superior a 75 kW» and it is alínea g) that carries the inspections at all,
+10.2.6 and 10.2.7 attach to the prontuário, 10.14.4 extends availability to all the NR's documentation, and glossary
+entry 21 defines prontuário as a «memória dinâmica de informações». **Two refinements to the row's reading.** First,
+**NR-10 does impose periodicity, it just sets no number**: item 10.4.4 requires protection systems to be «inspecionados e
+controlados periodicamente, de acordo com as regulamentações existentes e definições de projetos», so the interval is
+deferred outward rather than absent, and the post says that instead of saying the norm is silent. Second, **10.2.7 does
+not literally reach a sub-75 kW unifilar**: it speaks of «os documentos técnicos previstos no Prontuário», and an
+establishment below the threshold constitutes no prontuário, so NR-10's own text never says who must draw that
+establishment's diagram. The post states that as an honest gap rather than asserting a habilitação requirement the text
+does not carry. The glossary was also checked for «carga instalada» and does not define it, which is why the arithmetic
+trap is framed by units (75 kW is power, the conta de luz reads kWh of energy) rather than by a definition this run
+could not source: ANEEL's own cedoc and in.gov.br both refused.
+
+**The find that reframed the post is RDC Anvisa n.º 63/2011, and it closes the hole NR-01 1.2.1.1 opens.** Because
+NR-10 binds «as empresas» and the empregador, a cirurgião-dentista with no CLT employee falls outside item 10.2
+entirely, which would have left the post answering nothing for a large share of its readers. **RDC 63/2011 does not ask
+about employees.** Art. 3.º applies it to «todos os serviços de saúde no país» and art. 4.º XII defines serviço de saúde
+as an establishment «destinado a prestar assistência à população na prevenção de doenças, no tratamento, recuperação e
+na reabilitação de pacientes». Art. 23 VII requires documentation and registro of the «manutenção preventiva e corretiva
+da edificação e instalações» (IX adds equipment), art. 35 sends the predial installations to «os códigos de obras e
+posturas locais, assim como normas técnicas pertinentes», art. 42 requires the maintenance itself, art. 34 the updated
+PBA, and art. 66 makes non-compliance an infração sanitária under Lei n.º 6.437/1977. So the Brazilian answer is two
+federal duties from two different regulators, neither carrying an interval, and the post is built on that comparison.
+
+**Three sourcing decisions worth keeping.** The ABNT titles are now attributed to **EBSERH's own reference list**
+(NBR 5410 «Instalações elétricas de baixa tensão»; NBR 13534 «... Requisitos específicos para instalação em
+estabelecimentos assistenciais de saúde»), which retires the reseller-catalogue route the 17 December note warned
+about. Anvisa's NT GVIMS/GGTES n.º 3/2021 renders the 13534 title **differently** («Instalações Elétricas em
+Estabelecimentos Assistenciais de Saúde - Requisitos para Segurança», ABNT, 2008), and the post says so rather than
+picking one, because the disagreement between two official sources is itself the reason not to assert an edition. The
+post claims only that **no official source consulted reproduces the content** of either standard, which is a statement
+about this run's research and is true, instead of asserting what ABNT does or does not publish. Whether a consultório
+odontológico is an EAS for 13534 purposes is still left to the habilitado, per the row.
+
+**Two verified negatives carry real weight on the page.** The **CFO's own Anexo II roteiro** for a consultório
+odontológico (pessoa física) runs fourteen sections, from fachada and documentação through raio-X, esterilização,
+resíduos and publicidade, and **contains no item about instalação elétrica at all**: greps for `elétric`, `tomada`,
+`extens` and `aterr` return only a radiographic «tomadas radiográficas». And **NT 3/2021 mentions neither odontologia
+nor consultório and fixes no interval**, aiming instead at Grupo 2 environments like centros cirúrgicos and UTI. The
+municipal layer is attributed to **Visa Manaus**, whose Roteiro de Inspeção Sanitária e Auto-Inspeção (edição outubro
+2018) asks at item 2.2 «A fiação elétrica está protegida? (não pode estar exposta)», named as municipal and never as the
+federal answer, with NR-01 1.2.2 as the bridge that makes the municipal layer non-optional.
+
+**Environment notes, all from this run.** **Plain curl 200 on first attempt**: the NR-10 and NR-01 PDFs on gov.br (both
+URL shapes serve NR-10, and the canonical `normas-regulamentadora/normas-regulamentadoras-vigentes/nr-10-atualizada-2019.pdf`
+is the one to cite, without the `-1` suffix the arquivos path uses), `website.cfo.org.br`, `www.manaus.am.gov.br`, and
+`www.gov.br/hubrasil` (3.8 MB EBSERH manual). **The gov.br Plone trap, and the fix.** A `.pdf` URL under
+`centraisdeconteudo` returns **200 with the HTML landing page**, not the file: appending **`/@@download/file`** serves
+the real PDF (ANVISA's Instalações Prediais, 144 kB), and `/@@display-file/file` serves it for notas técnicas. That
+publication turned out to be a **1995 Ministério da Saúde support text that predates NBR 13534, mentions no dental
+setting and was not cited**, so the route the row flagged as the possible dental bridge is a dead end. **Datalegis
+works for RDC 63/2011 with the full parameter set and over https with `-L`**: the plain http URL 301s, and the shell
+page also carries a `situacao vigente` flag, which is how this run confirmed RDC 63 is **Vigente** without a second
+source. **RDC 50/2002 is not served there**: the same full-parameter shape returns «Este ato está sendo processado».
+**Refused**: `bvsms.saude.gov.br` 403s behind an F5 WAF, `www2.aneel.gov.br/cedoc` 403s to both WebFetch and curl,
+`in.gov.br` 502s, `licenciamentounificado.recife.pe.gov.br` reset the connection mid-exchange, and the Jundiaí roteiro
+404s. The `Duplicate id` warning appeared on the second build again **and also on a build straight after
+`rm -rf apps/web/.astro`**, so the 17 December note's fix is not reliable; `find` confirms a single file on disk and the
+page renders correctly, so it is a glob-loader double-sync artifact and not a real duplicate.
+
+**After this run both queues are empty.** Queue A has been dry since 15 November, Queue B now has no unwritten row left
+except the parked `harmonizacao-orofacial-dentista`, which PR #38 still holds. **The add-rows instruction fires on the
+next run**: it adds three new Queue B targets, each verified to have intent behind it that run, commits only that change
+and stops. **The morning queue decision is now thirty-seven days old** and still cannot be taken inside a run.
