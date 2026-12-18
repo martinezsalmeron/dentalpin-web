@@ -9587,3 +9587,47 @@ only on an inspection firm's commercial page**, so the `es` row bars them until 
 days old**: three of the four daily runs are still pointed at a queue that has produced nothing since 15 November, and either
 Queue A gets an extension schedule of its own or this file re-points those runs. That decision still cannot be taken inside a
 run.
+
+**The 11:00 run of 18 December 2026 wrote the `es` fire-safety row, `es/extintores-proteccion-incendios-clinica-dental`**, the first of the
+three the 08:00 run added. The hour put the run on Queue A; **Queue A was spot-checked rather than audited, per the 15 November paragraph**,
+and the condition that restarts the comparison cadence is still unmet, so the run took Queue B. Comparison slugs per directory by a wide grep
+came to `es` 19, `en` 25, `fr` 15, `pt` 22, `de` 15, `it` 16, `pl` 17, `pt-br` 24, `es-mx` 22; the grep is wider than the 18 December 08:00
+one, so **the figures are not comparable run to run and only the condition matters**. **Open pull requests were checked before any research**,
+per the 10 November rule: fourteen are open (#5, #7, #26, #31, #32, #33, #35, #37, #38, #39, #40, #41, #42, #43), none a target of this run,
+and **PR #38 is now thirty-seven days old** with its last update still 11 November. The `de` and `it` rows of this family are the next two
+targets, in that order.
+
+**All three of the open questions the row posted were closed in the articulado, and the answer to the big one is yes.** (1) The **inspección
+periódica cada diez años** is art. 22.1 and is real. (2) The claim that RD 164/2025 removed it for premises holding only extintores and
+alumbrado de emergencia, which the 08:00 run saw only on an inspection firm's commercial page and therefore barred, **is confirmed against
+both redacciones**. The 2017 original of art. 22.2 ends at the riesgo-especial-alto condition; the consolidated text adds a final paragraph,
+«Estas inspecciones tampoco serán obligatorias para aquellos lugares cuyas instalaciones consten únicamente de los equipos indicados en el
+artículo 20.2 o de Sistemas de alumbrado de emergencia», inserted by disposición final 1.6 of RD 164/2025. **The chain that makes it usable
+is three articles deep and worth recording: art. 22.2 → art. 20.2 → art. 9.2**, and art. 9.2 is where «extintores» finally appears. (3) The
+retimbrado was not re-derived; the row's instruction to link `es/inspeccion-compresor-clinica-dental` was followed and the post says in one
+sentence that the count lives in anexo III del Reglamento de Equipos a Presión and not in the RIPCI.
+
+**The 2025 redacción changed a second thing nobody writing about this mentions, and for a clinic it is the bigger one.** The 2017 text
+exceptuaba «los edificios destinados a»; the current text exceptuaba «las instalaciones de protección activa contra incendios de los
+**establecimientos** destinados a». A clinic in the bajos of a block of flats or inside an office building is an establecimiento, not the
+building, so the switch of noun is what lets the Administrativo letter b) be read against the local. The same apartado also gained «o zonas de
+uso almacén» alongside the riesgo especial alto condition. **Diff the two redacciones, do not read only the consolidated one**: all three
+findings here came out of the comparison and none is visible in the current text alone.
+
+**One row the writing run added on its own evidence, and the citation it corrects.** The row told the writer to cite the signage rule and the
+08:00 note located it loosely; it is **anexo I, sección 1.ª, apartado 4, punto 7**, not an articulado provision, and the same apartado's
+**punto 4** carries a placement number worth more to a reader than most of the post: «la parte superior del extintor quede situada entre
+**80 cm y 120 cm** sobre el suelo». **The anexo I product sections are where the practical numbers live** in this reglamento, and nothing in
+the articulado points at them.
+
+**Two claims were dropped rather than softened**, both inferences the sources do not carry. A twenty-year extinguisher life, derived from one
+nivel C test plus three retimbrados at five years each, is not in the RIPCI and anexo III of RD 809/2021 was not read this run. And UNE 23120
+being a paid standard was not verified this run, so the post says only that the reglamento incorporates it by reference.
+
+**Environment notes.** `boe.es` served both the consolidated RIPCI (`buscar/act.php?id=BOE-A-2017-6606`, 335 kB) and the 2017 original
+(`diario_boe/txt.php?id=BOE-A-2017-6606`, 254 kB) to plain curl, **and having both shapes is what made the diff possible**; the
+`diario_boe/txt.php` form is the original redacción and is the cheapest way to date a modification. `codigotecnico.org` served the DB SI PDF
+at 1.73 MB, `pdftotext -layout` clean, and its tabla 1.1 survives the layout pass. **Both `pexels.com` and `pixabay.com` answered 403 to
+plain curl**, and `api.openverse.org` returned **429 with a three-hour cooldown**, so no new stock photo could be licensed this run: the post
+reuses `/photos/sala-espera-sillas-vacias.jpg`, whose provenance comment was carried forward, plus `/screenshots/schedule-day.png`. **A run
+that needs a new photo should expect all three of those to fail** and plan on a screenshot or an existing file.
