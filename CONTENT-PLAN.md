@@ -9817,3 +9817,69 @@ chasing the warning.
 **Two rows of this family remain, `pl/gasnice-w-gabinecie-stomatologicznym` then `fr/securite-incendie-cabinet-dentaire`, in that order**, and
 the French one's own note that legifrance refused this week still stands. **The morning queue decision named on 12 November is now
 thirty-eight days old** and unchanged by this run.
+
+**The 16:00 run of 19 December 2026 took the Polish fire row, `pl/gasnice-w-gabinecie-stomatologicznym`, and the row's own
+central warning turned out to be understated: the regulation that defines the ZL categories was replaced three weeks ago.**
+The hour put the run on Queue B, which is where it belonged anyway. **The duplication grep was re-run rather than taken from
+the row**: `gaśnic`, `pożarow` and `przeciwpoż` return one file across all 165 of `blog/pl/`,
+`przeglad-instalacji-elektrycznej-gabinet-stomatologiczny`, and there only as a neighbouring line, so the subject was absent
+rather than absorbed, and that post is cross-linked rather than re-derived. One row of this family remains,
+`fr/securite-incendie-cabinet-dentaire`, and the French note that legifrance refused on 19 December still stands.
+
+**The finding that matters beyond this row: the 2002 warunki techniczne rozporządzenie is dead and every Polish post that
+cites it by paragraph is now citing a repealed act.** ELI metadata for `DU/2002/690` reads `uznany za uchylony`, `NOT_IN_FORCE`,
+`repealDate 2026-09-21`, repealed under `DU/2019/1696`. Its replacement is **Rozporządzenie Ministra Finansów i Gospodarki
+z dnia 20 listopada 2026 r., Dz.U. 2026 poz. 1579, in force 1 December 2026**, nineteen days old at this run. The ZL
+categories moved from `§ 209` to **`§ 220`** and the fire-zone provision from `§ 226` to **`§ 238`**. The substance that
+decides a dental practice did not change: ZL III is still «użyteczności publicznej, niezakwalifikowane do ZL I i ZL II», so
+the 100 m2 figure stands. **Three further consequences were verified and are worth carrying.** First, the new rozporządzenie
+**dropped the definition of `budynek użyteczności publicznej`** that the old `§ 3 pkt 6` carried; it now lives in **art. 3
+pkt 2e of Prawo budowlane**, where the listed purpose is «działalności leczniczej» rather than the old «opieki zdrowotnej».
+Second, **the ppoż rozporządzenie's own cross-reference is stale**: `§ 2 ust. 1 pkt 5` of the 2010 act still defines
+«przepisy techniczno-budowlane» as the 2002 regulation in its Dz.U. 2022 poz. 1225 consolidation. Third, **any `pl` post in
+this file's catalogue that quotes a `§ 2xx` of the warunki techniczne needs re-checking against the new numbering**, and that
+is a maintenance pass of its own, comparable to the `dre.pt` link rot the 19 December 08:00 run recorded.
+
+**The row's two open questions both closed cleanly.** `§ 33 ust. 2`, which the 08:00 run lost in the two-column PDF, reads
+**30 m from any place a person may be to the nearest gaśnica, and at least 1 m of access to it**. And the ZL classification
+the row said must not be assumed was settled from the statute rather than guessed: ZL II is defined by example as «szpitale,
+żłobki, przedszkola i domy dla osób starszych», so a practice is ZL III, and **`§ 220 ust. 5` disposes of the awkward case**
+by requiring a zone in more than one category to meet the conditions of each, which is the answer for a gabinet in a block of
+flats. The arithmetic trap worth repeating is that `§ 32 ust. 3` counts **powierzchnia strefy pożarowej**, not the floor area
+of the lokal, and `§ 238 ust. 1` makes those two different things in most buildings.
+
+**Two findings the row did not have, both from reading the amendments in full rather than diffing the operative paragraph.**
+The 2024 amendment (Dz.U. 2024 poz. 1716) adds **`§ 28a ust. 3`: a lokal użytkowy in a ZL zone containing a room where solid,
+liquid or gaseous fuel is burned needs an autonomous CO detector**, unless the appliance has a closed combustion chamber, and
+its `§ 2 ust. 4` applies that to rooms already in use **from 30 June 2026**, so it binds today. That reaches a practice with
+its own boiler and nothing aimed at dentists carries it. The smoke-detector duty in `§ 28a ust. 1`, by contrast, is confined
+to residential and hotel units and **does not reach a lokal użytkowy**, which is the mistake the pairing invites. The 2026
+amendment is exactly as the row described, `§ 4 ust. 2 pkt 7` on marking punkty schronienia with a 31 December 2026 deadline
+for already-identified points, and **it is not an extinguisher change**; the post says so in those words.
+
+**`§ 6 ust. 8` is the provision a guide on this subject cannot skip and it is more interesting than the threshold.** The
+instrukcja bezpieczeństwa pożarowego is not required below **1000 m3 kubatury brutto** with no explosion zone, but the
+threshold is measured on **the building, or on the part of it that forms a separate fire zone**, so a practice that is not a
+separate zone inherits the building's figure. Pair it with `art. 4 ust. 1a` of the ustawa, under which the duty passes to a
+zarządca or użytkownik by civil contract and otherwise falls on whoever actually controls the premises, and the tenancy
+question answers itself. `§ 4 ust. 2` of the rozporządzenie binds **użytkownicy** directly for keeping gaśnice serviceable,
+posting the fire instruction with emergency numbers, and signing their locations to Polish Standards, so the «we rent, it is
+the landlord's problem» reading is wrong on three counts.
+
+**The maintenance interval behaved as the row predicted and the post states the split.** `§ 3 ust. 3` gives the only period in
+the act, «nie rzadziej jednak niż raz w roku», over the manufacturer's own interval from `ust. 2`. «Co 6 miesięcy» appears
+nowhere in the regulation and can only come from a DTR, which is what the post says and what the vendor pages do not.
+
+**Environment notes, confirming and extending the 08:00 ones.** **`api.sejm.gov.pl` served everything** this run: metadata JSON
+for `DU/2010/719`, `DU/2002/690`, `DU/1994/414` and `DU/1991/351`, and `text.pdf` for six acts including the 10.6 MB
+`DU/2026/1579`, all HTTP 200 and clean through `pdftotext -layout`. **The `references` block of an act's metadata is the cheap
+way to catch a repeal**: `Uchylenia wynikające z` is what exposed the dead 2002 regulation, and a run that had only grepped
+the old consolidated text would have cited a repealed act with a straight face. **`api.sejm.gov.pl/eli/acts/search?title=`
+works** and found the replacement in one call. `pexels.com` answered 403 and `unsplash.com` 401 to plain curl, so **no new
+stock photo could be licensed this run** and the post reuses `/photos/sala-espera-sillas-vacias.jpg` and
+`/photos/documentos-entrega-secretaria.jpg`, each of which `blog/pl/` already carries once. A fire-safety family in nine
+directories is going to keep hitting this: **eight photos is not enough for the subjects this queue is now producing**, and
+either a sanctioned route to a stock library or a batch of licensed downloads is the fix.
+
+**Build green**: `pnpm install --frozen-lockfile`, then `npm run build` in `apps/web`, run twice, second time after the final
+wording fix. No duplicate-id warning this run.
