@@ -9836,9 +9836,11 @@ the 100 m2 figure stands. **Three further consequences were verified and are wor
 **dropped the definition of `budynek użyteczności publicznej`** that the old `§ 3 pkt 6` carried; it now lives in **art. 3
 pkt 2e of Prawo budowlane**, where the listed purpose is «działalności leczniczej» rather than the old «opieki zdrowotnej».
 Second, **the ppoż rozporządzenie's own cross-reference is stale**: `§ 2 ust. 1 pkt 5` of the 2010 act still defines
-«przepisy techniczno-budowlane» as the 2002 regulation in its Dz.U. 2022 poz. 1225 consolidation. Third, **any `pl` post in
-this file's catalogue that quotes a `§ 2xx` of the warunki techniczne needs re-checking against the new numbering**, and that
-is a maintenance pass of its own, comparable to the `dre.pt` link rot the 19 December 08:00 run recorded.
+«przepisy techniczno-budowlane» as the 2002 regulation in its Dz.U. 2022 poz. 1225 consolidation. Third, **the catalogue was checked for exposure and has none**:
+grepping `blog/pl/` for `warunków technicznych`, `12 kwietnia 2002` and `2022 poz. 1225` returns only this post and one
+unrelated dozór techniczny citation in `przeglad-sprezarki-gabinet-stomatologiczny-udt`, so no published `pl` post cites the
+repealed act. The exposure to watch is forward-looking: **a future `pl` row quoting `§ 209` or `§ 226` from memory would be
+quoting a dead regulation**, and the regulation is Polish-only, so no other directory is affected.
 
 **The row's two open questions both closed cleanly.** `§ 33 ust. 2`, which the 08:00 run lost in the two-column PDF, reads
 **30 m from any place a person may be to the nearest gaśnica, and at least 1 m of access to it**. And the ZL classification
