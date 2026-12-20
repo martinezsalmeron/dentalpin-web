@@ -97,6 +97,24 @@ most of its budget finding out. Checked again on 12 October 2026:
   and reproduce the déontologie text) **and the practice guidance from
   HAS**. Both are official bodies, neither is a blog, and the ONCD
   document is better aimed at this reader than the code text anyway.
+  **Checked again on 20 December 2026, writing the French fire-safety row, and
+  Légifrance refused the whole run**: `codes/article_lc/<LEGIARTI>` and
+  `codes/section_lc/...` both returned 403, to WebFetch and to plain curl, and
+  curl's body is the Cloudflare `Just a moment...` interstitial rather than an
+  origin refusal. So the October reprieve did not hold. **Two fallbacks worked
+  and are worth reaching for before anything else.** For the Code du travail,
+  `code.travail.gouv.fr/code-du-travail/<article in lowercase>` serves the
+  article text verbatim, is published by the ministère du Travail, and answered
+  every one of the twelve articles asked of it; the uppercase spelling returns
+  404, which reads like a missing article and is only the wrong case. For the
+  ERP règlement de sécurité, whose PE and MS articles exist nowhere else
+  official, the préfectures and the ministère de la Culture reproduce the
+  articles verbatim in their own guides (`drome.gouv.fr`, `loiret.gouv.fr`,
+  `tarn-et-garonne.gouv.fr`, `haute-saone.gouv.fr`, `seine-maritime.gouv.fr`,
+  `culture.gouv.fr`), they are services of the State rather than legal
+  publishers, and they disagree with each other often enough that two of them
+  per figure is the right standard. Those PDFs are FlateDecode, so WebFetch
+  returns binary and `pdftotext -layout` is the route, as for the CFO.
 - **Normattiva serves only its navigation tree.** Article bodies load
   by script, and `caricaArticolo`, `caricaAttoIntero`, the `!vig=`
   permalinks and the ELI paths all come back without the text. **For
