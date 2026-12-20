@@ -9993,3 +9993,63 @@ the 3 November Datalegis note describes. **`api.sejm.gov.pl` served everything a
 decision named on 12 November is now thirty-eight days old**, and this run is the plainest evidence yet for it: an 08:00
 comparison slot spent its entire budget proving two queues empty, researching two rows that turned out already written, and
 adding three rows for later runs to write.
+
+**The 11:00 run of 20 December 2026 wrote `en/dental-indemnity-insurance-requirement`**, the first of the three rows the
+08:00 run added the same day and the one that row called «sourced to the point of being almost written». The hour put the
+run on Queue A, Queue A was spot-checked rather than audited per the 15 November paragraph and the condition that restarts
+the comparison cadence is still unmet, so the run took Queue B. **Open pull requests were checked before any research**,
+per the 10 November rule: the same fifteen are open (#5, #7, #26, #31, #32, #33, #35, #37, #38, #39, #40, #41, #42, #43,
+#44), none a target of this run, and **PR #38 is now thirty-nine days old**, last updated 11 November. One file, `en` only,
+because the row is country-locked and the Dentists Act is UK-wide. Build green from a clean `.astro`.
+
+**The three passes the 08:00 run prescribed were run before writing, and all three came back empty for `en`.** Listing
+`blog/en/` by filename for `indemn|insur|liabil` returns nothing; the row's own cross-directory list of the six published
+siblings holds (`es/seguro-responsabilidad-civil-clinica-dental`, `fr/assurance-rcp-chirurgien-dentiste`,
+`pt/seguro-responsabilidade-civil-clinica-dentaria`, `it/assicurazione-rc-professionale-odontoiatra`,
+`pl/ubezpieczenie-oc-gabinet-stomatologiczny`, `de/berufshaftpflicht-zahnarztpraxis`), and none of them carries a
+`translationKey`, so these are seven country-locked posts rather than one family, and the new `en` post takes none either.
+The nearest neighbour is `en/locum-dentist-cover`, which quotes Standard 1.8 for the *locum's* cover; this post is scoped
+to the registrant's own statutory duty and cross-links it rather than repeating it.
+
+**Two refinements to the row, both from reading the section rather than a summary of it.** The row described 26A(4) to (7)
+as «the registrar's information and notification powers, including notifying the registrar when an arrangement ends». They
+are *powers to make rules*, and the duty to notify the registrar when cover ceases is not in the Act at all: it is **rule 6
+of the General Dental Council (Indemnity Arrangements) (Dentists and Dental Care Professionals) Rules 2015**, approved as
+**S.I. 2015/1758** and in force since 23 November 2015, whose Schedule was read whole this run. And 26A(8) and (9) are not
+one set of teeth but two: **(8) bites on a failure to comply with rules made under (4)** and allows refusal of registration
+or restoration as well as erasure, while **(9) bites on a breach of (1) itself** and gives the registrar erasure or
+referral to the Investigating Committee under s.27(5)(a) as misconduct under s.27(2)(a). The post states them separately.
+
+**Three things the row did not have, and the second is the strongest sentence in the post.** The GDC publishes **renewal
+declaration deadlines**, 31 December for dentists and 31 July for dental care professionals, on its own Indemnity page, so
+the post can name the date the reader actually has to meet. The row's «the Act sets no sum insured» is right and is now
+**sourced on both sides**: 26A(3) measures appropriate cover against «the nature and extent of the risks», and the GDC's
+guidance supplies no figure either, saying cover «should be tailored to your specific practice and needs» and that «there
+is no definitive checklist of areas you need to ensure cover for», which is what makes a quoted «GDC minimum» traceable to
+a provider's product rather than to the regulator. And the guidance's own distinction between **occurrence-basis
+indemnifiers and claims-made insurance products** carries the table without the post having to characterise any defence
+organisation's constitution, which it has no source for and does not attempt: the barred parties here are the defence
+organisations and brokers themselves, and none was consulted.
+
+**Sources, all primary and all consulted 20 December 2026.** `legislation.gov.uk/ukpga/1984/24/section/26A` and
+`/section/36L` for the current text of both indemnity sections, with the Textual Amendments confirming the 17 July 2014
+substitution by S.I. 2014/1887 and the omission of 26A(11) from 31 December 2020; `legislation.gov.uk/uksi/2015/1758/
+schedule/made` for rules 1 to 6; the GDC's *Guidance on professional indemnity and insurance cover*, **effective from 12
+February 2024**, read in full; the GDC's *Indemnity* page for the declaration points and the two renewal deadlines; and
+*Standards for the Dental Team*, effective 30 September 2013, for standard 1.8 with 1.8.1 and 1.8.2 and for the document's
+own definitions of «must» and «should». Nothing was dropped for want of a source.
+
+**Environment notes.** `legislation.gov.uk` serves `.../data.xht?view=snippet&wrap=true` to **plain curl with no user
+agent**, for a primary-act section and for an S.I. Schedule alike, and a regex tag-strip reads both cleanly; that shape is
+cheaper than WebFetch for reading a section verbatim. **`standards.gdc-uk.org` answers curl with a browser user agent** and
+`pages/principle1/principle1` carries every numbered guidance line as text. `www.gdc-uk.org/docs/default-source/...`
+PDFs download with the same user agent and extract cleanly under `pdftotext -layout`. Two shapes failed or were
+unnecessary: `www.gdc-uk.org/standards-guidance/standards-and-guidance/standards-for-the-dental-team/...` **returned 404 to
+WebFetch**, and the standards site at `standards.gdc-uk.org` is where that content actually lives. `www.gdc-uk.org/
+professionals/standards/indemnity` answered WebFetch.
+
+**One build-process note worth keeping.** The first rebuild after editing the new post emitted `[WARN] [glob-loader]
+Duplicate id "en/dental-indemnity-insurance-requirement" found`. There is no duplicate file; `find` over the repository
+returns exactly one. It is the content-layer cache seeing the same id twice across an incremental sync, and **`rm -rf
+.astro dist` followed by a fresh `npm run build` completed with no warnings and no errors**. A run that sees that warning
+should clear the cache and rebuild rather than hunt for a second file.
