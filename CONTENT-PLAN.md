@@ -4920,6 +4920,59 @@ printer-friendly edition is two-column, so `-layout` interleaves them and drops 
 block, which is what makes a quote spanning a line fail a substring check. Standards **1.6 and 1.7.8 are both on
 page 3** of that PDF (508 214 bytes to plain curl), so `pdftotext -f 3 -l 3` reads everything the row needed.
 
+**Run note, 21 December 2026, 11:00 UTC, the French accessibility register row.** Queue A spot-checked per the
+15 November paragraph and still dry (es 16, en 21, fr 12, pt 19, de 12, it 13, pl 17, pt-br 22, es-mx 20 comparison
+slugs; the counts sit below the drain-day figures because those counted head terms too, and no new verified vendor has
+been added since), so the morning run took Queue B and the first of the three rows the 08:00 run appended.
+`accessibilite-cabinet-dentaire-registre-public` is published in `blog/fr/` alone, country-locked, build green.
+
+**The row's open question is answered, and the answer is no.** No State source published as of this run carries a 2026
+simplification of the registre public d'accessibilité. An extended search restricted to `legifrance.gouv.fr`,
+`ecologie.gouv.fr`, `service-public.gouv.fr`, `info.gouv.fr`, `handicap.gouv.fr` and `gouvernement.fr` returned
+nothing, and both State pages that describe the register still route to the **arrêté du 19 avril 2017**. So the post
+states that text as what is in force on the date consulted, and names the rumour in a callout rather than ignoring it,
+because it is loud enough in the commercial results that a reader will have met it.
+
+**Two 2026 texts do exist and neither touches the register**, both from the DMA's own January 2026 newsletter
+(`ecologie.gouv.fr/sites/default/files/documents/Lettre d'information DMA - Janvier 2026.pdf`, 762 656 bytes to plain
+curl, `pdftotext -layout`): the **fonds territorial d'accessibilité closed definitively on 7 January 2026** under the
+arrêté du 15 décembre 2025, which matters because the FTA was the aid aimed at exactly our reader, TPE/PME classed as
+5e-catégorie ERPs; and **décret n° 2025-1342 of 26 December 2025** on new professional-use buildings, in force
+1 April 2026. **The DMA newsletter is the find worth reusing.** It is a monthly State bulletin that summarises every
+accessibility text as it lands, which is a cheaper and more current route than searching for each decree, and it
+answers plain curl while Légifrance does not.
+
+**One lead was raised by search and dropped for want of a State source: `décret 2025-1100`**, which consultancy pages
+describe as removing two prior authorisations for 5e-catégorie ERPs without sleeping accommodation, alongside a CNCPH
+projet d'arrêté of June 2026 moving the register onto Acceslibre and a «loi du 26 mai 2026». None of it could be
+confirmed from any state domain this run, Légifrance being unreachable, so none of it is in the post. **A future run
+should try to settle décret 2025-1100 specifically**: if it is real it changes the notice-d'accessibilité and
+autorisation-de-travaux lines of the register's contents table, which is the one part of this post that would then
+need revisiting.
+
+**Légifrance returned 403 for the third consecutive day**, to plain curl and to WebFetch, on
+`loda/id/JORFTEXT000034454237` and on a `jorf/id/` path, body being the Cloudflare «Just a moment...» interstitial. It
+was not retried with a spoofed user agent. The workaround that made the post possible is that **the ministry's own
+methodological guide names and references both founding instruments on its page 3**, so the décret du 28 mars 2017 and
+the arrêté du 19 avril 2017 can be cited from a State document without the Journal officiel. The guide
+(`RPA-Guide aide_print MAJ 2025.pdf`, 2 118 281 bytes, mai 2025) is better than Légifrance would have been for this
+row anyway: it carries the **pièces-administratives list with its article numbers, the FALC fiche informative, the
+Annexe 3 checklist, and the sentence the whole post turns on**, that where a dérogation was tacitly accepted the piece
+to file is «le récépissé de dépôt de l'AT contenant la demande de dérogation», not an arrêté préfectoral.
+
+**The ONCD PDF at `ordre-chirurgiens-dentistes.fr/download/53253` is the dentist-specific layer and it is richer than
+the fire row suggested**: 229 312 bytes, three pages, entirely about cabinet accessibility, carrying the 30 September
+2017 start date, the register's contents applied to a cabinet, the four dérogation grounds, the propriétaire/locataire
+split, the ruling that «l'indication qu'il s'agit d'un cabinet dentaire est suffisante» for the prestations line, and a
+whole section on abusive doorstep selling. **`entreprendre.service-public.gouv.fr/vosdroits/F32873` answers WebFetch**
+and is «Vérifié le 28 novembre 2025». One caution on the ministry's ERP landing page: it is **177 080 characters**, so
+WebFetch truncates at 100 000 and the remainder has to be fetched with `offset`; the register material is all in the
+first half and the second half held nothing on it.
+
+**One negative to keep**: service-public attaches **no sanction specific to a missing register**. The 45 000 € fine,
+the 225 000 € for a legal person and the administrative closure it lists belong to the non-accessible-ERP regime. The
+post therefore does not threaten a fine for the register alone, which is what most commercial pages on this subject do.
+
 ## Where the routine publishes and flags
 
 Nothing in this list stops a publish. The post goes to main like any
