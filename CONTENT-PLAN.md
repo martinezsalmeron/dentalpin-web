@@ -10179,3 +10179,80 @@ December already names that instrument for the charge substitution, so it is cur
 checked. **One URL shape to distrust**: NHS BSA guidance PDFs are versioned by date in the path and search results
 return dead ones, so two of the three FP17 documents offered by search 404'd and the live document has to be found
 from `nhsbsa.nhs.uk` itself.
+
+**Run note, 21 December 2026, 16:00 UTC, the Italian NIS2 row.** Row 2146 (`harmonizacao-orofacial-dentista`)
+was skipped per its own parked instruction, PR #38 confirmed still open this run, so the topic run took the
+next row, `nis2-studio-odontoiatrico`, published in `blog/it/` alone, country-locked, build green. The
+duplication grep was re-run and still returns zero: `NIS2`, `138/2024` and `Agenzia per la [Cc]ybersicurezza`
+match nothing across the now 159 files of `blog/it/`.
+
+**Everything the row asked to be established before writing was established, and the answer is better than the
+row hoped.** The row's open question was whether ACN or the Ministero della Salute had published anything
+addressed to studi professionali. **ACN has, and it is a dedicated health-sector FAQ block that nobody citing
+this subject seems to use.** `acn.gov.it/portale/faq/nis/settori-sottosettori-e-tipologie-di-soggetto` carries
+A1.5.1 through A1.5.8 under the heading «Sanitario». **A1.5.3 is the one that settles the row**: it defines
+prestatore di assistenza sanitaria for NIS purposes as four cumulative requirements, the fourth being «che
+superino i massimali previsti per la piccola impresa», and it states that the qualification holds «quale che
+sia la forma giuridica assunta» and «quale che sia il rapporto giuridico (di lavoro dipendente, di lavoro
+autonomo o di collaborazione)». A1.5.1 adds the essenziale/importante split for the sector in ACN's own words.
+These FAQ pages are plain server-rendered HTML to curl, so a regex tag-strip reads them whole; the FAQ codes
+are in the text, which makes them quotable by code.
+
+**Two further ACN FAQ pages are worth knowing about for any size-threshold row in any country.**
+`/portale/faq/nis/ambito` carries **AMB.DI.1**, which is the clearest official statement of how the
+raccomandazione 2003/361/CE thresholds actually combine («devono essere sempre soddisfatti sia il criterio del
+numero di effettivi, sia almeno uno dei due parametri contabili»), with six worked examples, and it ends with
+the sentence that is useful against the whole consultancy field: «interpretazioni veicolate da fonti non
+ufficiali non saranno prese in considerazione». The same page has **AMB.GI.3** on the clausola di salvaguardia,
+which is what answers the group case, and `/portale/faq/nis/registrazione` has **REG.1** with the three-step
+self-assessment and the sentence «Con il termine organizzazioni non si intendono gruppi di imprese, ma le
+singole realtà».
+
+**Route facts from this run.** `gazzettaufficiale.it/eli/gu/2024/10/01/230/sg/pdf` served the full issue
+(3 359 696 bytes, matching the figure this file recorded), but **only on the first attempt of the run**: two
+immediate retries were reset by the origin, and a retry overwrites the good file when `-o` is reused, so fetch
+GU PDFs once to a uniquely named path and check the size before retrying. `pdftotext` **without** `-layout`
+was the right call per the 24 October note; the allegato tables come out with their sector labels detached
+from their rows, but the tipologia text is intact and greppable. **`eur-lex.europa.eu` still answers HTTP 202
+with zero bytes**, confirmed again on the `legal-content/IT/TXT/PDF/?uri=CELEX:` shape, so the Publications
+Office cellar remains the route: `publications.europa.eu/resource/celex/32011L0024` with `Accept:
+application/xhtml+xml` and `Accept-Language: ita` served directive 2011/24/UE whole (247 427 bytes) and its
+article 3 definitions verbatim. **The cellar does not serve recommendations**: `32003H0361` returned HTTP 404
+on the same shape, so the text of raccomandazione 2003/361/CE articles 3 and 6 could not be read this run.
+**`salute.gov.it` is blocked to this environment**: HTTP 403 to curl and a Gcore «browser validation» page to
+WebFetch, on `new/it/ministero/autorita-nis/`. Nothing was therefore claimed about what the Ministry
+publishes; its role in the post comes from article 11, comma 2, lettera i) of the decree itself, which is the
+better source anyway.
+
+**One thing was dropped and it is the row's own instruction.** The row asked for article 3, comma 3 (which
+disapplies article 3, paragrafo 4 of the raccomandazione annex) to be in the post. With the recommendation
+text unreadable per the 404 above, there was no way to say what that paragraph does, and a cross-reference
+that cannot say what it changes is noise to a reader, so it was left out rather than guessed. Article 3,
+comma 4 carries the group case on its own and was quoted verbatim, including its proportionality clause.
+
+**The FNOMCeO circular is in the post as the row required, as the profession's reading and dated**, and the
+useful find is that it is checkable against the decree. Comunicazione n. 20, protocollo 2779/2025 del
+26 febbraio 2025, signed by Filippo Anelli, concludes «la maggior parte degli studi professionali medici e/o
+odontoiatrici e delle stp non rientra tra i soggetti obbligati», which is right. But it paraphrases the
+medie-imprese thresholds as a turnover «oltre 10 milioni» and a balance «oltre 10 e milioni di euro», where
+the raccomandazione as reproduced in the GU's own note all'art. 6 puts medie imprese under 50 million of
+turnover or 43 million of balance and uses the 10 million for the piccola ceiling; it also dates entry into
+force to 18 October 2024, where ACN says «Dal 16 ottobre 2024 è in vigore». The post states the conclusion,
+cites the circular for it, and sends the reader to the decree for the figures. **Two routes to the circular**:
+`portale.fnomceo.it/wp-content/uploads/2025/03/Copia_DocPrincipale_COM_N_20.pdf` returns HTML with a PDF
+content length, and the same path on a territorial order's site, `odmeo.re.it`, serves the real PDF. An OMCeO
+is a chamber of public law reproducing its own federation's circular, so it is not a blog, but prefer the
+federation's own host if a working shape for it turns up.
+
+**The ACN platform documents are the other half of the post and both read cleanly.** Determinazione del
+Direttore generale **n. 314287 del 20 ottobre 2026**, applicable from 25 October 2026, replaces n. 127437 del
+13 aprile 2026 and carries the registration window in its own article 11; it is at
+`acn.gov.it/portale/documents/d/guest/detacn_piattaforma_314287-2026_signeddg` and reads under
+`pdftotext -layout`. The **Vademecum NIS version 1.0, September 2026** carries the calendar, including the
+14 April communication date and the per-cohort dates for base measures and incident notification; its URL is
+not linkable from search and has to be scraped off the registration page
+(`grep -oE 'href="[^"]*[Vv]ademecum[^"]*"'` on `acn.gov.it/portale/nis/registrazione`). **Its PDF has a
+broken font encoding**: `pdftotext` returns every word with spaces between the characters, so collapse
+`(?<=\w) (?=\w )` before grepping or every search misses. One naming inconsistency between the two ACN
+documents, left as each states it: the determinazione calls the service «Servizio NIS/Dichiarazione», the
+Vademecum calls it «Servizio NIS/Registrazione».
