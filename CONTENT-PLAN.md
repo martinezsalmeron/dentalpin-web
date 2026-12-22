@@ -10256,3 +10256,66 @@ broken font encoding**: `pdftotext` returns every word with spaces between the c
 `(?<=\w) (?=\w )` before grepping or every search misses. One naming inconsistency between the two ACN
 documents, left as each states it: the determinazione calls the service «Servizio NIS/Dichiarazione», the
 Vademecum calls it «Servizio NIS/Registrazione».
+
+**Run note, 22 December 2026, 04:00 UTC, the English FP17 claim-window row.** Queue A spot-checked per the
+15 November paragraph and still dry, and the spot check reproduced the 21 December 11:00 figures exactly, which is
+worth recording because the grep shape has wandered run to run: a `^dentalpin-vs-` prefix count gives es 16, en 21,
+fr 12, pt 19, de 12, it 13, pl 17, pt-br 22, es-mx 20. No vendor has been added to any A-section since the drain, so
+the only condition that restarts the comparison cadence is still unmet and the morning run took Queue B. The three
+rows the 08:00 run of 21 December appended are now all written: accessibilité FR, NIS2 IT, and this one.
+`fp17-claim-submission-rules` is published in `blog/en/` alone, country-locked England, build green on a cache-cleared
+rebuild. Fifteen PRs open (#5, #7, #26, #31, #32, #33, #35, #37, #38, #39, #40, #41, #42, #43, #44), none a target of
+this run; PR #38 is now forty-one days old and its parked row was skipped again on its own 12 November instruction.
+**Queue B is empty again after this row**, so the next empty-queue run adds three.
+
+**The row's negative finding was wrong and the correction is the best thing in the post.** The row said S.I. 2005/3361
+"contains no FP17 or claim-window provision at all". The first half is right and the second is not. **Schedule 3,
+paragraph 38 is a two-month notification duty**: "The contractor shall, within two months of the date upon which" one
+of six listed events happens, "send to NHS England by means of electronic submission" the information in
+sub-paragraph (2). So the deadline *is* statutory; what is not statutory is the penalty, which is the BSA's
+processing rule. A full-text read confirms the rest of the row: **zero occurrences of `FP17`, zero of
+`claim for payment`, and the word `claim` appears once in the whole instrument, as `claimed`**. Any future English
+row touching claims should read paragraph 38 before asserting the duty is non-statutory.
+
+**The row's dating of the 2026 reform was also wrong, and the two instruments are easy to conflate.** The row
+attributed the complex care pathways to **S.I. 2026/265** on 1 April 2026. They are **S.I. 2026/554**, the (No. 2)
+Regulations, in force **23 June 2026**, which inserted regulation 17B and, at reg. 10(11)(a), paragraph 38(4A),
+"This paragraph does not apply to a course of treatment that is a complex care pathway". S.I. 2026/265 came into
+force on 1 April 2026, extends to England and Wales, and inserted regulation 17A (required number of urgent
+treatments); **it did not touch paragraph 38** (reg. 7 contains no paragraph-38 amendment). The existing
+`en/dental-restoration-guarantee-uk` cites 2026/265 for the charge substitution, which is consistent and does not
+need revisiting, but **any English post that credits 2026/265 with the pathways is wrong**.
+
+**The live FP17 guidance is V15.2, September 2026, and the URL in the row is two versions stale.** The row's V15.1
+link 404s, as it predicted. The live document is reached from
+`nhsbsa.nhs.uk/activity-payment-and-pension-services/dental-activity-processing`, whose own link text, title
+attribute and filename **disagree with each other** (link text September 2026, title attribute V15.1 and 20260623,
+filename `Completion_of_form_guidance_FP17_England_20260917_(V15.2).docx`). **Trust the filename.** It is a `.docx`,
+so `zipfile` plus a tag-strip of `word/document.xml` reads it in one call; 1 416 702 bytes, about 35 000 characters of
+text. It confirms the rule survived the reform in its own words, "All forms should be submitted within two months of
+the date of completion", and its introduction says it exists partly to explain "the changes to the FP17 needed to
+support the contract changes from 1 April 2026".
+
+**Four BSA knowledge-base articles carry this subject between them and none of them is dated**, which is why every
+citation gives only the date consulted: KA-01820 (the 2-month rule, disallowed UDAs, the continuing duty to submit,
+the FTR exemption), KA-01814 (the England test "received more than 2 months after the completion date", still
+processed, "zero Units of Dental Activity (UDAs) will be allocated", patient charge still applies, plus the Welsh
+20-working-day year-end rule), KA-01817 (the schedule summary figure next to "General Units Total This Month" and the
+record comment "Activity Units N/A, Late submitted claim."), and KA-01698 (the Compass override, whose **Late
+Submission rule type "will allow UDA's to be allocated to the contract for claims processed over 2 months ago"**).
+All four answer WebFetch. The override is the find a future English claims row should reuse, with its limit stated:
+the page names no eligibility, no grounds, and does not define what "over 2 months ago" is measured from.
+
+**Three things were deliberately left unstated rather than inferred, and the post says so on the page.** Whether an
+FTR or incomplete submission earns UDAs (the BSA publishes the exemption and not its consequences); whether a
+rejected and corrected claim gets extra time (KA-01799 names no limit either way); and whether the deadline runs from
+the date of last visit where a course was never completed (the guidance puts last visit in the field, the BSA puts
+the deadline on the date of completion, and incomplete is out of the rule anyway). The comparison table carries
+"Not stated by the BSA" in three cells for this reason, which is a better table than one that guesses.
+
+**Environment notes.** `legislation.gov.uk` again served everything to plain curl with no user agent and no
+rate-limiting: `/uksi/2005/3361` is 1 121 303 bytes of HTML that a `sed` tag-strip reduces to 348 KB of text, and
+`/uksi/<year>/<n>/contents` and `/regulation/<n>/made` both answered 200 first time. The 20 December finding holds
+and the older rate-limit warning still does not reproduce. A whole-instrument fetch plus a Python regex scan is the
+cheap route for a negative finding: it settled `FP17`, `claim for payment` and every `two months` occurrence in one
+call, where article-by-article fetching would have taken a dozen. **Légifrance was not touched this run.**
