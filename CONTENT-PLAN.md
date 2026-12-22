@@ -10384,3 +10384,25 @@ that worked**, serving Anexo III of LC 214/2025 as readable HTML. **`gov.br/rece
 the CBS cartilha has a text layer. GOV.UK answered WebFetch on both Making Tax Digital guidance pages and prints its own
 «last updated» date, which is the dating mechanism that page family gives you. **`prociv.gov.pt` could not be read**: its
 media PDFs answer 200 with a 244-byte HTML body and one connection was closed by the egress proxy mid-exchange.
+
+**Checked on 22 December 2026, writing the Brazilian CBS row, and the premise of the row moved under it between the
+08:00 run that added it and the 11:00 run that wrote it.** The row was built on the Receita cartilha updated 16 December,
+which puts the start of CBS collection at 1 January 2027. On 19 December the AGU filed a judicial acordo and on 21
+December Dias Toffoli homologated it, setting **1º de março de 2027** as the start, with «eficácia imediata, alcance
+nacional e efeitos vinculantes», pending referendum by the Plenary in ADIs 8.053 and 8.071. **Any Brazilian tax row
+written from here on has to check that referendum before quoting a date**, and the lesson generalises: a row whose
+subject is a dated statutory change can go stale inside three hours, so re-verify the date itself, not only the detail
+under it. Four source mechanics worth keeping. **`noticias.stf.jus.br` and `portal.stf.jus.br` return 403** to WebFetch
+and to plain curl, so the STF's own pages are not a route from here; the AGU (`gov.br/agu`) and the Ministério da Fazenda
+nota conjunta carry the decision verbatim and are official bodies, not legal publishers. **Planalto refused LC 214/2025
+again** with an empty reply to curl, a fourth act confirming the 14 November note. **The full article text of LC 214/2025
+is at `legis.senado.leg.br/norma/40180341/publicacao/40181429`**, 1.36 MB of HTML that strips to 652 KB of text and holds
+every article; the annexes sit at their own publicação ids, Anexo III at 40180900. That is the piece the 08:00 run did
+not have, and it is what let this run read arts. 21, 26, 41, 47, 127, 128, 130 and 347 verbatim instead of trusting the
+cartilha's article references, which matters because **the cartilha cites art. 128 for the health reduction and the
+operative article is art. 130**, the one that ties the 60 % to Anexo III. **The two Receita PDFs that answer plain curl**
+are the CBS cartilha and, for the Simples, `www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/` which serves
+the CGSN Secretaria-Executiva manuals with real text layers; the CGSN resolutions themselves are only on
+`normasinternet2`, an Angular SPA whose `DownloadAtoHtml` API returns 403, so the manual is the route to a CGSN deadline.
+**Anexo XI of Resolução CGSN nº 140/2018 is worth grepping rather than reasoning about**: `www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/anexo_xi.pdf` is the list of occupations permitted to the MEI, and the absence of a
+profession from it is a verifiable negative, which is how this run established that a dentist cannot be MEI.
