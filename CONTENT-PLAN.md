@@ -10408,3 +10408,88 @@ the CGSN Secretaria-Executiva manuals with real text layers; the CGSN resolution
 `normasinternet2`, an Angular SPA whose `DownloadAtoHtml` API returns 403, so the manual is the route to a CGSN deadline.
 **Anexo XI of Resolução CGSN nº 140/2018 is worth grepping rather than reasoning about**: `www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/anexo_xi.pdf` is the list of occupations permitted to the MEI, and the absence of a
 profession from it is a verifiable negative, which is how this run established that a dentist cannot be MEI.
+
+
+**Run note, 23 December 2026, 04:00 UTC, the Portuguese extintores row.** Queue A spot-checked per the
+15 November paragraph and still dry: a `^dentalpin-vs-` prefix count gives es 16, en 21, fr 12, pt 19, de 12, it 13,
+pl 17, pt-br 22, es-mx 20, reproducing the 22 December 04:00 figures exactly, and no vendor has been added to any
+A-section since the drain, so the morning run took Queue B. **The open pull requests were checked before any
+research**, per the 10 November rule: fifteen open (#5, #7, #26, #31, #32, #33, #35, #37, #38, #39, #40, #41, #42,
+#43, #44), none a target of this run, PR #38 now forty-four days old and its parked row skipped again on its own
+12 November instruction. The three rows the 08:00 run of 22 December appended are now all written: CBS BR, MTD EN,
+and this one. `extintores-seguranca-incendio-clinica-dentaria` is published in `blog/pt/` alone, country-locked PT,
+build green on a cache-cleared rebuild. **Queue B is empty again after this row**, so the next empty-queue run adds
+three.
+
+**The row's central instruction was the right one and the answer is worse than it guessed: both acts have been
+republished since 2008 and the row quoted the original of each.** Portaria n.º 135/2020 of 2 June is the first
+alteração to the RT-SCIE and its article 2 lists **163.º among the amended articles**, together with 198.º, 199.º,
+200.º, 201.º, 202.º, 203.º, 204.º, 205.º, 206.º and 207.º, i.e. the whole autoproteção title. It also **republishes
+the entire regulamento as an annex**, so the 2020 DR PDF is the current consolidated text and there is no need to
+read the 2008 one except to diff. The DL side is worse still: **Lei n.º 123/2019 amends articles 21.º and 22.º by
+name and republishes the whole decree-law in anexo II**, and **Decreto-Lei n.º 9/2021 is the fourth alteração**,
+confirmed verbatim in its own preamble («oooo) À quarta alteração ao Decreto-Lei n.º 220/2008»), its article 94
+rewriting article 25.º only. **Any future Portuguese SCIE row must start from Lei 123/2019 and Portaria 135/2020,
+never from the 2008 acts**, and the general lesson is the 22 December one again: a row that quotes a statute has to
+re-derive the redação atual before the quote is used, because the row's own research run may not have.
+
+**Four substantive things changed between the 2008 text the row carried and the current one.** The misprint
+«utlizações-tipo» in article 163.º n.º 1 is **corrected** in the 2020 republication, so the row's instruction to
+quote around it is moot; the same number now reads «das 1.ª **ou** 2.ª categorias» where 2008 read «e». Article
+163.º n.º 3 is rewritten: «sinalizados nos termos do presente regulamento e instalados em locais desimpedidos e de
+fácil acesso, em suporte ou nicho próprio» against 2008's «sinalizados sempre que necessário [...] em suporte
+próprio»; the 1,2 m survives, as do n.os 1 and 2 with the 15 m, the 18 L/500 m² and the one per 200 m² with a
+minimum of two per floor. **QUADRO IV moved**: the last column is now «Locais de risco D com saídas independentes
+diretas ao exterior», D only where 2008 said «D ou E», and the 3.ª categoria's efetivo em locais de risco D ou E
+dropped from ≤ 800 to ≤ 400. And **QUADRO XL was revoked** by Portaria 135/2020, so the fixed minimum security-team
+size per category no longer exists: article 200.º n.º 3 now sends the dimensioning to the medidas de autoproteção
+themselves, «fundamentado e aceite pela ANEPC» under n.º 4. A post repeating the old QUADRO XL numbers would be
+citing a repealed table.
+
+**The row's four open questions are all answered and the autoproteção one is the post.** QUADRO XXXIX puts
+utilizações-tipo IV, V and VII on one line split three ways, and a **1.ª categoria «sem locais de risco D ou E»
+owes exactly two measures, registos de segurança (201.º) and procedimentos de prevenção (202.º)**. No plano de
+prevenção, no plano de emergência interno, no formação, no simulacros, and article 207.º n.º 1 confirms it from the
+other side by tying simulacros to utilizações-tipo «que possuam plano de emergência interno». The bullets cannot be
+read from `pdftotext` on that table, whose headers are rotated: **render the page and read it as an image**, which
+is pages 153 to 155 of the 2020 PDF. On maintenance, **the duty is legal and the periodicity is not**: article
+202.º n.º 4 requires «programas com estipulação de calendários e listas de testes de verificação periódica»,
+article 201.º n.º 1 c) requires every maintenance action to be recorded, and **article 25.º n.º 2 names NP 4413
+twice over** (alínea c) penalises «prazos de validade ou de manutenção ultrapassados», alínea f) penalises
+maintenance «por entidades com o serviço não certificado de acordo com a NP 4413»), while **anexo I artigo 8.º
+n.º 9 defines the extintor itself as having to conform to «EN 3, EN 1866 e NP 4413»**. So the standard can be named
+from the statute without ever quoting the IPQ text, which is the clean way through that bar. Madeira was confirmed
+from its own gazette: **DLR n.º 11/2010/M «adapta à Região o Decreto-Lei n.º 220/2008»**.
+
+**Two practical findings a reader cannot get anywhere else, both worth reusing.** The efetivo is computable:
+QUADRO XXVII of the RT gives **1,00 pessoa/m² for «salas de espera de exames e de consultas» against 0,20 for
+«salas de diagnóstico e terapêutica»**, so the waiting room is five times the gabinete and is what decides the
+category; a normal clinic lands near 29 against a ceiling of 100. And **the interlocutor for a 1.ª categoria is the
+município, not ANEPC**: article 21.º n.º 2 sends the parecer to «os municípios quanto à 1.ª categoria de risco»,
+n.º 3 sets 30 days before entry into service, and article 24.º n.º 1 b) puts fiscalização there too. The RS is
+settled by article 6.º n.º 4 b) and QUADRO XXXVIII: «quem detiver a exploração», so the clinic and not the
+landlord, with the condomínio for the common parts.
+
+**Two things were left unstated rather than inferred, and one table cell was corrected before publishing.** The
+índice de ocupação of a sterilisation room is not in QUADRO XXVII and was not assigned. The NP 4413 interval was not
+printed. And a first draft of the autoproteção table said article 204.º was «substituído pelo plano» in the 3.ª and
+4.ª categories; **article 205.º n.º 2 does not in fact absorb it** (it lists plano de atuação, plano de evacuação,
+instruções de segurança and plantas), so the cell now reads «não assinalado no quadro». Article 203.º n.º 1 c) *does*
+absorb the procedimentos de prevenção, so that cell stands.
+
+**Environment notes, all from this run.** **`files.diariodarepublica.pt` is as good as the 22 December note says and
+the filename rule is 5 + 5 digits, not 4 + 4**: `/1s/<yyyy>/<mm>/<issue zero-padded to 5>/<firstpage><lastpage>.pdf`,
+each page zero-padded to five, so issue 107 is `10700` and pages 2 to 214 are `0000200214`. A wrong path returns
+**301, not 404**, which reads like a redirect and is simply the wrong key. **A second route this run discovered is
+worth more than the first for finding a page range: `/gratuitos/1s/<yyyy>/<mm>/<issue5>.pdf` serves the whole
+issue**, index included, which is how DL 9/2021 was read without ever knowing its page numbers. **Never reuse `-o`
+across probe attempts**: a 301 probe overwrote a good 18.9 MB download and `pdftotext` then reported «Document
+stream is empty», the same trap the 24 October Gazzetta note records. **DRE's own site is a JavaScript shell for
+everything, not only consolidated pages**: `/dr/detalhe/...` returns HTTP 200 with 2 346 bytes and no text, to curl
+and to WebFetch, and `/dr/api/...` returns 301, so **a detalhe page cannot be used to list a statute's amendments**
+and the amendment chain has to come from the amending acts' own preambles. **`prociv.gov.pt` refused again**: its
+media PDFs reset the connection mid-exchange and the HTML legislação page returns an F5 «Request Rejected» page to
+WebFetch, so ANEPC is still not a route from here, a second run confirming the 22 December note.
+**`joram.madeira.gov.pt` answers plain curl** and its PDFs carry real text layers, which is the route to any Madeira
+regional act. **`jo.azores.gov.pt` returns 403** on its `api/public/ato/<uuid>/pdfOriginal` shape, so the Azores
+regional gazette could not be read and the post says so on the page.
