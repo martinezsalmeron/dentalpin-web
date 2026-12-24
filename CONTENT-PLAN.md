@@ -4984,6 +4984,67 @@ first half and the second half held nothing on it.
 the 225 000 € for a legal person and the administrative closure it lists belong to the non-accessible-ERP regime. The
 post therefore does not threaten a fine for the register alone, which is what most commercial pages on this subject do.
 
+**The 16:00 run of 24 December 2026 wrote the Portuguese premises-accessibility row and the four open questions are
+answered.** A clínica dentária is unambiguously in scope: **art. 2.º n.º 2 alínea d) names «clínicas, postos médicos em
+geral» and «consultórios médicos»** by hand, with no area or chair threshold, unlike alínea q) which puts commercial
+premises in only above 150 m². The trigger is works under prior control: art. 3.º n.º 1, in the DL 136/2014 redação,
+catches «os pedidos de licenciamento e de autorização de utilização e a apresentação de comunicação prévia relativos a
+obras de construção, alteração, ampliação, reconstrução e urbanização», which is also how a change of use with works is
+caught. The derogation regime is art. 10.º with three closed grounds, and its n.º 7 publishes the justification on the
+município's website for private buildings. Enforcement and cost land on the same body twice: **art. 12.º alínea c) and
+art. 21.º alínea c) both give the câmara municipal the private-sector duties**, with coimas of 250 to 3740,98 € for a
+natural person and 500 to 44 891,81 € for a legal one (art. 18.º), plus the art. 19.º accessory sanctions including
+closure.
+
+**The row's amendment warning was right and understated: the act has been amended five times, not four.** The note said
+DRE records a data da última alteração of 2024-01-08 and that at least one act after 2019 was implied. It is **Lei n.º
+44/2026, de 10 de agosto, the fifth alteração**, in force 11 August 2026, and no commercial page on this subject carries
+it yet. Rebuilt article by article from each amending act's own DR text, the chain is: **136/2014** rewrites art. 3.º
+(plano de acessibilidades, and the new n.º 2 waiving prior municipal appraisal against a técnico's termo de
+responsabilidade); **125/2017** rewrites arts. 4.º, 10.º, 12.º, 21.º and 22.º, moving the extinct DGEMN's competences to
+the INR, I. P.; **95/2019** adds art. 9.º-A, «Intervenção em edifícios de habitação existentes», housing only;
+**10/2024** does nothing but revoke n.os 1 and 2 of annex point 3.3.4, which is the bathroom fixtures of a dwelling;
+**Lei 44/2026** adds an alínea d) to arts. 12.º and 21.º for the Inspeção-Geral da Educação e Ciência over higher
+education. **So every article that decides a clinic's position (2.º, 6.º, 9.º, 16.º, 18.º, 19.º) is still the original
+2006 text**, which is a cleaner and more useful statement than «na sua redação atual» and is worth reusing.
+
+**`files.diariodarepublica.pt` answered plain curl for every act asked of it, and all of them have a real text layer.**
+The 2006 whole-issue PDF (`gratuitos/1s/2006/08/15200.pdf`, 1 435 053 bytes, 80 pages) behaved exactly as the 23
+December note predicted. **The mechanic worth keeping is column extraction**: the DR 1.ª série is two-column, so
+`pdftotext -layout` interleaves the columns and silently scrambles any table of figures. `pdftotext -layout -f N -l N -x
+0 -W 293 -H 833` and again with `-x 292` on a 585 pt page reads one column at a time and is the only way the annex's
+cotas come out trustworthy. The acts fetched this run: `gratuitos/1s/2014/09/17300.pdf` (136/2014), `1s/2017/10/19200/0559205594.pdf` (125/2017), `1s/2019/07/13600/0003500045.pdf` (95/2019),
+`1s/2024/01/00500/0000500052.pdf` (10/2024), `1s/2026/08/15300/0000700019.pdf` (Lei 44/2026),
+`1s/2008/03/05000/0154301553.pdf` (Portaria 232/2008) and `gratuitos/1s/2025/10/19200.pdf` (Portaria 331/2025/1).
+**DRE's consolidated pages were not retried**: the 22 and 23 December finding holds and the reconstruction route is
+cheaper anyway.
+
+**Two traps found that would each have produced a wrong sentence.** The first: **the annex gives entrance doors 0,87 m
+(point 2.2.3) and interior doors 0,77 m (point 4.9.1)**, and every commercial list that circulates applies one figure to
+both. The second is a sourcing trap in the DR issue of 6 October 2025, which carries several portarias at once: a grep
+for «mobilidade condicionada» hits an **ANEXO I belonging to a different tipologia** (unidades de medicina física e de
+reabilitação) 4 200 lines before Portaria 331/2025/1's own body begins at line 5103, whose dental ANEXO I is at line
+5191. **Check which act an annex belongs to before quoting it**, because in that issue the near-identical row sits under
+the wrong portaria.
+
+**The row's check on `licenciamento-clinica-dentaria-ers` comes back clean and no correction run is needed.** That post
+cites **Portaria n.º 99/2024/1 and both its 2025 alterações** (163/2025/1 and 331/2025/1), not the superseded Portaria
+268/2010, and its anexo i reading is confirmed: the dental ANEXO I row «Instalação sanitária de público» carries the
+observation «Adaptada a pessoas com mobilidade condicionada».
+
+**One finding to fold into any future Portuguese urbanístico row: DL 163/2006 still points at a portaria revoked in
+2008.** Art. 3.º n.º 1 instructs the plano de acessibilidades «nos termos regulamentados na Portaria n.º 1110/2001», and
+Portaria n.º 232/2008 revoked that text expressly while taking over the instruction elements and listing the plano among
+them. None of the five alterações fixed the cross-reference. **A second negative worth keeping: DL n.º 108/2026, de 29
+de maio**, the 2026 revision of the licensing regime, **does not touch this decree at all**: zero occurrences of both
+`163/2006` and `acessibilidade` across its 9 476 extracted lines, which is the evidence for saying the accessibility
+regime survived the SIMPLEX reform unchanged.
+
+**One thing stated as unverifiable rather than guessed.** DL 136/2014 republishes only n.os 1 and 2 of art. 3.º in full
+and marks the rest with reticências, so the renumbering of the later numbers cannot be settled without the consolidated
+text. The post therefore cites the licence-refusal rule from **art. 6.º**, untouched since 2006, instead of from art.
+3.º, and says so in its own «o que não foi possível verificar» section.
+
 ## Where the routine publishes and flags
 
 Nothing in this list stops a publish. The post goes to main like any
