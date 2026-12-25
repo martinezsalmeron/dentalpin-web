@@ -5232,6 +5232,62 @@ twenty-one comparison slots a week are producing no comparisons, every one of th
 needed more than a dozen subject sweeps to find three holes. Either Queue A gets an extension schedule of its own, or three of the four
 daily runs are re-pointed at Queue B and this file says so.
 
+**The 16:00 run of 25 December 2026 took Queue B, per the hour rule, and wrote
+`de/abrechnungspruefung-kzv-zahnarztpraxis`**, the first of the three rows the 11:00 run of the same day added. The other
+two, the seven-locale practice-closure row and the English overseas-dentist row, are the next two targets and neither has
+a file in any directory yet. **PR #38 was checked first and is still open at forty-six days**, so the
+`harmonizacao-orofacial-dentista` row was skipped again on its own 12 November instruction rather than taken a fourth time.
+
+**The BMV-Z route the row recorded is confirmed and is now the German primary source of record.** `www.kzbv.de` served
+`wp-content/uploads/bmv-z-2026-04-01_gesamtausgabe.pdf` at 10 181 662 bytes to plain curl, first try, and every one of the
+twenty-three quoted strings in the published post was verified mechanically against its `pdftotext -layout` output rather
+than by eye. The statute side is unchanged and the post says so instead of pretending otherwise: `gesetze-im-internet.de`
+reset the connection to curl and answered **503 to WebFetch** on `sgb_5/__106d.html`, a third consecutive day, so **no
+consolidated § 106d SGB V was quoted at all** and the post cites the vertragliche duty instead, which is what binds a
+Vertragszahnarzt anyway.
+
+**Two corrections to what the row recorded, both found by reading the article rather than the note.** Anlage 17 § 2 Abs. 6's
+two-year Ausschlussfrist carries a proviso the row's quote dropped: it applies only «soweit keine
+Vertrauensausschlusstatbestände nach § 45 Abs. 2 Satz 3 i.V.m. Abs. 4 Satz 1 SGB X vorliegen», which is the half a practice
+would most want to know. And **Anlage 17 § 2 Abs. 2's five Prüfanlässe are introduced with «insbesondere»**, so they are not
+an abschließende list; a first draft of the post said they were. Read the lead-in of a list, not only its items.
+
+**Both of the row's open questions are now settled, and the answer to the first is that there is no public answer.** The
+zahnärztliche Richtlinien nach § 106d Abs. 6 SGB V that § 24 Abs. 2 and § 27 BMV-Z bind the practice to are **not publicly
+findable**, on `kzbv.de` or on `gkv-spitzenverband.de`, and the BMV-Z does not reproduce their content. The document a
+search returns under that title, `gkv-spitzenverband.de/media/dokumente/krankenversicherung_1/aerztliche_versorgung/richtlinien_und_vertraege/2020-06-09_106d_Abrechnungspruefungs-RL_Lesefassung.pdf`
+(Stand 20.05.2020, 76 598 bytes), is the **KBV's** and a mechanical grep of its text for `zahnärzt|KZBV|KZV` returns zero
+hits, so it governs Vertragsärzte and must never be cited for a dental row. That negative finding is now a section of the
+post, because a reader googling the term lands on exactly that file. The Bagatellgrenze is the **4. Vertreterversammlung of
+the KZBV, 5 and 6 June 2024 in Frankfurt am Main**, asking the Vorstand to press the legislator for one «auf gesetzlicher
+Ebene»; it is the profession's own position and not law, and the post dates it as such.
+
+**Three route facts worth keeping.** The KZBV's old `kzbv.de/<slug>.<id>.de.html` URL shape **404s** (both
+`richtlinien-nach-106d-sgb-v.1346.de.html` and `einfuehrung-einer-bagatellgrenze-im-rahmen-der.1865.de.html` did) while the
+host answers 200, so a 404 there is a moved page rather than a missing one: the live shape is
+`kzbv.de/vertreterversammlung/<long-slug>/`. **`gkv-spitzenverband.de` failed its first curl with the agent proxy's
+`ws_closed_mid_exchange` and then served the same URL unchanged on retry**, so retry that host once before recording it as
+blocked. And a search summary this run offered the BMV-Z's **Anlage 11b Stichprobenprüfung and its 10 % figure as if they
+bounded a practice's Abrechnungsprüfung**; they are about the GFinV Pauschalen between the GKV-Spitzenverband and a KZV and
+say nothing about a Praxis, so the figure was left out.
+
+**Four BMV-Z provisions the row did not name carried most of the post, and a future German Abrechnung row should start from
+them.** § 23 Abs. 2 makes the Abrechnung the dentist's own declaration that the Leistungen were «persönlich erbracht» and that
+the Abrechnung «sachlich richtig ist», which is the anchor the whole Richtigstellung hangs on; **§ 23 Abs. 9 is the source
+for «paid first, recovered afterwards»** that the row asked for in prose, since it puts the Honorarbescheid «unter dem
+Vorbehalt rechtswirksamer Prüfungen» and calls the payments «aufrechnungsfähige und ggf. rückzahlungspflichtige
+Vorschüsse»; **§ 8 Abs. 3 is the documentation half**, requiring Befunde, Behandlungsmaßnahmen, veranlasste Leistungen and
+the Tag der Behandlung «mit Zahnbezug fortlaufend», permitting electronic form, setting ten years from the end of the year
+of billing and, in Satz 4, requiring that electronic records «innerhalb der Aufbewahrungsfrist in geeigneter Form verfügbar
+gemacht werden können»; and § 23 Abs. 5 closes the correction window at the moment the KZV forwards the Abrechnung. § 23
+Abs. 7, § 23 Abs. 10, § 24 Abs. 6 Satz 5 and § 29 filled the rest.
+
+**One mechanical note for the quote-verification pass, which the 25 December 08:00 run also had to fix.** The BMV-Z PDF
+breaks words across lines with a hyphen and indents the continuation, so stripping `-\n` alone leaves
+`gebührenord nungsmäßig` and a correct quote reads as a failure: strip `-\n\s*`. It also prints Satz numbers as inline
+digits before a capitalised word, so drop a lone digit sitting between a space or full stop and a capital. With both fixes
+thirteen false failures became zero.
+
 ## Where the routine publishes and flags
 
 Nothing in this list stops a publish. The post goes to main like any
