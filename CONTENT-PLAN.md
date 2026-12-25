@@ -5045,6 +5045,54 @@ and marks the rest with reticências, so the renumbering of the later numbers ca
 text. The post therefore cites the licence-refusal rule from **art. 6.º**, untouched since 2006, instead of from art.
 3.º, and says so in its own «o que não foi possível verificar» section.
 
+**The 04:00 run of 25 December 2026 took Queue B, per the hour rule, and wrote `en/wheelchair-access-dental-practice`.**
+Queue A was spot-checked rather than audited: **no vendor has been added to any A-section since the 15 November drain**,
+which is still the only condition that restarts the comparison cadence. A `vs-`-prefix grep per directory came to `es` 17,
+`en` 21, `fr` 13, `pt` 20, `de` 12, `it` 14, `pl` 17, `pt-br` 23, `es-mx` 21; the grep is narrower again than the
+28 November one, so **the figures are not comparable run to run and only the condition matters**. **The open pull requests
+were checked before any research**, per the 10 November rule: sixteen are open, none a target of this run, and **PR #38 is
+now forty-six days old** with its blocker unchanged, so the parked `harmonizacao-orofacial-dentista` row was skipped on its
+own 12 November instruction. **Queue B parsed to 323 data rows with three holes**: the parked row, this row and
+`es/paciente-graba-la-consulta-dental`, which is now the next target.
+
+**The parse guard from 28 November held, and the positional fallback produced twenty false positives this run.** Reading
+the slug cell with the `` `slug` in `blog/xx/` `` regex is right for the country-locked rows; the fallback assigns a
+country-locked slug to `es` and so reports every one of them as missing. **Check a positional miss against the filesystem
+by filename before believing it**, which was one `ls */<slug>.md` for thirty candidates and settled all of them at once.
+
+**Both of the row's open questions are settled, and the answer to the planning one is inside the Equality Act rather than
+in planning law.** Schedule 21 is the provision a premises-accessibility post in any UK market needs and the row did not
+name it: **para 2(2)** makes it «always reasonable» to have to take steps to obtain a required consent and «never
+reasonable» to have to alter before consent is obtained, so a consent regime bounds the timing and not the duty; **para
+2(4)** excludes applying to a court or tribunal from those steps; **para 3(3)** rewrites a tenancy so the landlord may not
+withhold consent unreasonably, and **para 3(4) is the operative sentence for a rented practice**, because any constraint
+from the tenancy «must be ignored unless A has applied to the landlord in writing». **Para 4** then gives the county court
+the power to authorise the work. On listed buildings the honest statement is the negative: **LBCA 1990 s. 7 contains no
+disability exception and the Equality Act no exemption for listed premises**, so the listing decides what you apply for,
+not what is reasonable. **TCPA 1990 s. 55(2)(a)** is what answers «do I need planning permission for a ramp», and the
+**GPDO (England) 2015 Schedule 2 has no class relating to disabled access at all** (2 549 814 bytes fetched whole and
+grepped; the single `disabled` hit is in the Part 16 telecoms class, on Inclusive Mobility). **HTM and HBN were left out as
+the row predicted**: they are NHS estate standards and bear on commissioned premises, not on the general duty.
+
+**Two findings generalise to any UK post and neither is in this file yet.** First, **Schedule 2 para 2(2) is the
+anticipatory duty** and it is the single thing a practice most often gets wrong, so it belongs in the first hundred words
+of any access post, not in a later section. Second, **the regimes split three ways across Great Britain while the duty does
+not**: Approved Document M volume 2 is marked «For use in England» on its own cover, **Wales publishes its own Approved
+Document M** (gov.wales, last updated 20 March 2025) and **Scotland has no Approved Document M at all**, only the Building
+standards technical handbook whose mandatory standard 4.1 carries the requirement. A UK post that cites the English
+Approved Document alone is wrong for two of the three nations.
+
+**Environment notes, all from this run.** The route worth keeping for UK law is
+`legislation.gov.uk/<path>/data.xht?view=snippet&wrap=true` to **plain curl**, which returns the provision's real text with
+its amendment annotations and needs only tag-stripping: Schedule 2 came back in 24 490 bytes. **`www.equalityhumanrights.com`
+returned 403 again** on 25 December, so the EHRC statutory Code of Practice still has no route from here and was not cited.
+**Approved Document M volume 2 is a text PDF, not a scan**, unlike the Gazzetta supplemento the 23 December run had to
+render: 1 471 989 bytes, `pdftotext -layout` yields 264 276 characters, and the figures are greppable
+(`gradient`, `threshold`, `opening force`). **gov.scot handbook URLs are edition-pathed**, so a guessed
+`.../building-standards-technical-handbook-april-2026-non-domestic/...` is a 404 while the 2022 path is 200; find the
+current edition from the handbook index rather than by constructing the year.
+
+
 ## Where the routine publishes and flags
 
 Nothing in this list stops a publish. The post goes to main like any
