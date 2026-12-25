@@ -5092,6 +5092,87 @@ render: 1 471 989 bytes, `pdftotext -layout` yields 264 276 characters, and the 
 `.../building-standards-technical-handbook-april-2026-non-domestic/...` is a 404 while the 2022 path is 200; find the
 current edition from the handbook index rather than by constructing the year.
 
+**The 08:00 run of 25 December 2026 took Queue B, per the hour rule, and wrote `es/paciente-graba-la-consulta-dental`**,
+the third of the three holes the 04:00 run counted and the row it named as next. Queue A was spot-checked rather than
+audited, per the 15 November paragraph: **no vendor has been added to any A-section since the drain** and A9 is still
+empty, which remains the only condition that restarts the comparison cadence. A `-vs-` count per directory came to `es` 16,
+`en` 22, `fr` 12, `pt` 19, `de` 12, `it` 13, `pl` 17, `pt-br` 22, `es-mx` 20; the regex is narrower than the 04:00 run's,
+so as that run already warned, **the figures are not comparable between runs and only the condition is**. **The open pull
+requests were checked before any research**, per the 10 November rule: sixteen open (#5, #7, #26, #31, #32, #33, #35, #37,
+#38, #39, #40, #41, #42, #43, #44, #45), none holding this row, #45 still parked on `acessibilidade-clinica-dentaria`, and
+**PR #38 now forty-six days old** with its `harmonizacao-orofacial-dentista` row skipped again on its own 12 November
+instruction.
+
+**The row's precondition was met and it was worth the call it cost.** STC 114/1984 was quoted from the Tribunal's own
+buscador (`hj.tribunalconstitucional.es/es/Resolucion/Show/367`, HTTP 200 first try, 84 056 bytes) and not inferred from
+art. 197. The sentence the post is built on is in FJ 7: «quien graba una conversación de otros atenta ... por el contrario,
+quien graba una conversación con otro no incurre, por este solo hecho, en conducta contraria al precepto constitucional
+citado», with the Court's own reason alongside it, that art. 18.3 «se dirige inequívocamente a garantizar su
+impenetrabilidad por terceros ... ajenos a la comunicación misma». The resolution's own page gives the amparo as **núm.
+167/1984**, which is the BOE's number and not the 167/1983 that surfaces elsewhere; the post cites the sentencia, the BOE
+reference and the ECLI and sidesteps the discrepancy.
+
+**The row's reading of art. 197 was right about the two decisive phrases and short by one apartado, and the one it missed
+is the one a clinic actually needs.** Apartado 1 and apartado 3 are as the row recorded them. **Apartado 7 is the provision
+that describes the clinic's case and appears in none of the barred sources**: prisión de tres meses a un año or multa de
+seis a doce meses for whoever, without the affected person's authorisation, difunda «imágenes o grabaciones audiovisuales
+de aquélla que hubiera obtenido con su anuencia en un domicilio o en cualquier otro lugar fuera del alcance de la mirada de
+terceros, cuando la divulgación menoscabe gravemente la intimidad personal de esa persona». That is the consented recording
+later published, which is the fact pattern, and it carries its own element of place. **Art. 201 turned out to matter as much
+as the tipo**: apartado 1 requires «denuncia de la persona agraviada o de su representante legal», so the clinic as a
+sociedad cannot start it, and apartado 3 lets the perdón del ofendido extinguish the action.
+
+**The strongest section is the one that says the RGPD is not the instrument, and it is sourced from the Regulation itself.**
+Art. 2.2.c) excludes treatment «efectuado por una persona física en el ejercicio de actividades exclusivamente personales o
+domésticas», and **considerando 18 cuts against the intuitive reading** by counting «la actividad en las redes sociales y la
+actividad en línea realizada en el contexto de las citadas actividades» among them, the test being «sin conexión alguna con
+una actividad profesional o comercial». So the advice that fills the first results page, telling the clinic to warn the
+patient about the RGPD, is the move that loses the argument. A future post in any market should check this before reaching
+for data protection against a private individual.
+
+**Three statements were rewritten at the re-read stage, and the reason generalises.** Each asserted how a statutory term
+applies rather than what the source says: that a closed gabinete *is* a place «fuera del alcance de la mirada de terceros»,
+that the agraviada *is* the dentist, and that answering publicly with clinical data *is* vetoed. All three are now framed as
+the element that has to be established, the consequence of the right being personal, and the profession's own code
+respectively. **The deontological code is cited as the profession's instrument and never as law**, per the row: art. 29
+defines the secret as «todo aquello que éste haya podido conocer, oír, ver, o comprender en su ejercicio», and **art. 32 is
+the useful half nobody publishes**, because 32.3 contemplates the dentist «injustamente perjudicado» by keeping it and 32.6
+sends a doubtful case to the comisión deontológica, both bounded by the chapeau's «con prudencia y discreción» and «en sus
+justos y restringidos límites».
+
+**The operational half was built on an absence that was checked mechanically rather than assumed.** **Ley 41/2002 mentions
+recordings nowhere**: zero hits for `grabac`, `grabar`, `grabad` and `videograb` across the whole consolidated text, and
+art. 15's minimum content list does not include them. So the post reasons from the criterion instead, art. 15.1's
+«información que se considere trascendental para el conocimiento veraz y actualizado del estado de salud del paciente», and
+lands on the split worth reusing: the assistential facts go in the historia clínica, the incident goes in a record of its
+own, and mixing them costs both, because the patient can ask for a copy of the first.
+
+**One row instruction could not be followed.** The APDCAT dictamen the row flagged at `apdcat.gencat.cat/.../ca_949.pdf`
+**could not be located**: the authority's own filenames are of the shape `ca_cns_<year>_<nnn>.pdf` and a search of its
+resolution finder returned nothing matching CNS 949 or a consultation recording, so `ca_949.pdf` looks like a misreading of
+that shape. It is not cited, and nothing in the post rests on it. **A future row that names a document by a reconstructed
+filename should record the finder's reference instead**, because the filename alone is not enough to get back to it.
+
+**Environment notes, all from this run.** **`www.boe.es/buscar/act.php` cannot serve the Código Penal from this container**:
+the 2.9 MB consolidated text was reset by the proxy on six consecutive attempts (`ws_closed_mid_exchange`), while LO 1/1982
+(105 KB) and Ley 41/2002 (195 KB) came down first try on the same shape, so the failure is size and not the host. **The
+route that works is the BOE open-data API**, `/datosabiertos/api/legislacion-consolidada/id/<id>/texto/bloque/<bloque>`,
+which serves one article at a time, and two mechanics make it usable: **it needs `--http1.1`**, because HTTP/2 through the
+proxy reset every attempt, and **`texto/indice` accepts `Accept: application/json` while `texto/bloque/...` does not** and
+answers `400 No soportado ningún mime type de la cabecera Accept`; `application/xml` serves both. A block returns **every
+historical version concatenated**, so splitting on `<version ` and taking the last is required, or the post quotes a
+superseded redaction. **`eur-lex.europa.eu` answers 202 with an empty body** to curl and to WebFetch on the CELEX HTML
+shape, three attempts, so it is not a route for the RGPD from here; **the BOE's own DOUE mirror is**, at
+`boe.es/doue/2016/119/L00001-00088.pdf`, 1 024 768 bytes with a clean text layer. One trap in it: **recital 18 is split
+across a page boundary by two footnotes and a running header**, so a verbatim grep of a phrase spanning that break fails
+although the quote is correct.
+
+**Verification note, a second run confirming the 24 December one.** Quoted passages were checked mechanically against the
+fetched texts, and the extractor itself needed two fixes before its output meant anything: it has to **strip the frontmatter
+first**, because the quoted `title` and `description` shift every pair after them, and it must **not impose a minimum quote
+length**, because a short quote (`"de otro"`, seven characters) is skipped and its closing mark is then read as an opening,
+inverting the rest. Twenty-eight passages, one flagged, and that one was the DOUE page break above.
+
 
 ## Where the routine publishes and flags
 
