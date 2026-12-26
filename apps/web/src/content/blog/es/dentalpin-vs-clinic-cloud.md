@@ -2,7 +2,7 @@
 title: "Dentalpin frente a Clinic Cloud: qué trae cada plan y dónde viven tus datos"
 description: "Comparativa entre Clinic Cloud, del grupo Doctoralia y con tarifa completa publicada, y Dentalpin, open source y autoalojable. Con cifras, fuentes y fechas."
 pubDate: 2026-08-14
-updatedDate: 2026-09-12
+updatedDate: 2026-12-26
 tags: [comparativa, clinic-cloud, software-dental]
 ---
 
@@ -62,8 +62,8 @@ Por una vez hay cifras a los dos lados, así que conviene ponerlas ordenadas. Es
 Tres cosas más de su misma tabla, porque cambian la cuenta:
 
 1. **Las agendas extra se pagan.** El tooltip de esa fila dice "+10 EUR/ agenda extra hasta alcanzar el límite de cada plan". Mini tiene el límite en una agenda, Pro en cinco, y Max y Enterprise lo tienen abierto.
-2. **El asistente de IA es una suscripción aparte.** Noa Notes se anuncia a "20€ al mes + IVA (1 usuario)". El selector de la propia página de tarifas pone el plan Mini con Noa en 49 €, el Pro con tres licencias en 79 € y el Max con tres licencias en 109 €.
-3. **La rebaja que vimos en agosto ya no está activa.** El 14 de agosto los planes llevaban la etiqueta "2 meses al 50% Dto", que dejaba Mini en 14,5 €, Pro en 24,5 € y Max en 39,5 € durante ese periodo. Hoy esa etiqueta ha desaparecido y en su lugar la web conserva una plantilla distinta ("Black Friday, 50% dto 3 meses") que tampoco está activa en este momento. Lo único fiable es la tarifa de lista de la tabla de arriba, que es la que pagarás salvo que veas una promoción activa el día que entres en su web.
+2. **El asistente de IA ya no es un extra: ahora viene incluido en los tres planes.** Cada ficha de plan (Mini, Pro y Max) lleva ahora la línea "Incluye Noa Notes, Noa Summary, Noa Evidence" junto al precio. En agosto de 2026 era al revés: Noa era una suscripción aparte y el selector de la página de tarifas sumaba el plan base más las licencias (Mini con Noa en 49 €, Pro con tres licencias en 79 €, Max con tres licencias en 109 €). Ese selector ya no existe. Fuera de los planes, la web sigue anunciando "Noa Notes" como producto independiente a "20 € al mes + IVA (1 usuario)" en un bloque aparte, pero para quien ya está en Mini, Pro o Max el asistente no tiene coste adicional.
+3. **La rebaja que vimos en agosto ya no está activa, y ahora no hay ninguna etiqueta de promoción en la página.** El 14 de agosto los planes llevaban la etiqueta "2 meses al 50% Dto", que dejaba Mini en 14,5 €, Pro en 24,5 € y Max en 39,5 € durante ese periodo. Esa etiqueta ha desaparecido por completo. Lo único fiable es la tarifa de lista de la tabla de arriba, que es la que pagarás salvo que veas una promoción activa el día que entres en su web.
 
 Nuestra tarifa está en [precios](/es/precios/): 0 € si lo montas tú, o 490 € de puesta en marcha y 89 € al mes si lo mantenemos nosotros, más 12 a 15 € del servidor y 4 € de copias que contratas directamente a Hetzner.
 
@@ -143,9 +143,9 @@ Lo nuestro es otra apuesta: el código publicado, la historia clínica dental co
 
 ## Fuentes
 
-Todas consultadas el 14 de agosto de 2026, y revisadas de nuevo el 12 de septiembre de 2026, cuando se actualizó lo que aquí se decía sobre la promoción activa:
+Todas consultadas el 14 de agosto de 2026, revisadas de nuevo el 12 de septiembre de 2026, cuando se actualizó lo que aquí se decía sobre la promoción activa, y revisadas otra vez el 26 de diciembre de 2026, cuando se corrigió que Noa Notes, Noa Summary y Noa Evidence pasaron de ser una suscripción aparte a venir incluidos en los planes Mini, Pro y Max, y se confirmó que la etiqueta de promoción ha desaparecido de la página:
 
-- [Tarifas y precios · Clinic Cloud](https://clinic-cloud.com/tarifas): los cuatro planes con sus precios "al mes + IVA", lo que incluye cada uno, la promoción "2 meses al 50% Dto", la comparativa completa de planes con las filas "Alta gratuita", "Sin permanencia", "Agendas" y "Odontograma y periodontograma", el tooltip "+10 EUR/ agenda extra hasta alcanzar el límite de cada plan", el precio de Noa Notes y las menciones a "Recomendado por más de 3.000 consultas y clínicas en España" e ISO/IEC 27001.
+- [Tarifas y precios · Clinic Cloud](https://clinic-cloud.com/tarifas): los cuatro planes con sus precios "al mes + IVA", lo que incluye cada uno (incluyendo ahora "Incluye Noa Notes, Noa Summary, Noa Evidence" en Mini, Pro y Max), la comparativa completa de planes con las filas "Alta gratuita", "Sin permanencia", "Agendas" y "Odontograma y periodontograma", el tooltip "+10 EUR/ agenda extra hasta alcanzar el límite de cada plan", el producto independiente "Noa Notes" a 20 €/mes y las menciones a "Recomendado por más de 3.000 consultas y clínicas en España" e ISO/IEC 27001.
 - [Software clínica dental](https://clinic-cloud.com/software-clinica-dental-programa-odontologico): odontogramas, periodontogramas, agendas para odontólogos, presupuestos y análisis de productividad.
 - [Sobre nosotros](https://clinic-cloud.com/sobre-clinic-cloud): "Clinic Cloud forma parte de Doctoralia", las cifras del portal y los trece países.
 - [Política de privacidad de Doctoralia](https://www.doctoralia.es/privacidad), enlazada desde el pie de Clinic Cloud como "Protección de datos y RGPD": transferencias a proveedores fuera del Espacio Económico Europeo con Cláusulas Contractuales Tipo.
