@@ -48,6 +48,16 @@ La reforma de 2014 también aflojó la permanencia. El 6.3.2.2 pedía estar en e
 
 Lo que no cambió es quién responde. El numeral 6.3.2.5 mantiene que el titular y el responsable de la operación y funcionamiento «son responsables solidarios de los riesgos y daños a la salud que se ocasionen por el desarrollo de sus actividades».
 
+## El artículo 177 del reglamento no contradice esto
+
+Conviene atender este punto porque es el que aparece primero cuando alguien busca el perfil del responsable, y a primera vista dice lo contrario. El artículo 177 del Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica pide, «Para ser responsable de Seguridad Radiológica», ser «medico Cirujano con título legalmente expedido y registrado», tener certificado de la especialidad, contar con autorización de la Secretaría y cumplir «Los demás que determine la Secretaría».
+
+No es la misma figura. El artículo 175 fracción II del mismo reglamento define al responsable en seguridad radiológica como «el profesional encargado de vigilar y supervisar que los equipos de rayos X tipo diagnóstico funcionen de acuerdo a las normas oficiales mexicanas respectivas, así como de asesorar al Técnico Radiólogo en el empleo adecuado de los mismos». Ese papel de vigilancia y asesoría es el que la NOM-229 llama **asesor especializado en seguridad radiológica** en su numeral 6.3.5, y la norma lo mantiene separado del responsable de la operación y funcionamiento del 6.3.2.
+
+El artículo 176 cierra el razonamiento desde el otro lado: los establecimientos y unidades móviles que usen fuentes de radiación con fines de diagnóstico «deberán tener un responsable y sujetarse a las normas oficiales mexicanas que emita la Secretaría». El reglamento remite a la norma y la norma es la que detalla el caso dental.
+
+> **Aun así, esto se pregunta en ventanilla y se pregunta por escrito.** Los dos textos conviven, quien verifica es tu autoridad estatal y el numeral 6.3.2.6 es de 2014, así que lo barato es citarlo en la consulta y guardar la respuesta. Un correo con el número de numeral vale más que cualquier resumen, este incluido.
+
 ## Estar dentro de la norma significa licencia, no aviso
 
 Un consultorio dental ordinario abre con un aviso de funcionamiento. El panorámico lo mueve de categoría, y el cambio está en la ley antes que en la norma: el artículo 198 de la Ley General de Salud dice que requieren autorización sanitaria los establecimientos dedicados, entre otras cosas, a «La utilización de fuentes de radiación para fines médicos o de diagnóstico», mientras que el artículo 200 Bis reserva el aviso de funcionamiento para «los establecimientos que no requieran de autorización sanitaria». Si te interesa el otro lado de esa frontera, el aviso y el responsable sanitario están en [el post sobre el aviso de funcionamiento](/es-mx/blog/aviso-funcionamiento-consultorio-dental/).
@@ -106,7 +116,7 @@ La mecánica de la visita, la credencial, la orden, los dos testigos y el acta, 
 6. **Da de alta la dosimetría personal** de quien opere el equipo y abre el expediente de dosis de cada persona, que es obligación de las dos normas a la vez.
 7. **Anota los plazos**: 30 días hábiles para avisar un cambio de responsable o de razón social, 5 días hábiles antes para avisar un cierre.
 
-> **El papel que más se pierde es la constancia de dosis.** El servicio de dosimetría manda lecturas periódicas, el expediente pide el certificado anual del equivalente de dosis acumulada y la constancia de dosis total al término de la relación laboral. Son documentos que llegan por correo durante años y que se piden de golpe el día de una visita.
+Conviene decidir desde el primer día dónde se archiva la dosimetría. El servicio manda lecturas periódicas, el expediente de cada trabajador pide el certificado anual del equivalente de dosis acumulada y la constancia de dosis total al término de la relación laboral. Son documentos que llegan por correo durante años y que se piden juntos el día de una visita.
 
 Dentalpin guarda ese tipo de documento junto al expediente clínico, con autoría y fecha en cada archivo, permisos por rol y un historial de cambios en lugar de sobrescribir, que es lo que vuelve recuperable una constancia de hace cuatro años. Es código abierto y gratis, y la [página de precios](/es-mx/precios/) es corta. Lo que no hace: no presenta trámites ante COFEPRIS, no sustituye al asesor especializado en seguridad radiológica y no mide dosis.
 
@@ -121,6 +131,7 @@ Todo lo de abajo se consultó el 27 de diciembre de 2026.
 - [Guía de Buenas Prácticas en Rayos X](https://www.gob.mx/cms/uploads/attachment/file/1022238/Gu_a_De_Buenas_Pr_cticas_Rayos_X__15-19-25_.pdf), COFEPRIS, versión 1.0, septiembre de 2025.
 - [NOM-012-STPS-2012](https://dof.gob.mx/nota_detalle.php?codigo=5276080&fecha=31/10/2012), *Condiciones de seguridad y salud en los centros de trabajo donde se manejen fuentes de radiación ionizante*, DOF 31 de octubre de 2012. Numerales 1, 2, 4.13, 4.14 y 5.1 a 5.20.
 - [Ley General de Salud](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf), texto vigente con últimas reformas publicadas en el DOF el 15 de enero de 2026, Cámara de Diputados. Artículos 198 y 200 Bis.
+- [Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica](https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_170718.pdf), última reforma DOF 17 de julio de 2018. Artículos 175 fracción II, 176 y 177.
 - [Solicitud de Licencia Sanitaria para Establecimiento que Utiliza Fuentes de Radiación para Fines Médicos o de Diagnóstico, Modalidad A.- Rayos X](https://retys.bajacalifornia.gob.mx/Portal/TyS/891?temaId=19), Registro Estatal de Trámites y Servicios de Baja California, de donde salen la clave BC-COEPRIS-034, el monto de 9,476.16 pesos y los 60 días hábiles.
 
 Esto no es asesoramiento legal. La norma se modifica, las cuotas y los plazos los publica cada entidad, y la verificación la ejecuta la autoridad sanitaria de tu estado.
