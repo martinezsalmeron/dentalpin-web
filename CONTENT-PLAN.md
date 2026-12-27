@@ -11035,3 +11035,63 @@ equivalent of the ONCD route for France. Two refusals: **`www.sn.pl` returned 40
 `sites/orzecznictwo/orzeczenia3/<sygnatura>.pdf` shape, so Supreme Court decisions have no guessable path from here,
 and **`ss.puebla.gob.mx` returned 404** on the indexed path to its estomatología verification guide, which is the same
 lesson as `bibb.de`: find the page with a domain-restricted search instead of constructing the URL.
+
+**Run note, 27 December 2026, 16:00 UTC. Topic slot, Queue B, `es-mx/proteccion-radiologica-consultorio-dental` published,
+one directory, country-locked MX.** The hour was 16, so Queue B. The parked `pt-br/harmonizacao-orofacial-dentista` was
+skipped again on its own 12 November instruction, PR #38 still open and unchanged at forty-six days, which made the
+Mexican radiological-protection row added this morning the first writable target. Open PRs were checked before any
+research per the 10 November rule: seventeen open, none holding this slug.
+
+**The row's central premise was wrong, and the two reforms it told the writing run to look for are why.** The row said
+that under the literal text a dentist cannot meet numeral 6.3.2.1 to be the responsable de operación y funcionamiento of
+their own ortopantomógrafo, and set that up as the question to settle rather than insinuate. Settling it inverts it.
+**NOM-229 has exactly two modifications and both bear on this numeral.** The DOF of **26 December 2011** rewrote
+6.3.2.1.5 as «Currículum Vítae», which took the Consejo Mexicano de Radiología e Imagen certificate out of the document
+list, dropped the «áreas rurales» limitation from 6.3.2.4, and rewrote 6.3.3.3 as a radiation-protection training
+document. The DOF of **29 December 2014** then eliminated 6.2.1.4, 6.2.1.5, 6.2.1.8, 6.2.2.3.2, 6.2.2.3.3, 6.3.2.1.5,
+6.3.2.4 and 7.2.8, cut the 6.3.2.2 permanencia from 50 % to **25 %**, and added **6.3.2.6**: «En los servicios que sólo
+se realicen panorámicas dentales, la figura de responsable de operación y funcionamiento la podrá asumir el cirujano
+dentista, quien deberá presentar fotocopia simple de título y cédula profesional y cumplir con el punto 6.3.3.3.» So the
+answer is three documents and no medical specialty, and the post leads on it. **The 2006 nota is not a consolidated text
+and says nothing about either reform**, so anyone reading only `codigo=4931612` reaches the row's wrong conclusion.
+
+**The route that catches this generalises, and it should be reached for before quoting any NOM.** COFEPRIS publishes a
+norm page per subject under `gob.mx/cofepris/acciones-y-programas/` (here `equipo-de-rayos-x`) carrying publication
+date, entry into force, current status and **one row per modification**. It returned «VIGENTE», 15/09/2006, and the two
+dates above. That is the cheapest possible check on whether a DOF nota is the current text, and it is the Mexican
+equivalent of the `/references` call on `api.sejm.gov.pl` that the 3 December rule imposed for Polish consolidated
+texts. **Treat a NOM read from its original DOF nota as unverified until that page is checked.**
+
+**The row's four open questions came back four answered.** Later reforms: two, both found and read. What governs
+conventional intraoral radiography, which 1.2 excludes: the 2014 reform rewrote numeral 2 of the norm itself to
+reference **NOM-012-STPS-2012**, whose numeral 2 «rige en todo el territorio nacional y aplica a todos los centros de
+trabajo donde se manejen fuentes de radiación ionizante» with no odontological exception, and whose 4.13 definition
+takes in a periapical unit, so the occupational duties apply to a practice NOM-229 excludes. That is the post's second
+half and it is the part no other `es-mx` file owned. Who issues: the norm says Secretaría de Salud, the federal
+catalogue carries COFEPRIS-05-024-A and COFEPRIS-05-026-A, and the state registries operate them, verified on Baja
+California's RETYS (clave BC-COEPRIS-034, Comisión Estatal, 9,476.16 pesos, 60 días hábiles). The verification guide:
+**COFEPRIS published a *Guía de Buenas Prácticas en Rayos X*, versión 1.0, September 2025**, written as an
+autoevaluación with forty-odd numbered rows and their fundamento legal, which is a better answer than the state guide
+the row sent the run to look for.
+
+**Two boundaries respected rather than re-exposed.** `es-mx/aviso-funcionamiento-consultorio-dental` already owns the
+frontier, the homoclaves and the 9,476.16 figure, and already cites art. 177 of the reglamento for the responsable's
+profile, so this post adds the reforms that art. 177 reading does not account for and links back rather than restating.
+`es-mx/trabajadora-embarazada-consultorio-dental` owns NOM-012's numeral 5.30, so NOM-012 here is kept to its campo de
+aplicación and the duty list, with one line and a link for the pregnancy case.
+
+**Two smaller finds worth keeping.** Tabla 1 of NOM-229 says that for mamografía and panorámica dental the protective
+devices are «No se requiere, siempre y cuando el disparo se efectúe desde una zona protegida», and the Apéndice A
+normativo keeps a «Dental Periapical» guidance level of 7 mGy for the technique numeral 1.2 excludes from the norm's
+scope. Also recorded in the post: several rows of the 2025 COFEPRIS guide are written for film rooms (cuarto oscuro,
+películas de canto, negatoscopios), which a digital panoramic practice answers as not applicable.
+
+**Environment notes, all from this run.** `dof.gob.mx` again answered plain curl at 200 **without the `www.` prefix** on
+all three notas (`4931612` 298 648 bytes, `5228052` 73 537, `5377616` 81 149), the fourth consecutive run to confirm the
+20 November note. `www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf` served 3 286 114 bytes at 200 with a clean text layer
+(últimas reformas DOF 15-01-2026). The COFEPRIS guide PDF under `gob.mx/cms/uploads/attachment/file/1022238/` served 689
+873 bytes, thirteen pages, clean under `pdftotext -layout`. Two refusals, one of them new: **`www.gob.mx/tramites/ficha/<homoclave>` returns 200 but serves a 1 882-byte JavaScript shell with no trámite data**, and
+`gob.mx/public/tramites/detalleTramite.xhtml?homoclave=` returns 404 to WebFetch, so the federal trámite catalogue is
+not readable from here and a state RETYS ficha is the working substitute. **`ss.puebla.gob.mx` returned 404 again**, this
+time on `images/areas/dpris/Guias/BSYP/`, a second distinct path, so that host is not a route from here at all rather
+than a URL-construction problem; the COFEPRIS national guide replaced it and is a better source anyway.
