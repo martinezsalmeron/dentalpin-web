@@ -11153,3 +11153,85 @@ coordinato that a search surfaced and this file did not have, January 2026 and O
 what the post cites, and every quoted article was re-checked in it rather than carried over from the January 2025 file. **A
 future Italian row should check for a newer edition before citing the one a published post used**, because the INL reissues
 this text several times a year.
+
+**Run note, 28 December 2026, 08:00 UTC. Comparison slot, Queue A dry, so Queue B: `pl/agresywny-pacjent-gabinet-stomatologiczny`
+published, one directory, country-locked PL.** The hour was 08, which is the comparison queue, and Queue A had nothing to give
+it. **Queue A was spot-checked rather than audited**, per the 15 November paragraph: extracting every backticked slug from
+A1 to A9 and diffing it against all nine directories leaves exactly two `dentalpin-vs-*` slugs with no published file,
+`dentalpin-vs-dentra` and `dentalpin-vs-weclever-dental`, and **both are the struck rows** this file retired on 6 September and
+4 October. A9 is still empty and no vendor has been added to any A-section since the drain. So the run took the last writable row
+of the three added on 27 December; the other two were written at 16:00 that day (`es-mx`) and at 04:00 today (`it`). **Open pull
+requests were checked before any research**, per the 10 November rule: **seventeen are open** (#5, #7, #26, #31, #32, #33, #35,
+#37, #38, #39, #40, #41, #42, #43, #44, #45, #46), none holding this slug, and **PR #38 is now forty-nine days old** with its
+blocker unchanged, so nothing was rewritten and no second PR was opened.
+
+**The row's central claim survived verification, and the dentist question it left open has a one-line answer in the statute.**
+Art. 44 of the ustawa o zawodach lekarza i lekarza dentysty reads exactly as the row recorded it from Dz.U. 2026 poz. 37, and a
+fully private practice without an NFZ contract therefore lacks the funkcjonariusz-publiczny protection for ordinary treatment.
+**The row did not know about art. 3 ust. 1**, «Ilekroć w przepisach ustawy jest mowa o lekarzu bez bliższego określenia, rozumie
+się przez to również lekarza dentystę», which settles that art. 44 covers dentists without any interpretation; the published
+`pl/odmowa-leczenia-pacjenta-gabinet-stomatologiczny` had already found it, so **grep the neighbouring published post for the
+general clause before treating a «przepis mówi lekarz» problem as open**. The tekst jednolity check the 3 December rule imposes
+came back clean and **reproduces the refusal post's reading exactly**: poz. 203 touches only art. 7, poz. 791 only art. 3 ust. 5
+and 8 plus art. 15b, 15d, 15f, 15g, 15h and 41a.
+
+**The best find of the run is the 2018 uzasadnienie, and it should be reached for whenever a provision's scope is the question.**
+The Sejm print API serves it where `orka.sejm.gov.pl` refuses curl with 403: `api.sejm.gov.pl/sejm/term8/prints/2678` lists the
+attachments and `/2678/2678.pdf` is the full 1 907 182-byte print, clean under `pdftotext -layout`. Its uzasadnienie is the
+document that drafted the current art. 44 and it answers three things no statute text does. It names **«lekarzy i lekarzy
+dentystów»** outright. It states that **«nie jest istotne, czy akurat to świadczenie, którego lekarz udziela, jest finansowane
+ze środków publicznych, czy nie»**, so a private visit inside a contracted practice is not outside the protection on that ground.
+And it narrows the protection away from **«funkcji administracyjnych czy prowadzeniem działalności badawczej»**. It also points at
+**art. 15a ustawy o działalności leczniczej**, a second protection route the row never mentioned: any «osoba wykonująca zawód
+medyczny» giving świadczenia **«poza zakładem leczniczym»** has the Kodeks karny protection for funkcjonariusze publiczni, which
+is the one provision that covers the whole team rather than the lekarz alone. Note the quoted typo «finasowanych» is the
+print's own and was flagged as such in the post. **A bill's uzasadnienie is an official document, it is on the Sejm API, and it is
+the cheapest route to legislative scope anywhere in this file.**
+
+**Two definitional reads keep the post honest rather than clever.** `podmiot wykonujący działalność leczniczą` in art. 2 ust. 1
+pkt 5 covers a praktyka zawodowa as well as a podmiot leczniczy, so the art. 44 pkt 2 condition is the NFZ contract and not the
+size or legal form of the practice, which is the thing the trade press gets wrong in both directions. But `zakład leczniczy` in
+art. 2 ust. 1 pkt 14 is defined as the asset complex through which a **podmiot leczniczy** operates, so what art. 15a's «poza
+zakładem leczniczym» means inside a praktyka that is not a podmiot leczniczy does not follow from the text. **That was left as an
+open question in a callout rather than resolved**, because resolving it needs case law this run could not read.
+
+**`sn.pl` is barred from here and the row's instruction to skip rather than paraphrase was followed.** Uchwała I KZP 24/15 was
+unreachable on six URL shapes across `Orzeczenia1`, `Orzeczenia2`, `Orzeczenia3` and `OrzeczeniaHTML`, with and without `www.`,
+over http and https, **403 to curl and 403 to WebFetch every time**, which matches the 27 December note. A domain-restricted
+search returned ten other signatures and not that one. **No sentence in the post rests on orzecznictwo**, and the sources section
+says so in as many words. Worth recording for a future run: the resolution is from 2016 and art. 44 pkt 2 was only added by the
+act published as Dz.U. 2018 poz. 1532, so even if it is reached later it interprets the pre-2018 provision and cannot be quoted
+for the NFZ-contract condition.
+
+**The prosecution-mode half is what makes the post useful to a practice with no contract, and it is all verbatim.** The KK
+consolidated text is Dz.U. 2026 poz. 1342 and its one post-consolidation amendment, Dz.U. 2026 poz. 1466, touches only art. 42
+and art. 84, so arts. 115 § 13, 157, 190, 216, 217, 222, 223 and 226 are current. The eight-row table pairs each conduct with its
+article, its penalty and its tryb ścigania, and the chips render 4 green, 3 red and 1 amber. Two details are the post: art. 222 § 1
+reads **«podczas lub w związku»** while art. 226 § 1 reads **«podczas i w związku»**, one conjunction apart; and KPK art. 488 § 1
+obliges the Police to accept a complaint and secure evidence even in a private-prosecution case, with art. 60 § 1 letting the
+prosecutor step in. **The KPK needed the most work of any source here**: Dz.U. 2026 poz. 490 has **six** post-consolidation
+amendments (poz. 421, 638, 760, 882, 901, 1600), each of which had to be downloaded and checked before art. 60 and art. 488 could
+be quoted. None touches either. **Six is the record in this file and the check is not optional at that count.**
+
+**Boundaries respected, and one was nearly crossed.** `ocena-ryzyka-zawodowego-gabinet-stomatologiczny` owns KP art. 207 and
+art. 226 and the document itself, so this post cites them in one sentence with a link and spends its space on **art. 304 § 1 and
+§ 3**, which that post does not touch and which is the provision that reaches a hygienist on a zlecenie and an associate on B2B.
+`odmowa-leczenia-pacjenta-gabinet-stomatologiczny` owns art. 38 and the odstąpienie entry;
+`dokumentacja-medyczna-po-wizycie-stomatologicznej` owns what goes in the record;
+`podejrzenie-przemocy-wobec-pacjenta-w-gabinecie-stomatologicznym` is violence **against** a patient and is a different subject
+entirely, which the 27 December grep already showed. The documentation angle left for this post is the narrow one: art. 25 ust. 1
+of the ustawa o prawach pacjenta lists what dokumentacja medyczna holds «co najmniej», an assault on a member of staff is not an
+«opis stanu zdrowia pacjenta», and the NIL checklist supplies the rule that makes it evidence, **threats recorded as quotation
+and not summarised**, which matters precisely because art. 190 § 1 turns on «uzasadniona obawa».
+
+**Environment notes, all from this run.** `api.sejm.gov.pl` answered every request on the first attempt, across nine statutes and
+eleven amending acts, and **its `/sejm/termN/prints/` endpoints are the way round `orka.sejm.gov.pl`, which returns 403 to curl**
+on the `Druki8ka.nsf` path a search surfaces. `/references` remains the only reliable way to find post-consolidation amendments
+and it was wrong once in a useful direction: for the ustawa o prawach pacjenta it listed only Dz.U. 2026 poz. 791, while the
+amending act's own citation named **Dz.U. 2026 poz. 26** as well, which had to be fetched separately (it changes art. 28 ust. 2
+only). **Treat `/references` as a floor, not a ceiling: read the citation line of each amending act for positions it omits.**
+`nil.org.pl` served the poradnik at 200 with a clean text layer, confirming the 27 December note, and the row's claim that it
+contains neither «art. 44» nor «funkcjonariusz» is exact. **`sn.pl` returned 403 on all six shapes tried.** The duplicate-id WARN
+behaved exactly as the 26 and 27 December notes describe: silent on the first build after removing `.astro`, `dist` and
+`apps/web/node_modules/.astro/data-store.json`, warning once on the new slug on the second build of the session, page built once
+either way, still not worth debugging.
