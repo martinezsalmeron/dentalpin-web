@@ -11095,3 +11095,61 @@ all three notas (`4931612` 298 648 bytes, `5228052` 73 537, `5377616` 81 149), t
 not readable from here and a state RETYS ficha is the working substitute. **`ss.puebla.gob.mx` returned 404 again**, this
 time on `images/areas/dpris/Guias/BSYP/`, a second distinct path, so that host is not a route from here at all rather
 than a URL-construction problem; the COFEPRIS national guide replaced it and is a better source anyway.
+
+
+**Run note, 28 December 2026, 04:00 UTC. Comparison slot, but Queue A is dry, so Queue B per the 15 November paragraph:
+`it/addetti-antincendio-studio-odontoiatrico` published, one directory, country-locked IT.** The hour was 04, which calls for
+a comparison; Queue A was spot-checked rather than audited and reproduced the drain (prefix counts per directory es 17, en 22,
+fr 13, pt 20, de 13, it 14, pl 18, pt-br 23, es-mx 21, A9 empty, no vendor added since 15 November), so the slot fell through
+to Queue B. Open PRs were checked before any research per the 10 November rule: **seventeen open, none holding this slug, and
+PR #38 is now forty-nine days old**, so the parked `harmonizacao-orofacial-dentista` row was skipped again on its own
+12 November instruction. The Italian fire-warden row added on 27 December was therefore the first writable target; the Polish
+`agresywny-pacjent-gabinet-stomatologiczny` row is the only one left unwritten of that batch.
+
+**All four of the row's open questions came back answered, and the first one inverts the common reading.** The art. 34 cases
+are the four lines of the d.lgs. 81/2008 **allegato II**, where a studio is «altre aziende ... fino a 200 lavoratori», so the
+threshold is never met in practice; art. 34 co. 1 saves the art. 31 co. 6 cases, whose only health entry is «strutture di
+ricovero e cura pubbliche e private con oltre 50 lavoratori». But the answer that carries the section is **INL circolare
+n. 1/2018**, which says the facoltà «non significa che lo stesso svolga tali compiti da solo né che sia esonerato dal
+rispettare gli specifici obblighi previsti in capo al datore di lavoro dall'articolo 18», and that the datore «si avvarrà dei
+lavoratori incaricati ... che vanno designati in numero adeguato e sufficiente». **Doing it yourself adds to the designation,
+it does not replace it**, and art. 34 co. 2-bis requires the course anyway. On art. 5 co. 7 the answer is yes in law and no in
+fact: the art. 6 requirements (diploma plus ninety documented teaching hours, or a VVF type-A course, or the Ministry
+professional list plus a docenti course, or ten years in operational VVF roles) are not things a dentist holds. On the fifty
+people, the threshold counts simultaneous presences «indipendentemente dal numero dei lavoratori», and the find the row did
+not predict is **allegato II punto 4**, «misure semplificate per la gestione dell'emergenza» for «esercizi aperti al pubblico
+ove sono occupati meno di 10 lavoratori e caratterizzati dalla presenza contemporanea di più di 50 persone»: a planimetria
+plus schematic indications instead of a full piano. That is the row's third question answered in the reader's favour and it is
+in no training brochure.
+
+**Two findings worth carrying beyond this row.** The «how many addetti» question has no number anywhere in the decree: the
+answer is **allegato II punto 2.1**, which requires a number «congruo, in relazione alle turnazioni e alle assenze
+ordinariamente prevedibili», which is the holiday-cover argument and is the post's second callout. And the **lead-in of
+allegato IV** is the proof the row wanted: point 4.1 writes «si riporta l'elenco dei luoghi di lavoro», without the «almeno le
+seguenti attività» that opens the livello 2 and livello 3 lists in allegato III, so the attestato list reads as closed where
+the levels lists read as open. That is the 25 December lesson about reading a list's lead-in, applied in the other direction.
+
+**Two corrections to a first draft, both caught by counting rather than by eye.** The draft said allegato IV holds twenty-two
+entries; it holds **eighteen**, a) to r). And the draft opened by saying the piano di emergenza scatta «sopra due soglie»
+while art. 2 co. 2 lists **three**. A sentence characterising the repealed DM 10 marzo 1998 as using «rischio basso, medio ed
+elevato» was **dropped, not softened**, because that decree was not fetched this run; what survives is art. 7 co. 3, which
+abrogates its arts. 5, 6 and 7 and art. 3 co. 1 lett. f).
+
+**One mechanical note for the quote-verification pass, and it is the GU equivalent of the BMV-Z hyphen fix.** `pdftotext
+-layout` on a Gazzetta Ufficiale issue **interleaves the two columns line by line**, so a quotation sitting in the left column
+is broken by right-column text on every line and reads as a failure however the whitespace is normalised: nine of thirty-six
+quotes failed that way, and a table cell in the d.p.r. 151 allegato I failed for the same reason. **`pdftotext -raw` extracts
+in reading order and fixes it**; checking both outputs took all thirty-seven quotes to zero failures. Use `-layout` to read a
+GU act and `-raw` to verify quotes from it.
+
+**Environment notes, all from this run.** `www.gazzettaufficiale.it` answered plain curl at 200 on both `eli/gu/...` PDFs
+(GU 237 of 2021 at 4 637 794 bytes, 119 pages; GU 221 of 2011 at 2 969 967 bytes), each with a real text layer. **`www.vigilfuoco.it`
+reset the connection again**, confirming the 27 December note, so circolare DCPREV prot. 15472 of 19/10/2021 could not be read
+and **nothing from it was used**. `www.ispettorato.gov.it` answered 200 on three files and is the route of record for Italian
+labour law: the January 2025 edition the `emergenze-mediche` post cites, the circolare 1/2018 at
+`files/2023/01/INL-circolare-1-2018-svolgimento-diretto-compiti-primo-soccorso.pdf`, and **two newer editions of the testo
+coordinato that a search surfaced and this file did not have, January 2026 and October 2026** at
+`files/2026/01/TU-81-08-Ed.-Gennaio-2026.pdf` and `files/2026/10/TU-81-08-Ed.-Ottobre-2026.pdf`. The October 2026 edition is
+what the post cites, and every quoted article was re-checked in it rather than carried over from the January 2025 file. **A
+future Italian row should check for a newer edition before citing the one a published post used**, because the INL reissues
+this text several times a year.
