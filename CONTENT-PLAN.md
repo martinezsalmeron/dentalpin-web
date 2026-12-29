@@ -11448,3 +11448,66 @@ nothing to a comparison slot for forty-four days. Twenty-one comparison slots a 
 regional variants, and this seam is not infinite: accessibility was one of the last whole subjects the seven full-breadth
 directories carry and the variants do not. Either Queue A gets an extension schedule of its own, or three of the four daily
 runs are re-pointed at Queue B and this file says so.
+
+
+**The 16:00 run of 29 December 2026 wrote `acessibilidade-consultorio-odontologico` in `blog/pt-br/`**, the first of
+the three rows the 11:00 run of the same day added. The hour picked the queue, Queue B parsed to 329 rows, and the sweep
+found four holes: the parked `harmonizacao-orofacial-dentista` row, skipped again on its own 12 November instruction
+without touching PR #38, and the three new rows. **The sweep was run by `translationKey` and not by filename**, per the
+13 November rule, which is what kept the three full-breadth rows whose six-position slug column leaves `pl` to be derived
+from reading as holes; all 128 resolve. Two unwritten rows are left, both from today: the Mexican NOM-233 row and the
+`pt-br` website row.
+
+**The best find is a boundary rather than a rule, and it is the whole second half of the post: the inspection that checks
+this is the município's, and the two councils' are silent.** Read in full this run, **the CFO's own Anexo II roteiro de
+inspeção for a consultório of pessoa física contains no item on acessibilidade, rampa, banheiro adaptado, deficiência or
+mobilidade reduzida**, and neither does **VISA Manaus's roteiro** (edição outubro 2018). **Recife's does**, as item 12,
+and it cites the statute in the item itself: «Dispõe de acessibilidade para as pessoas com mobilidade física reduzida nos
+acessos internos e externos à edificação, incluindo rampas, elevadores ou plataformas mecânicas e banheiro adaptado?
+(Lei Federal 10.098, art. 11)», versão 1.24 de 16/05/2024. **Jundiaí's own manual says «Preferencialmente»**, which is
+the recommendation the row predicted. Three municípios, three different standards, one federal law: that contrast is the
+post, and it is reusable for any other `pt-br` or `es-mx` row where the duty is federal and the checklist is local.
+
+**Two provisions are worth carrying beyond this row.** **LBI art. 57 has no deadline, and the contrast proves it is
+deliberate**: Decreto nº 5.296/2004 gave edificações de uso **público** já existentes thirty months (art. 19, § 1º for
+access, art. 22, § 2º for one accessible banheiro per pavimento), and the LBI, eleven years later, gave privadas de uso
+coletivo none at all. So «the duty waits for the reforma» is a misreading of art. 56 and of art. 11 of Lei nº
+10.098/2000, both of which do speak of construção, ampliação ou reforma. And **art. 21 of the decreto is the one
+provision that does not condition on obra**: the balcão de atendimento must have «pelo menos, uma parte da superfície
+acessível» whatever the building's history, which is the single cheapest thing on the whole list.
+
+**The row's own premise about the paid standard had to be narrowed, and the narrowing is the honest part.** No price and
+no catalogue entry for NBR 9050 could be established from here: `abntcatalogo.com.br` returned **503**,
+`prefeitura.sp.gov.br/cidade/secretarias/upload/NBR9050_20.pdf` returned **403** (so the São Paulo copy the Secretaria
+links cannot be read here), and `abntcolecao.com.br/mpf/` returned **302 then 500**. What is sourceable is that the
+Secretaria Municipal da Pessoa com Deficiência de São Paulo **lists NBR 9050:2020 and states «Acesso gratuito às normas
+técnicas ABNT da Coleção Ministério Público Federal – MPF»**, so the post cites the page for what the page says and
+explicitly declines to claim the file opens. **Do not let a future run upgrade this to a price or to a working
+download.** The AGU laudo carries the weight instead, and better than a price would: the published checklist works
+**item 6.3.4.4 of NBR 9050:2020** against a real imóvel, recording «BANHEIRO DO G1 NÃO TEM RAMPA, É DEGRAU» and
+«REALIZAR PROJETO ARQUITETÔNICO PARA INSERÇÃO COM RAMPA, GUARDA CORPO», signed by an architect with CAU and RRT. That is
+how a specific requirement is shown exigível without reproducing a standard nobody here can open.
+
+**Two extraction mechanics, both new and both reusable.** **`licenciamentounificado.recife.pe.gov.br` resets the
+connection to plain curl on every attempt** (`curl: (35) Recv failure`, three tries, with `--retry`), **but WebFetch
+reaches it, and the harness writes the undecoded PDF to its tool-results directory**; copying that file out and running
+`pdftotext -layout` on it read the whole roteiro. So a host that refuses curl is not a dead source while WebFetch
+answers, even for a binary WebFetch itself cannot summarise. And **for a checklist PDF whose findings sit in table cells,
+`pdftotext` without `-layout` is the correct reading**: `-layout` interleaved the AGU laudo's observação and providência
+columns around the row, which made a two-line cell look like two fragments in the wrong order, and the plain extraction
+keeps each cell's wrapped lines consecutive. Settle any multi-line cell that way before quoting it.
+
+**One textual trap in the official source, recorded so nobody reads it as a transcription error.** The Câmara Legin
+consolidated text of art. 22, § 4º of Decreto nº 5.296/2004 reads «ter entrada independente independente dos demais
+sanitários», with the word duplicated. The post quotes it with an ellipsis rather than silently fixing it or reproducing
+what looks like its own typo.
+
+**Environment notes, all from this run.** **`planalto.gov.br` returned 000 again**, for `l13146.htm`, `d5296.htm` and
+`l10098.htm`, so the 28 December finding holds and `www2.camara.leg.br/legin` is still the route of record for Brazilian
+statutes. Lei nº 10.098/2000 answers at `.../lei/2000/lei-10098-19-dezembro-2000-377651-normaatualizada-pl.html` (200,
+67 402 bytes); the LBI and Decreto 5.296 answered at exactly the URLs and byte counts the 11:00 note recorded, which is
+worth knowing as a cheap way to confirm Legin is serving the same documents. `visa.jundiai.sp.gov.br`,
+`manaus.am.gov.br`, `website.cfo.org.br` and `gov.br/agu` all answered **200 to plain curl**.
+
+The decision named on 12 November is unchanged. Queue A has now given nothing to a comparison slot for forty-five days,
+and today's three morning runs plus this one all came out of the variant sweep.
