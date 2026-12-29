@@ -17,7 +17,7 @@ A obrigação de acessibilidade não espera uma reforma. O art. 57 da Lei Brasil
 
 ## O consultório entra pela palavra «saúde», num inciso de definições
 
-A pergunta que decide tudo neste assunto é se um consultório odontológico está entre as «edificações de uso coletivo». Ele é, e não por analogia. O art. 8º, inciso VII do Decreto nº 5.296/2004 define a expressão assim:
+A pergunta que decide tudo neste assunto é se um consultório odontológico está entre as «edificações de uso coletivo». Está, e não por analogia. O art. 8º, inciso VII do Decreto nº 5.296/2004 define a expressão assim:
 
 > **«edificações de uso coletivo: aquelas destinadas às atividades de natureza comercial, hoteleira, cultural, esportiva, financeira, turística, recreativa, social, religiosa, educacional, industrial e de saúde, inclusive as edificações de prestação de serviços de atividades da mesma natureza».** A palavra está na lista, e a oração final alcança quem presta o serviço sem ser um hospital.
 
