@@ -11326,3 +11326,55 @@ to a comparison slot for forty-three days. Twenty-one comparison slots a week ar
 carried entirely by country-locked rows for the two regional variants, and this run spent three of that seam's remaining
 subjects to refill it. Either Queue A gets an extension schedule of its own, or three of the four daily runs are re-pointed
 at Queue B and this file says so.
+
+**Run note, 29 December 2026, 04:00 UTC. Comparison slot, Queue A dry, so Queue B per the 15 November paragraph:
+`es-mx/examenes-medicos-personal-consultorio-dental` published, one directory, country-locked MX.** Queue A was
+spot-checked and not audited, per that paragraph: the per-directory comparison counts still read es 18, en 23, fr 14,
+pt 20, de 14, it 15, pt-br 23, es-mx 21, and no vendor has been added to any A-section since the drain. The target was
+the second of the three rows added on 28 December; the `paciente-extranjero-consultorio-dental` row is the only one of
+that batch left unwritten. Open pull requests were checked before any research, per the 10 November rule: seventeen are
+open, none holds this slug, and **PR #38 is now fifty-one days old** with its blocker unchanged.
+
+**Three of the row's own findings were wrong and the writing run had to correct them, which is the most useful thing in
+this note.** The row named **artículo 49 fracción I** as the general exam duty. It is not: art. 49 is about *having*
+Servicios Preventivos de Medicina del Trabajo, and the duty to practise exams is **artículo 7 fracción IX**, «Ordenar la
+aplicación de exámenes médicos al Personal Ocupacionalmente Expuesto, requeridos por el presente Reglamento y las
+Normas», with the worker's mirror at **art. 8 fracción X**. The row also quoted **art. 50** with an ellipsis that hid the
+limiting clause: the aptitude the médico communicates is that of the trabajador «**para reanudar su trabajo, después de
+un Accidente de Trabajo o al terminar la atención médica**». It is return-to-work, not general health surveillance, and
+the post says so rather than overclaiming the boundary. And the row's guess that **NOM-036-1-STPS-2018** covers dental
+ergonomics is wrong: its campo de aplicación reaches only «manejo manual de cargas de forma cotidiana (más de una vez al
+día)» and its numeral 2.1 excludes loads under 3 kg, so dental posture falls outside it. **A row's research is a lead,
+not a finding**, and all three errors were the kind that survive a plausibility read.
+
+**What the run established beyond the row.** The «exámenes médicos de ingreso, periódicos y especiales» formula that
+every page on the subject repeats is **artículo 14 of the 1997 Reglamento Federal de Seguridad, Higiene y Medio Ambiente
+de Trabajo**, abrogated by transitorio SEGUNDO of the 2014 reglamento, and the diputados repository of abrogated
+ordenamientos serves it at `LeyesBiblio/regla/n152_abro.doc` (200, 254 464 bytes, a Word 97 binary that yields clean text
+with a latin-1 strip). In the text in force the wording survives in **one place only, art. 67 fracción VIII, Trabajadores
+del Campo**. Where the entry exam genuinely lives for an ordinary workplace is **LFT art. 423 fracción VIII** (reformed
+DOF 19-12-2024) read with **art. 134 fracción X**: the reglamento interior de trabajo, formed by comisión mixta and
+deposited at the CFCRL, and published there by art. 424 Bis. **And the STPS marco normativo publishes no NOM on agentes
+biológicos at all**, which matters because that is the one risk that actually describes a dental practice: art. 41
+fracción IX carries an obligation whose content no norm sets, and NOM-010 numeral 12.2 c) and NOM-011 numeral 8.6 both
+hand that decision to «el médico de la empresa». **Who pays remains unanswered by any Mexican source consulted**, and the
+post separates the indicia (the duty of art. 7-IX and the multa of art. 119-II both fall on the patrón) from the precept
+rather than converting one into the other.
+
+**One lookalike retired, and the row predicted the wrong one.** The row warned about the «artículo 26» confusion between
+the two reglamentos; that never had to be resolved, because art. 50 carries the confidentiality clause and no art. 26 was
+needed. The lookalike that did bite was a **norm, not an article**: **NOM-010-SSA2-2010 no longer exists.** NOM-010-SSA-2023,
+DOF 2 June 2023, deja sin efectos the 2010 norm in its transitorio ÚNICO, and the employment prohibition is now numeral
+**6.3.2.1**, which names «ingresar u obtener, permanecer o ascender en el empleo» expressly. Every page quoting «6.3.3 of
+the NOM-010-SSA2-2010» is quoting a norm that was replaced three years ago. **The SCJN sentencia that decides this for
+health personnel rests on the 2010 norm and is still good law on the point**: Amparo Directo 43/2018, Segunda Sala,
+6 February 2019, with the summary at `scjn.gob.mx/derechos-humanos/.../Resumen AD 43-2018 DGDH.pdf` (FlateDecode, so
+fetch it and run `pdftotext`, do not read it through a URL summariser).
+
+**Environment notes.** `asinom.stps.gob.mx/upload/nom/<n>.pdf` serves the STPS norms **but the number is not the NOM
+number**: 39 is NOM-012-STPS-2012, 45 is NOM-010-STPS-2014, 48 is NOM-035-STPS-2018 and 49 is NOM-036-1-STPS-2018, and
+the slots below 10 are 404. NOM-011-STPS-2001 is not in that series at all and answers at
+`asinom.stps.gob.mx/upload/noms/Nom-011.pdf` (200, 181 630 bytes; `pdftotext` emits font warnings and extracts fine).
+**The same host with an explicit `:8145` port returns 000**, which is how this run wasted its first three probes, and
+`asinom.stps.gob.mx/` itself 302s to a login page, so the catalogue has to be read at
+`/centro/centromarconormativo.aspx`, which answers unauthenticated. `gob.mx/cms/uploads/attachment/file/449817/...` is 404.
