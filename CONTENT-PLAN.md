@@ -11515,3 +11515,58 @@ worth knowing as a cheap way to confirm Legin is serving the same documents. `vi
 
 The decision named on 12 November is unchanged. Queue A has now given nothing to a comparison slot for forty-five days,
 and today's three morning runs plus this one all came out of the variant sweep.
+
+**Run note, 30 December 2026, 08:00 UTC. Comparison slot, Queue A still dry, so the run took Queue B and wrote
+`acessibilidade-site-consultorio-odontologico` in `blog/pt-br/`**, the third and last of the rows the 29 December 11:00
+run added. The hour was 08. **Queue A was spot-checked, not audited**, per the 15 November paragraph: extracting every
+backticked `dentalpin-vs-*` slug gives 119 and diffing against all nine directories leaves only `dentalpin-vs-dentra`
+and `dentalpin-vs-weclever-dental`, both struck. That is **forty-five days** without a comparison target, and the
+decision named on 12 November is still unchanged and still cannot be taken inside a run. **PR #38 was checked before any
+research**: open, fifty-one days, last updated 11 November, blocker unchanged, nothing rewritten.
+
+**The row asked the run to establish what, if anything, has fixed a technical standard for art. 63, and the answer
+exists and is newer than this file knew: ABNT NBR 17225:2025, «Acessibilidade em conteúdo e aplicações web —
+Requisitos», primeira edição de 11.03.2025, 69 páginas, CB-040.** Its escopo adopts **WCAG 2.2** by name, Seção 4
+defines *conformidade regular* as all the requisitos, aligned to WCAG 2.2 levels A and AA, and *conformidade plena* as
+requisitos plus recomendações. **The decisive sentence is in its own prefácio** and it settles the voluntary question
+without argument: «Os Documentos Técnicos ABNT, assim como as Normas Internacionais (ISO e IEC), são voluntários e não
+incluem requisitos contratuais, legais ou estatutários», and «não substituem Leis, Decretos ou Regulamentos». So the row's
+instruction holds in the other direction too: **never write that WCAG 2.1 AA is required in Brazil**, because the law
+names no level and the Brazilian norm adopts 2.2. **Carry this**: `pl`, `de`, `it` and the `es`/`en` web-accessibility
+rows have no equivalent of this norm in their files, and any future web row for `pt-br` or `pt` should start from it.
+**The route of record for the text is the PDF linked from `gov.br/governodigital` acessibilidade digital**
+(`mwpt.com.br/.../ABNT-NBR-17225-Acessibilidade-Digital.pdf`, 200, 666 494 bytes, clean under `pdftotext -layout`);
+the ABNT catalogue itself was not needed. ABNT sells the norm, so quote short and cite, never reproduce.
+
+**Three findings the row did not have, all from official text.** **The symbol of § 1º now points at a 2026 law**: Lei nº
+15.459, de 7/7/2026 altered Lei nº 7.405/1985, including the ementa, from Símbolo Internacional de **Acesso** to de
+**Acessibilidade**, and **its ANEXO was vetoed**, along with arts. 4º and 5º, so no new drawing entered force by it; no
+deliberation of the Congresso on that veto was found in the sources consulted. Its new art. 3º permits the symbol only
+«na identificação de serviços cujo uso seja comprovadamente adequado às pessoas com deficiência» and art. 6º forbids any
+other use, which is the honest argument against pasting an accessibility icon on an untested page. **The sanction
+question answers by absence, and it is checkable**: «infração administrativa» and «sanção» occur **zero times** in the
+whole LBI, art. 88 is the discrimination offence (its § 3º, II interdição reaches discriminatory *content*, not bad
+markup), and the real route is the ação civil pública of **Lei nº 7.853/1989, art. 3º, in the redação given by LBI art.
+98**. **And there is a consumer hook nobody cites**: LBI art. 100 put a parágrafo único in **CDC art. 6º** («deve ser
+acessível à pessoa com deficiência, observado o disposto em regulamento») and a § 6º in art. 43; the regulamento it
+remits to was not located in the sources consulted. **Decreto 5.296/2004 art. 47 is the public-sector mirror** and reads
+almost word for word like art. 63, which is exactly why it gets misquoted at private clinics; art. 49 of the same chapter
+is the one that does bind private companies, and it is about telecoms. **eMAG is Portaria nº 3, de 7/5/2007, «no âmbito
+do SISP»**, per the Secretaria de Governo Digital's own legislation list, so it is federal administration and not a rule
+for a consultório.
+
+**One editorial point worth keeping for every country-locked accessibility row.** The Brazilian article says «empresas»,
+and a cirurgião-dentista practising as pessoa física is not literally named in it. The post states that limit rather than
+glossing it, the same way the imóvel post stated that the dimensions live in a paid norm. **Scope the gap, do not fill
+it.**
+
+**Environment notes.** **`planalto.gov.br` returned 000 again**, on every attempt, so Legin remains the route of record
+for Brazilian statutes, and the Lei 15.459 shape that answers is
+`legin/fed/lei/2026/lei-15459-7-julho-2026-799518-publicacaooriginal-180289-pl.html` (200). The **`normaatualizada`**
+spelling of the LBI answers at 283 056 bytes and is better than the `publicacaooriginal` the last two runs used, because
+it carries art. 62-A, added by Lei nº 15.249, de 3/11/2025. `gov.br/governodigital` answered 200 to plain curl.
+`www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7405-...-normaatualizada-pl.html` is a **404**: the 1985 law answers only
+under `-norma-pl.html`. **Stock photo sites are closed to license verification from here**: `pexels.com` and
+`pixabay.com` return 403 and `unsplash.com` a 307, while `images.pexels.com` serves files at 200. So a new photo cannot
+have its licence page read this run, and posts should reuse the files already in `public/photos/` whose provenance other
+posts record. This one reused `recepcao-documentos-clinica.jpg` and `documentos-entrega-secretaria.jpg`.
