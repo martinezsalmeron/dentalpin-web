@@ -11885,3 +11885,53 @@ produced a clean, warning-free build. Check for a second file before treating th
 `h2#fuentes` and `h2#sources` only, so the `## Fontes`, `## Quellen`, `## Fonti` and Polish equivalents get no receding treatment in
 any of the six non-Spanish directories. It is cosmetic, a font-size, and it touches every published post rather than this target, so
 it is named here rather than changed in a content run.
+
+**The 04:00 run of 1 January 2027 wrote the `dmed-consultorio-odontologico` row**, added to Queue B four days earlier, and it is
+the first run to reach a row whose filing window opens inside the run's own week. Queue A was confirmed dry by spot check rather
+than a nine-market audit, per the 15 November paragraph: the slug sweep over A1 to A9 returned exactly two `dentalpin-vs-*` slugs
+with no published file, and **both are the struck rows this file retired**, Dentra on 6 September and the duplicate
+`dentalpin-vs-weclever-dental` on 4 October. The Queue B sweep returned three holes, of which **one is the parked
+`harmonizacao-orofacial-dentista`**: PR #38 was checked before any research, per the 10 November rule, and is **still open, now
+fifty days old**, so the row was skipped on its own 12 November instruction and no second PR was opened. That left
+`dmed-consultorio-odontologico` as the first live hole and `financiar-tratamiento-dental-mensualidades` in `es-mx/` as the next one.
+
+**Two sweep artifacts are worth recording, because both read as holes and neither is one.** A row whose slug column carries a
+`plus <slug> in blog/<dir>/` suffix, like the sedação and garantia rows, puts that extra slug in the seventh position, where a
+positional parser reads it as the Polish entry and reports `pl:pt-br` missing. Both of those secondary files exist. Check the row's
+text before believing a seventh-position miss.
+
+**Four primary sources answered and two refused, and the split is stable enough to plan a Brazilian tax row around.** The
+consolidated text of an IN at `normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=<id>` is **not
+readable**: it returns HTTP 200 with 44 654 bytes of shell whose entire text content is the word "Normas", to WebFetch and to plain
+curl alike, and the HTML carries no `.action` endpoint or iframe to follow. **The DOU facsimile is the route**, and it is a good
+one: `pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=<n>&data=<dd%2Fmm%2Fyyyy>` served IN RFB nº 2.074/2022 at
+200 as a 441 089-byte PDF, and `pdftotext -layout` read it at 20 590 characters with the authenticity code printed in the footer.
+**That page is two-column, so a phrase that spans a line break picks up the neighbouring column's text**, which makes a verbatim
+grep fail on a quotation that is in fact present; cutting each line at column 100 isolates the left column and the quotations then
+match exactly. The leiaute linked from the PGD download page sits on `normasinternet2.receita.fazenda.gov.br`, which **returns HTTP
+403 to every API shape tried** (`/api/consulta/externa/<id>`, `/api/public/ato/<id>`, `/api/ato/<id>`), so nothing was said about
+the record structure. `www.planalto.gov.br` answered art. 57 of MP nº 2.158-35 on the second attempt: the first plain curl died
+with `curl: (52) Empty reply from server` and a retry with `--compressed` and a plain user agent returned 209 195 bytes. **Planalto
+serves that file as latin-1 and stacks the successive redações in document order**, so the current text is the *last* `Art. 57`
+occurrence, not the first, and decoding it as UTF-8 silently mangles every accent; read the occurrence followed by `Art. 58`.
+The two gov.br pages, the Dmed FAQ and the service page, both answered plain curl at 200 and hold more than WebFetch returns,
+because **WebFetch caps each quotation at about 125 characters** and the equiparação passage that decides this post is longer than
+that: fetch the page with curl and strip the tags when a long clause has to be quoted whole.
+
+**One finding changes how a Brazilian tax row should be scoped.** The Receita's own FAQ answers the question this row was added to
+settle, and answers it against the field: the solo cirurgião-dentista working as pessoa física is named in the text as not
+equiparado, so **he does not file the Dmed at all**. The MEI half of the row's brief dissolved rather than resolved, because
+odontologia is not in Anexo XI of Resolução CGSN nº 140/2018 and there is no dentista MEI to be caught; `dentista-pode-ser-mei`
+already carries that, and this post cross-links it instead of re-deriving it. Two things the row's brief did not know and that the
+IN supplies: **art. 3º, II, "b" dispenses entirely** the PJ that provided health services "exclusivamente mediante pagamento de
+pessoa jurídica", which is the convênio-only clinic, and that dispensa is a different rule from the FAQ's exclusion of PJ and SUS
+values from a declaration already due; and **art. 5º, § 2º exempts Simples Nacional from the digital-certificate requirement**.
+The multa the service page asserts without a figure resolves through art. 6º to art. 57 of MP nº 2.158-35 in the redação of Lei nº
+12.873/2013, where the Simples clinic sits at R$ 500,00 per mês-calendário under alínea "a" of inciso I, halved by § 3º if filed
+before any procedimento de ofício; note that **§ 1º's 70% reduction reaches incisos II and III only**, not inciso I.
+
+**No amendment to IN RFB nº 2.074/2022 was found, and the absence was handled as an absence.** The DOU search at
+`in.gov.br/consulta/-/buscar/dou` returns a 6 461-byte script shell and is not usable from here, and the Receita's
+legislation-by-subject page for Dmed is behind authentication ("Conteúdo Restrito"). Every result for an amendment came from the
+private legal publishers this row bars. So the post states the positive evidence instead, that the service page named the 2022 IN
+as the declaration's sole legislação on 30 December 2026, rather than asserting that no amendment exists.
