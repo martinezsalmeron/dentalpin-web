@@ -12107,3 +12107,70 @@ is how arts. 10, 36, 113, 115, 116 and 158 to 163 were read this run. The plain 
 that dominate the search results remain barred and were not used. The CFO act route recorded on the 31 December run,
 `sistemas.cfo.org.br/visualizar/atos/RESOLU%C3%87%C3%83O/SEC/<year>/<number>/`, was not needed this run because the
 Norma Comentada carries the 277/2025 revocation.
+
+
+**Run note, 1 January 2027, 16:00 UTC, the Brazilian medical-urgency row in `blog/pt-br/`.** The hour was 16, so Queue B, and
+`urgencia-medica-consultorio-odontologico` was the first addable row: the column-two sweep returned **four unresolved slugs**, three of
+them the rows the 11:00 run added the same day and the fourth the parked `harmonizacao-orofacial-dentista`, skipped again on its own
+12 November instruction. **The open pull requests were checked before any research**, per the 10 November rule: seventeen are open and
+**PR #38 is fifty-one days old**, last updated 11 November 2026, blocker unchanged, so no second PR was opened. Country-locked BR, one
+directory, published to main on a green build.
+
+**The find of the run is the one the 11:00 note said it could not get: the decision itself, and the process number with it.** The CFO
+notícia ends with "Acesse a íntegra da decisão judicial", and the link is a plain `href` to
+`website.cfo.org.br/wp-content/uploads/2026/12/11313189820264013400_2311441369_Decisao.pdf`, **whose filename is the process number**:
+**Ação Civil Pública nº 1131318-98.2026.4.01.3400**, CFO against Anvisa, decided **13/12/2026 16:09** and signed by NAIBER PONTES DE
+ALMEIDA. It is the **1ª Vara Federal Cível da Seção Judiciária do Distrito Federal**, first instance, **not the TRF-1**, which is worth
+fixing in anyone's head before they write the correction pass. **Grep the `href`, do not read the rendered notícia**: the link text
+carries no URL and the council's page is 76 KB of wrapper. This satisfies the condition this file set for touching
+`rdc-1002-consultorio-odontologico`, which is still stale and was still not rewritten, because one target per run.
+
+**The dispositivo, read verbatim, and item (b) is what made this post writable.** It suspends provisionally "a exigibilidade das
+adequações previstas no Capítulo III (arts. 13 a 42)" for services in operation on 16/12/2025, art. 13 parágrafo único included, plus
+sanctions founded exclusively on those adequações, until Anvisa files within 90 days (i) the plano e cronograma for the still-pending
+items of **Quadros 12 and 13 of the Relatório de Análise de Impacto Regulatório** and (ii) a reasoned Diretoria Colegiada decision on the
+transition regime, weighing **Ofício nº 795/2026/CFO**. It does **not** reach: (a) new establishments, art. 182, § 1º; **(b) "os demais
+capítulos da RDC ANVISA nº 1.002/2025"**; (c) obligations under earlier sanitary norms; and (d) ordinary inspection and action on
+concrete sanitary risk. It also **refused** alínea "e" as to **arts. 95 and 149**, admitted the FNO as amicus curiae without recursal
+powers, ordered Anvisa to notify the state, district and municipal vigilâncias within 10 days, and set the conciliation hearing for
+February 2027. **So the question "is this article suspended" is answered by its chapter, not by its number**: arts. 113, 116 and 118 are
+Capítulo V, Gestão da Qualidade, and art. 36 is Capítulo III. The Norma Comentada prints the chapter map at its lines 252, 555, 715,
+1535, 2644, 3851 and 4058, which is the cheapest lookup in the document.
+
+**The asymmetry the row predicted held exactly, and all three articles were read verbatim.** Art. 116 binds every service and asks for a
+document that sorts cases into treat-here and stabilise-and-refer, with a parágrafo único that obliges assistance "até a chegada da
+ambulância ou a transferência segura"; art. 113, XV makes it a named SDBPF item and Anvisa's comment lists its seven contents, **address
+and telephone among them**; and art. 36 reaches only the classe I with sedação inalatória, the classe II with sedação endovenosa and the
+centro cirúrgico, which is where the DEA and the maleta actually live. Anvisa's own comment that it set no minimum drug list, "sem
+estabelecer lista ou determinação de medicamentos mínimos para emergências, que deve ficar a cargo do serviço de saúde", is still the
+sentence that answers every "what goes in the kit" query. **Art. 113's inciso numbering is XIV for the perfurocortante protocol and XV
+for the patient one**, and the commentary to art. 116 confirms it; the two minimum-content lists are nearly identical, which helps the
+writing and does not license merging the documents.
+
+**The P&R version question is settled and should not cost another run.** A search result titles
+`PR__1002_2025_versao2_2026.pdf` "versão julho 2026", which reads as a second edition. It is not: **both `versao1_2026` and
+`versao2_2026` return the identical file**, md5 `a1149342cacd6d023f5921e5f1769939`, 765 461 bytes, 71 358 characters of text, whose own
+cover says **1ª edição, Brasília, 09 de julho de 2026**. There is one edition.
+
+**The CFO act route works but serves less than it looks, and the post says so rather than glossing it.**
+`sistemas.cfo.org.br/visualizar/atos/RESOLUÇÃO/SEC/<year>/<number>/` answers 200 and returns a **PDF with no extension** (`file` reports
+PDF; `pdftotext` reads it), but it carries **only the enacting resolution, not the annex**: CFO-SEC-63/2005 is 2 191 characters and says
+the Consolidação is "anexada abaixo" with nothing attached, and the `CONSOLIDAÇÃO` act type 404s. So **the article of CFO-63/2005 that
+Anvisa's P&R item 3.4.2 relies on could not be read from the CFO's own publication**, and the post states that the citation stands as
+Anvisa's published reading rather than as a transcription. What the act did settle is the in-force half the file's general rule demands:
+**CFO-63/2005 is current, amended by CFO-193/2018 (art. 253, § 5º) and CFO-258/2023 (art. 12 caput and art. 14)**.
+
+**The quote-verification check ran clean for once: 8 strings, zero misses**, five in guillemets and three blockquoted articles, matched
+against the Norma Comentada, the P&R and the decision. **Its neighbour caught the only real sourcing error of the run**: the sources list
+shipped citing P&R items **3.2.3 and 3.4.1, neither of which the finished post uses**, because those were read early while scoping. It
+now cites **3.1.2 and 3.4.2**, the items actually relied on. **Cite the items the post ended up using, not the ones the research
+opened with** — a correct quotation under a wrong item number is still an unsourced citation. Two wording fixes worth carrying for
+`pt-br`: "sede ou não sede" was rewritten to "faça sedação ou não", because `sede` collides with headquarters and thirst and the
+subjunctive reads translated; and a table headed "Item do art. 36, parágrafo único" mislabelled its own last row, the protocol, which is
+arts. 113 and 116, so the header became "Requisito". **A column header is a claim about every row under it.**
+
+**Environment notes, all from this run.** The `/@@display-file/file` suffix held for both Anvisa documents, **919 182 bytes** for the
+Norma Comentada and **765 461** for the P&R. `website.cfo.org.br` answers 200 at the root but **404s on `/legislacao/`**, so reach a
+council document from the notícia that links it rather than from a guessed path. The decision PDF itself is small, 69 162 bytes and
+36 414 characters, and `pdftotext -layout` prints the PJe header with the process class, the órgão julgador and the parties, which is
+where the first-instance fact comes from.
