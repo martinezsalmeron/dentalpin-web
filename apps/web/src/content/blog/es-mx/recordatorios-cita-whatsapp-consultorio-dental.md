@@ -99,7 +99,7 @@ Ese régimen es el de los sujetos obligados, que es otra ley distinta de la que 
 
 ## Qué se arriesga quien manda publicidad a quien dijo que no
 
-Las infracciones a los artículos 17 y 18 BIS están listadas en el artículo 127 de la Ley Federal de Protección al Consumidor, con multa **de 760.89 a 2,434,847.42 pesos**. Esas cifras son las del texto vigente, actualizadas por el Acuerdo publicado en el DOF el 23 de diciembre de 2025, porque el artículo 129 BIS obliga a PROFECO a actualizarlas cada año por inflación y publicarlas a más tardar el 30 de diciembre.
+Las infracciones a los artículos 17 y 18 BIS están listadas en el artículo 127 de la Ley Federal de Protección al Consumidor, con multa **de 790.39 a 2,529,257.61 pesos**. El artículo 129 BIS obliga a PROFECO a actualizar esas cifras cada año por inflación y a publicarlas a más tardar el 30 de diciembre, y las vigentes son las del Acuerdo publicado en el DOF el 23 de diciembre de 2026, en vigor del 1 de enero al 31 de diciembre de 2027. El texto consolidado de la ley todavía trae las del acuerdo anterior, así que la fuente de la cifra es el acuerdo y no la ley.
 
 Por el lado de datos personales las sanciones van en múltiplos de la UMA, que vale 117.31 pesos diarios desde el 1 de febrero de 2026: multa de 100 a 160,000 UMA o de 200 a 320,000 UMA según la infracción, y en datos sensibles «las sanciones podrán incrementarse hasta por dos veces». La autoridad ya no es el INAI: la ley vigente nombra a la Secretaría Anticorrupción y Buen Gobierno.
 
@@ -127,7 +127,9 @@ El punto 7 es el que más cuesta cuando los mensajes salen de un panel que no es
 
 Todo lo de abajo se consultó el 26 de noviembre de 2026.
 
-- [Ley Federal de Protección al Consumidor](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf), texto vigente, última reforma publicada en el DOF el 12 de diciembre de 2025, con actualización de montos de multas por Acuerdo DOF del 23 de diciembre de 2025. Cámara de Diputados. Artículos 5, 16, 17, 18, 18 BIS, 127 y 129 BIS.
+- [Ley Federal de Protección al Consumidor](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf), texto vigente, última reforma publicada en el DOF el 12 de diciembre de 2025. Cámara de Diputados. Artículos 5, 16, 17, 18, 18 BIS, 127 y 129 BIS.
+
+- [Acuerdo por el que se actualizan los montos de las operaciones y multas previstas en la Ley Federal de Protección al Consumidor para el año dos mil veintisiete](https://dof.gob.mx/nota_detalle.php?codigo=5808838&fecha=23/12/2026), publicado en el Diario Oficial de la Federación el 23 de diciembre de 2026, de donde sale la banda del artículo 127 vigente del 1 de enero al 31 de diciembre de 2027. Consultado el 1 de enero de 2027.
 - [Ley Federal de Protección de Datos Personales en Posesión de los Particulares](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf), texto vigente, nueva ley publicada en el DOF el 20 de marzo de 2025, última reforma DOF 14 de noviembre de 2025. Artículos 2 fracciones VI y XV, 8, 11, 15, 26 y 59.
 - [Líbrate de las llamadas y mensajes molestos de publicidad](https://www.gob.mx/profeco/documentos/librate-de-las-llamadas-y-mensajes-molestos-de-publicidad?state=published), PROFECO, para la descripción del REPEP y los tres sectores que menciona.
 - [Invita Profeco a inscribirse al REPEP para evitar llamadas publicitarias](https://www.gob.mx/profeco/prensa/invita-profeco-a-inscribirse-al-repep-para-evitar-llamadas-publicitarias), PROFECO, 31 de diciembre de 2024, para el plazo de 30 días.
