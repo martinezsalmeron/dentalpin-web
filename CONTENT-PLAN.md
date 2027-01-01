@@ -11935,3 +11935,91 @@ before any procedimento de ofício; note that **§ 1º's 70% reduction reaches i
 legislation-by-subject page for Dmed is behind authentication ("Conteúdo Restrito"). Every result for an amendment came from the
 private legal publishers this row bars. So the post states the positive evidence instead, that the service page named the 2022 IN
 as the declaration's sole legislação on 30 December 2026, rather than asserting that no amendment exists.
+
+**Run note, 1 January 2027, 08:00 UTC. Comparison slot, Queue A dry, so Queue B: `financiar-tratamiento-dental-mensualidades`
+in `blog/es-mx/`**, the row the 04:00 note of the same day named as next and the first live hole. The hour was 08. Queue A was
+checked by slug sweep rather than a nine-market audit, per the 15 November paragraph: the sweep over A1 to A9 returned exactly two
+`dentalpin-vs-*` slugs with no published file and **both are the struck rows**, Dentra (6 September) and the duplicate
+`dentalpin-vs-weclever-dental` (4 October). No vendor carries an addition or verification date later than October 2026 and A9 is
+empty, so the drain holds: **forty-eight days** without a comparison target, and the decision named on 12 November is unchanged and
+still cannot be taken inside a run. **The open pull requests were checked before any research**, per the 10 November rule:
+seventeen are open, none holds this row, and PR #38 is **fifty-one days old** with its blocker unchanged, so the parked
+`harmonizacao-orofacial-dentista` row was skipped again on its own 12 November instruction. Queue B parsed to **345 data rows with
+exactly two unresolved slugs**, this row and the parked one, so after this run the parked row is the only hole and the 11:00 run
+adds targets.
+
+**A cheaper Queue B sweep than the positional one, and it is the parse to keep.** Every note since 28 November has warned that a
+positional parser misreads the mixed-form slug cell and reports phantom holes; this run reproduced that exactly, with 154 false
+positives out of 345 rows from zipping the slug list against the seven full-breadth directories. **Matching each backticked slug
+against the set of all published filenames, ignoring which directory it landed in, returned two names and no noise.** It does not
+prove a slug sits in the right directory, so it is a first pass rather than a replacement, but as a way of finding which row is
+next it is one regex and zero false positives against a positional parse's 154.
+
+**The row's sanction figure was the 2026 band and would have published wrong, which is the find of this run.** Article 129 BIS
+obliges the Procuraduría to update the peso amounts of arts. 25, 99, 117, 126, 127, 128, 128 BIS and 133 for inflation each year
+and to publish them in the DOF by 30 December, in force for the following calendar year. The **Acuerdo for 2027 was published on
+23 December 2026 and its transitorio único puts it in force on 1 January 2027**, the day of this run, so the `$1,093.02 a
+$4,274,960.73` the row carried for art. 128 was superseded hours before the post was written. The 2027 bands are **art. 126
+$395.19 a $1,264,628.81, art. 127 $790.39 a $2,529,257.61, art. 128 $1,135.40 a $4,440,720.54 and art. 128 BIS $237,117.92 a
+$6,639,301.30**, each read from the Acuerdo itself. **The consolidated law is not a source for these figures**: the Cámara de
+Diputados text is «Última Reforma DOF 12-12-2025» and its own footnotes stop at the 23-12-2025 update, so it serves the previous
+year's amounts all through the following year. **Any Mexican post that prints an LFPC fine must cite the Acuerdo and not the law,
+and must be re-checked every January**, which reaches `garantia-protesis-dental` and every other `es-mx` row that quotes a band.
+
+**The sanction map is a split the row's brief did not have, and it is reusable across the whole `es-mx` section.** Art. 66's final
+paragraph sends its breach to art. 128 «con excepción de la fracción VI que se sancionará conforme al artículo 128 TER», but the
+rest of Capítulo VII does not follow it: **arts. 67, 68, 69, 70, 72 and 85 are in art. 127's list**, the lower band, while arts. 7
+BIS and 10 sit in 128's. **Art. 71 is in neither**, so it falls to art. 126's residual clause, «y demás disposiciones que no estén
+expresamente mencionadas en los artículos 127 y 128». And 128 TER only defines the casos particularmente graves; the clausura and
+its band are art. 128 BIS, so a row citing 128 TER alone names no figure.
+
+**Eight articles the row's brief did not name carried most of the post.** Art. 7 BIS obliges the total amount to be shown «de
+forma notoria y visible ... sea ésta al contado o a crédito», which survives however the operation is qualified; art. 10 prohibits
+«cargos sin previo consentimiento del consumidor o que no se deriven del contrato correspondiente», which is the moratorio not in
+the signed document; art. 68 raises the statement to monthly where interest is capitalised; art. 69 limits interest to «los saldos
+insolutos» and forbids charging it in advance; art. 71 gives the patient the choice once «más de la tercera parte del precio o del
+número total de los pagos convenidos» is paid, and releases them for any payment the provider accepts «aún en forma
+extemporánea»; art. 72 requires credit charges to be disclosed before signature and preserves the right to pay cash; and arts. 85
+and 86 make the clinic's uniform payment form a contrato de adhesión with three validity requirements, while leaving registration
+to whichever NOM subjects that contract type to it.
+
+**Both questions the row parked were answerable, one positively and one as a scoped absence.** Whether an interest-free split is an
+«operación a crédito» is not settled by a definition, because **the LFPC defines neither that term nor «crédito»**, in art. 2 or
+anywhere else. It is settled by three textual hooks pointing one way: art. 67 puts «prestación de servicios con pago diferido»
+inside the same chapter without requiring interest, art. 66 fracción II regulates only the case where credit and cash prices
+differ and so presupposes the case where they coincide, and art. 7 BIS applies either way. The post states that the law does not
+define it and then gives those three, rather than asserting a qualification. On Profeco, **no instrument on medical or dental
+payment plans was found on the official pages consulted**; every result was a private publisher or a news site, both barred, so
+the post states the positive evidence already sourced in `garantia-protesis-dental`, that NOM-071-SCFI-2008 excludes odontological
+care by name, and scopes the registration absence to the pages consulted.
+
+**Three things were dropped rather than softened, and two of them were nearly published.** A search result asserted that art. 66
+requires a «proyección del monto a pagar» with the reference rate and its formula: that wording is real but belongs to **art. 73
+TER fracción X, which is about inmuebles**, not to art. 66, and reading the statute is what caught it. The widely repeated claim
+that the LFPC forbids surcharging a consumer for paying by card **is not in the statute**: a grep for `medios de pago`, `tarjeta`
+and `electrónicos` returns art. 54, on disclosing automatic charges to a card, and nothing prohibitive anywhere, and every source for the claim was a news outlet, so it was
+cut rather than hedged. The Dentimex collapse is the best-documented Mexican case of patients paying for dental treatment they
+never received, and it is **news-only on the sources reachable here**, so it is not in the post.
+
+**Environment notes, all from this run.** `www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf` answered plain curl at **200, 1 279 976
+bytes**, reproducing the 31 December figure exactly, and `pdftotext -layout` read it at 401 798 characters. **The DOF splits on
+the `www.` prefix and the split is total**: `www.dof.gob.mx` fails TLS verification to curl, with and without the proxy CA bundle,
+and returns **HTTP 503 to WebFetch**, while **`dof.gob.mx` without the prefix answers plain curl at 200**, 67 737 bytes for the
+nota_detalle page. The 7 November run recorded a DOF 503 and fell back to the Orden Jurídico Nacional for a NOM; **try dropping the
+`www.` before concluding the DOF is closed.** `nota_detalle.php?codigo=<id>&fecha=<dd/mm/yyyy>` carries the whole Acuerdo in the
+page, so no facsimile was needed. `sidof.segob.gob.mx/notas/<id>` also answered 200 at 10 619 bytes and is a second route worth
+trying.
+
+**The quote-verification check earns its place a third time: 27 strings, three misses, one of them a real misquote.** Art. 72 was
+rendered «conserva el derecho a realizar la operación de contado» against the statute's «conservando el consumidor el derecho a
+realizar la operación de contado», a drift that reads as correct aloud, and it was corrected to the verbatim text rather than
+removed because the clause is doing real work. The other two were not source quotations at all: an invented example of a
+reminder message and a screenshot's own UI label, both wearing guillemets. **Guillemets in these posts signal a quotation from a
+cited source, so an illustrative phrase inside them is a sourcing error even when nothing is misattributed**, and the check is
+what surfaces it. Both were rewritten as plain prose.
+
+**One line on the duplicate-id warning, because this run found its trigger.** The 31 December note calls it a stale `.astro`
+cache artifact and says to clear the cache; this run saw it fire **after** an `rm -rf .astro dist`, which that advice does not
+explain. The difference was that the markdown file had been **edited while the previous build was running**. Re-running the build
+with no edit in flight returned exit 0 and zero warnings over the same single file. So the trigger is a concurrent edit rather
+than the cache as such: **check for a second file, then rebuild without touching the tree, and only then suspect the content.**
