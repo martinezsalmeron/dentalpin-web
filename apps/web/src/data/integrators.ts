@@ -75,6 +75,19 @@ export const INTEGRATORS: Integrator[] = [
     logo: '/integrators/piecyfer.png',
     since: '2026-11',
   },
+  {
+    slug: 'black-bear-networks',
+    name: 'Black Bear Networks',
+    legalName: 'Black Bear Networks',
+    city: 'Terrace',
+    countries: ['CA'],
+    languages: ['en'],
+    services: ['install', 'support', 'training'],
+    website: 'https://blackbearnetworks.ca',
+    email: 'contact@blackbearnetworks.ca',
+    phone: '16049992505',
+    since: '2026-12',
+  },
 ];
 
 /** 🇧🇷 from 'BR': each letter maps to its regional indicator symbol. */
