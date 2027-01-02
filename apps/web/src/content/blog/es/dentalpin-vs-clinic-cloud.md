@@ -2,7 +2,7 @@
 title: "Dentalpin frente a Clinic Cloud: qué trae cada plan y dónde viven tus datos"
 description: "Comparativa entre Clinic Cloud, del grupo Doctoralia y con tarifa completa publicada, y Dentalpin, open source y autoalojable. Con cifras, fuentes y fechas."
 pubDate: 2026-08-14
-updatedDate: 2026-09-12
+updatedDate: 2026-12-05
 tags: [comparativa, clinic-cloud, software-dental]
 ---
 
@@ -143,7 +143,7 @@ Lo nuestro es otra apuesta: el código publicado, la historia clínica dental co
 
 ## Fuentes
 
-Todas consultadas el 14 de agosto de 2026, y revisadas de nuevo el 12 de septiembre de 2026, cuando se actualizó lo que aquí se decía sobre la promoción activa:
+Todas consultadas el 14 de agosto de 2026, revisadas de nuevo el 12 de septiembre de 2026, cuando se actualizó lo que aquí se decía sobre la promoción activa, y revisadas otra vez sin cambios el 5 de diciembre de 2026:
 
 - [Tarifas y precios · Clinic Cloud](https://clinic-cloud.com/tarifas): los cuatro planes con sus precios "al mes + IVA", lo que incluye cada uno, la promoción "2 meses al 50% Dto", la comparativa completa de planes con las filas "Alta gratuita", "Sin permanencia", "Agendas" y "Odontograma y periodontograma", el tooltip "+10 EUR/ agenda extra hasta alcanzar el límite de cada plan", el precio de Noa Notes y las menciones a "Recomendado por más de 3.000 consultas y clínicas en España" e ISO/IEC 27001.
 - [Software clínica dental](https://clinic-cloud.com/software-clinica-dental-programa-odontologico): odontogramas, periodontogramas, agendas para odontólogos, presupuestos y análisis de productividad.
