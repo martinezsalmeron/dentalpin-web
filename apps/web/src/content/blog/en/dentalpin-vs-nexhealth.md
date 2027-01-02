@@ -2,7 +2,7 @@
 title: "Dentalpin vs NexHealth: a front-office layer and a record system"
 description: "NexHealth is not a practice management system, it syncs on top of one. A sourced comparison with Dentalpin, which is the record system and is open source."
 pubDate: 2026-08-18
-updatedDate: 2026-09-12
+updatedDate: 2027-01-02
 tags: [comparison, nexhealth, dental-software]
 ---
 
@@ -14,7 +14,7 @@ We make Dentalpin, so we are not neutral. What we can be is accurate.
 
 ## In thirty seconds
 
-**NexHealth** does the things a record system is usually bad at: online booking, digital intake, reminders, reviews, insurance eligibility and card payments. Its own homepage headline is "One clean system.", and its integrations page leads with "Keep your system. Lose the busywork." It states that "More than 20,000 healthcare practices run on NexHealth".
+**NexHealth** does the things a record system is usually bad at: online booking, digital intake, reminders, reviews, insurance eligibility and card payments. Its own homepage headline is now "We keep your practice healthy.", and it states "Join 20,000+ practices on NexHealth" in the same place it used to say "More than 20,000 healthcare practices run on NexHealth" — the same figure, reworded.
 
 **Dentalpin** is the other half of that sentence. Odontogram, periodontal charting, clinical records, treatment plans, quotes, invoicing and reports, open source, installed on a server you own, with no licence per chair, per dentist or per patient.
 
@@ -26,7 +26,7 @@ The question that decides between them is not which one to buy. It is whether yo
 
 ## What NexHealth is
 
-A patient experience platform that sits on top of an existing electronic health record. Its own summary of the product is "Scheduling, intake, and payments that sync to the patient record. Every appointment. Zero reconciliation."
+A patient experience platform that sits on top of an existing electronic health record. Its homepage tagline now reads "Last-minute cancellations are filled. Patients are verified before they walk in. The ledger and charts stay up to date.", replacing the "Scheduling, intake, and payments that sync to the patient record. Every appointment. Zero reconciliation." line this comparison quoted before. The underlying pitch has not changed.
 
 The products it publishes are Scheduling (online booking, waitlist, one-click recalls), Communications (messaging, automated reminders, reviews, marketing campaigns), Forms, Payments, Insurance Verification and Insights.
 
@@ -36,15 +36,15 @@ Everything above depends on one piece of infrastructure, and NexHealth is refres
 
 It describes the Synchronizer as "proprietary technology built by NexHealth to work independently from health record systems", meaning it does not need the record vendor's cooperation. On the scheduling page it commits to a number: "You can automatically read and write to your health record system within 10-15 seconds for most integrations via the NexHealth Synchronizer."
 
-Two different counts appear on two different pages, and they cover different things. The integrations page lists more than eighty systems marked "Supported", including Dentrix, Eaglesoft, Open Dental, Curve Dental, Carestack, Easy Dental and DentiMax on the dental side, and Epic, Cerner, athenahealth, eClinicalWorks and NextGen on the medical side. The developer-facing API at synchronizer.nexhealth.com says something narrower: "We sync with 15+ EHRs behind the scenes so you never have to."
+The integrations page changed shape since we first checked: it used to be a static list of more than eighty systems marked "Supported"; it is now a "Type yours to check" lookup tool under the heading "Is my system supported?", listing around 70 named systems plus an "Other" option, with no system individually labelled "Supported" any more. Dentrix, Eaglesoft, Open Dental, Curve Dental and Carestack are still all in the list, on the dental side, alongside Epic, Cerner, athenahealth, eClinicalWorks and NextGen on the medical side. The developer-facing API at synchronizer.nexhealth.com still describes it as "One API for 15 medical and dental systems."
 
-> **Dentalpin is not on that list.** Consulted 18 August 2026, no Dentalpin entry appears among the supported systems. The page does carry an "Other" option, which says "We don't have a dedicated sync built for that system just yet. But you can still use many of NexHealth's great features." So the two products do not currently pair, and that is a fact about us as much as about them.
+> **Dentalpin is still not on that list.** Re-checked 2 January 2027, no Dentalpin entry appears among the named systems. The "Other" option still reads "We don't have a dedicated sync built for that system just yet. But you can still use many of NexHealth's great features." So the two products do not currently pair, and that is a fact about us as much as about them.
 
 ### What it does that a record system usually does not
 
 **Insurance verification** is the strongest of them. NexHealth publishes "Verify insurance with 1,200+ carriers", says it will "Automatically check patients' insurance up to a week before each visit", and states that it will "Save eligibility summaries to your health record system automatically".
 
-**Payments** covers both counters: card-present terminals in the office and text-to-pay links, accepting "all major credit cards, Apple Pay, Google Pay and Affirm". The ledger detail matters and they publish it: the payments page states it "fully syncs with Eaglesoft, OpenDental, and Dentrix", and that for other systems payments "won't sync to your ledger just yet".
+**Payments** covers both counters: card-present terminals in the office and text-to-pay links, accepting "all major credit cards, Apple Pay, Google Pay and Affirm". **We could no longer find the specific in-office and text-to-pay processing rates, or the "fully syncs with Eaglesoft, OpenDental, and Dentrix" ledger-sync sentence, on the current payments or pricing pages.** Re-checked 2 January 2027, neither page states a percentage-based processing rate; the only fee figure we could confirm is an Affirm instalment-plan fee in the help centre, "Processing fee: 6% + $0.30 per transaction". That page content may simply have moved rather than disappeared, so ask them directly for current card rates before budgeting.
 
 **Communications** covers reminders, two-way messaging, review requests and campaigns.
 
@@ -60,7 +60,7 @@ Three numbers are published, in the help centre and on the payments page, and th
 - **Campaign SMS.** 5,000 "per location every month", then "$0.012/SMS message". Template-based SMS and two-way messaging do not count against it.
 - **Card processing.** 2.6% + $0.07 on an in-office terminal, 2.9% + $0.30 on text-to-pay.
 
-The developer API is priced openly too: "Usage-based pricing at $0.10 per API call", with a free sandbox.
+The developer API is priced openly too, and it now has three named tiers rather than one flat rate: **Starter**, free, with a sandbox on every endpoint; **Builder**, "$0.10 per API call" plus "$0.05 per delivery" for webhooks, no minimums or setup fee; and **Scale**, custom pricing for "high-volume platforms and enterprise groups".
 
 ## What Dentalpin is
 
@@ -94,7 +94,7 @@ Verifiable rows only. NexHealth's figures are its own, from its own pages.
 | Metered usage | ~ 800 verifications and 5,000 SMS a location, then per unit | ✓ Nothing metered |
 | Deployment | ✗ Cloud only | ✓ Your server, your provider, or local |
 | Where the data lives | With NexHealth and your record system | ✓ Wherever you decide |
-| Documented public API | ✓ Yes, $0.10 a call | ✓ Full REST, OpenAPI, no per-call fee |
+| Documented public API | ✓ Yes, from $0.10 a call (Builder tier) | ✓ Full REST, OpenAPI, no per-call fee |
 | Practices using it | ✓ 20,000+ stated | ✗ Very few so far |
 | Auditable code | ✗ No | ✓ Published on GitHub |
 | Works with the other one | ✗ Dentalpin not on their list | ✗ The same fact, from our side |
@@ -109,7 +109,7 @@ This section is meant seriously, not as a formality.
 - **Insurance eligibility is eating your front desk.** 1,200+ carriers, checked automatically up to a week ahead, with the summary written back to the record. We do none of this, in any market.
 - **You want patients to book themselves.** Online booking, a waitlist and one-click recalls are their core, and a booking page you do not have cannot fill a cancellation.
 - **You need to take cards.** Terminals in the operatory and text-to-pay links, with the ledger sync published per system. Dentalpin has no merchant side at all.
-- **You are on the developer side of this.** A documented API over normalised data from many record systems, at $0.10 a call with a free sandbox, is a genuinely good answer to a horrible integration problem.
+- **You are on the developer side of this.** A documented API over normalised data from many record systems, with a free sandbox tier and a pay-as-you-go Builder tier at $0.10 a call plus $0.05 a webhook delivery, is a genuinely good answer to a horrible integration problem.
 - **Scale is what reassures you.** 20,000+ practices is a lot of edge cases already found by somebody else.
 
 ## Choose Dentalpin if
@@ -150,18 +150,19 @@ Dentalpin is a different bet: that the software holding clinical records should 
 
 ## Sources
 
-All NexHealth pages consulted on 18 August 2026, and re-checked on 12 September 2026, when the practice count and homepage headline above were corrected.
+All NexHealth pages consulted on 18 August 2026, re-checked on 12 September 2026, when the practice count and homepage headline above were corrected, and re-checked again on 2 January 2027, when the homepage headline and tagline, the integrations page (now an interactive checker rather than a static "Supported" list), the developer API's pricing tiers, and the payments page's processing-rate wording had all changed since our last visit.
 
-- [NexHealth home](https://www.nexhealth.com/): "One clean system.", "Scheduling, intake, and payments that sync to the patient record. Every appointment. Zero reconciliation.", and "More than 20,000 healthcare practices run on NexHealth".
-- [Integrations](https://www.nexhealth.com/integrations): "Keep your system. Lose the busywork.", the 80+ systems marked "Supported" including Dentrix, Eaglesoft, Open Dental, Curve Dental, Carestack, Easy Dental, DentiMax, Epic, Cerner, athenahealth, eClinicalWorks and NextGen, the absence of any Dentalpin entry, and the "Other" wording: "We don't have a dedicated sync built for that system just yet. But you can still use many of NexHealth's great features."
+- [NexHealth home](https://www.nexhealth.com/): "We keep your practice healthy.", "Last-minute cancellations are filled. Patients are verified before they walk in. The ledger and charts stay up to date.", and "Join 20,000+ practices on NexHealth".
+- [Integrations](https://www.nexhealth.com/integrations): "Is my system supported?", "Type yours to check.", around 70 named systems plus "Other", including Dentrix, Eaglesoft, Open Dental, Curve Dental, Carestack, Epic, Cerner, athenahealth, eClinicalWorks and NextGen, the absence of any Dentalpin entry, and the "Other" wording: "We don't have a dedicated sync built for that system just yet. But you can still use many of NexHealth's great features."
 - [NexHealth Synchronizer](https://www.nexhealth.com/features/nexhealth-synchronizer): "proprietary technology built by NexHealth to work independently from health record systems", "Most practice management software wasn't built to connect to the internet... The Synchronizer bridges that gap", and read and write across dozens of systems.
 - [Scheduling](https://www.nexhealth.com/features/scheduling): "Automatically syncs your schedule with your health record system", and "You can automatically read and write to your health record system within 10-15 seconds for most integrations via the NexHealth Synchronizer."
 - [Features index](https://www.nexhealth.com/features): the product names, Scheduling, Communications, Forms, Payments, Insurance Verification, Insights and the Synchronizer.
 - [Verification](https://www.nexhealth.com/features/nexhealth-verification): "Verify insurance with 1,200+ carriers", "Automatically check patients' insurance up to a week before each visit", and "Save eligibility summaries to your health record system automatically".
-- [Payments](https://www.nexhealth.com/features/payments): terminals and text-to-pay, "all major credit cards, Apple Pay, Google Pay and Affirm", "fully syncs with Eaglesoft, OpenDental, and Dentrix", payments that "won't sync to your ledger just yet" elsewhere, and the 2.6% + $0.07 and 2.9% + $0.30 processing rates.
+- [Payments](https://www.nexhealth.com/features/payments): terminals and text-to-pay, "all major credit cards, Apple Pay, Google Pay and Affirm", and (re-checked 2 January 2027) the absence of any specific processing-rate percentage or ledger-sync sentence naming Eaglesoft, OpenDental or Dentrix.
 - [Pricing](https://www.nexhealth.com/pricing): no dollar figures for any package, the month-to-month and annual wording, "There are no cancellation fees. Just provide us with notice that you don't want to renew.", and "Contact your sales rep to increase your locations and upgrade your package."
 - [Included usage and overage fees, NexHealth Help Center](https://help.nexhealth.com/en/articles/11584920-included-usage-overage-fees): 800 verifications a month then "$0.20", and "5,000 SMS messages via NexHealth Campaigns per location every month" then "$0.012/SMS message".
-- [Synchronizer developer API](https://synchronizer.nexhealth.com/) (synchronizer.io and nexhealth.com/api both redirect here): "Query normalized patient, scheduling, and billing data from a single API. We sync with 15+ EHRs behind the scenes so you never have to.", and "Usage-based pricing at $0.10 per API call".
+- [How do I set up a payment plan?, NexHealth Help Center](https://help.nexhealth.com/): the Affirm instalment "Processing fee: 6% + $0.30 per transaction", found in place of the processing rates this comparison previously cited from the payments page.
+- [Synchronizer developer API pricing](https://synchronizer.nexhealth.com/pricing): the Starter (free sandbox), Builder ($0.10 per call, $0.05 per webhook delivery) and Scale (custom) tiers, replacing the single flat per-call rate this comparison previously cited.
 - [Dentalpin's licence](https://github.com/martinezsalmeron/dentalpin/blob/main/LICENSE) and [source](https://github.com/martinezsalmeron/dentalpin).
 
 Something wrong or out of date in this comparison? [Tell us](https://github.com/martinezsalmeron/dentalpin/discussions) and we will fix it. That goes for NexHealth too.
